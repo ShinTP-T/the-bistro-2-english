@@ -1,0 +1,453 @@
+id	sha1	en
+EVENT/USA/aircom.EVT:20:0	f5a7d0200380	Oh no, the A/C broke down. Until it's fixed, it's as hot or cold inside as out.%nIt's spoiling the guests' meals.
+EVENT/USA/aircom.EVT:6:0	149e856aa7a3	A/C Breakdown
+EVENT/USA/boomi1.EVT:19:0	6ab957a5cdbb	Italian food is suddenly all the rage around the world.
+EVENT/USA/boomi1.EVT:6:0	1c5203f50a72	Italian Food Boom
+EVENT/USA/boomk1.EVT:19:0	5fcd81d5c694	African food is suddenly all the rage around the world.
+EVENT/USA/boomk1.EVT:6:0	38a7d69b2e0e	African Food Boom
+EVENT/USA/boya1.EVT:20:0	ae0f2ed1dcfe	Aaah, a fire!%nLuckily our fire safety equipment kept the loss to ¥5,000.%nThe guests were evacuated. Let's tidy up and reopen!
+EVENT/USA/boya1.EVT:6:0	aecd1a64748e	Kitchen Fire 1
+EVENT/USA/boya2.EVT:20:0	7e3f991c1618	Aaaaah! A fire!%nWith no fire safety equipment, we lost ¥800,000.%nSigh... what a mess.
+EVENT/USA/boya2.EVT:6:0	00182c7a64d3	Kitchen Fire 2
+EVENT/USA/dorobo.EVT:23:0	5efd0750fba0	Oh no, you're kidding!%nLooks like we've been burgled.%nYesterday's takings are all gone. I wonder if anything else was taken.
+EVENT/USA/dorobo.EVT:6:0	6e4a5831fccd	Night Burglary
+EVENT/USA/goki.EVT:19:0	f169eeff5f8e	Yikes! A cockroach! Are the restrooms too dirty?%nIt put the guests off their food.
+EVENT/USA/goki.EVT:6:0	0dfa1e348587	Cockroach Sighting
+EVENT/USA/goto1.EVT:24:0	c33c606ae292	'We're the infamous Restaurant Wolves! Hand over ¥1 million!!'%nArgh... ¥1 million in cash plus today's sales, all taken. What is the world coming to!
+EVENT/USA/goto1.EVT:6:0	826b5faaecf9	Armed Robbery
+EVENT/USA/goto2.EVT:24:0	9144dcf9533e	'We're the infamous Restaurant Wolves! What are you staring at? Never seen a crook?'%nR-r-r-robbery!%nPhew, close call! They saw our security company sign and camera and ran for it.
+EVENT/USA/goto2.EVT:6:0	0680272592e6	Fierce Robbers
+EVENT/USA/gus.EVT:20:0	ff039e3c5a69	Hey, do you smell gas? We'd better pay ¥5,000 to get it fixed, quick.%nThe guests have lost their appetite.
+EVENT/USA/gus.EVT:6:0	a5288a251145	Gas Leak
+EVENT/USA/hoken1.EVT:19:0	0d90e72e3783	Surprise health inspection.%nThe place was a bit dirty: we got fined.%nLoss: ¥5,000.
+EVENT/USA/hoken1.EVT:6:0	91ccf4c48a5c	Health Inspection 1
+EVENT/USA/hoken2.EVT:19:0	80883be06e7d	Surprise health inspection.%nNothing to improve.%nOf course! We keep this place spotless.
+EVENT/USA/hoken2.EVT:6:0	3f8bbf9fff76	Health Inspection 2
+EVENT/USA/hoken3.EVT:19:0	d577e0debe60	Uh-oh! A health inspection!%nThe place was filthy: a fine for a serious violation.%nLoss: ¥25,000.%nRemember to clean properly next time.
+EVENT/USA/hoken3.EVT:6:0	f85019300da3	Health Inspection 3
+EVENT/USA/kakaku1.EVT:19:0	9fb7568af3f6	Hard times! Food now costs %%.1f times the usual price.%nThese prices will last 3 days.
+EVENT/USA/kakaku1.EVT:6:0	31c6b62913a3	Food Prices Soar
+EVENT/USA/kakaku2.EVT:18:0	f28f9c41edc8	Wow! A bumper harvest!%nFood now costs %%.1f times the usual price.%nThese prices will last 3 days.
+EVENT/USA/kakaku2.EVT:6:0	93f7e5be0666	Food Prices Drop
+EVENT/USA/kuinige.EVT:22:0	007686428c43	Hey, that guy left without paying!%nThe rotten jerk!%nThe other guests are upset.
+EVENT/USA/kuinige.EVT:6:0	d9e9a3205c31	Dine and Dash
+EVENT/USA/level1.EVT:19:0	a45f90336ac8	Congratulations!%nWe ranked up! Bonus: ¥3 million.%nMove to a new location or buy whatever you like!
+EVENT/USA/level1.EVT:6:0	7f31fa4bfa7b	Rank-Up Bonus 1
+EVENT/USA/level2.EVT:19:0	ad59732d5177	Congratulations!%nWe ranked up! Bonus: ¥4 million.%nMove to a new location or buy whatever you like!
+EVENT/USA/level2.EVT:6:0	a4b1443df56b	Rank-Up Bonus 2
+EVENT/USA/level3.EVT:19:0	742d23cc8519	Congratulations!%nWe ranked up! Bonus: ¥5 million.%nMove to a new location or buy whatever you like!
+EVENT/USA/level3.EVT:6:0	e3a24bd6df82	Rank-Up Bonus 3
+EVENT/USA/level4.EVT:19:0	cb99983e56d7	Congratulations!%nWe ranked up! Bonus: ¥7 million.%nMove to a new location or buy whatever you like!
+EVENT/USA/level4.EVT:6:0	821cc17724f5	Rank-Up Bonus 4
+EVENT/USA/level5.EVT:19:0	930dc7d497ff	Congratulations!%nWe ranked up! Bonus: ¥10 million.%nMove to a new location or buy whatever you like!
+EVENT/USA/level5.EVT:6:0	d215fcc0efa9	Rank-Up Bonus 5
+EVENT/USA/rank1.EVT:19:0	b867340e21d1	We're No.1 in the magazine's food rankings! Bonus: ¥2 million.
+EVENT/USA/rank1.EVT:6:0	0420f2831942	Local Mag No.1
+EVENT/USA/rankfst.EVT:20:0	cb7feed34e97	The day we've waited for!%nNo.1 in the magazine's food rankings for the first time! Bonus: ¥1 million.
+EVENT/USA/rankfst.EVT:6:0	8de1d86d4d30	First Local Mag No.1
+EVENT/USA/rankin.EVT:19:0	679b6755364f	We made the magazine's food rankings! Bonus: ¥1 million.
+EVENT/USA/rankin.EVT:6:0	7b6859a1f83c	Local Mag Ranked
+EVENT/USA/rankinfs.EVT:19:0	741cf3c18b65	Hooray! Isn't that our restaurant?!%nFirst time in the local mag rankings: a ¥500,000 bonus!
+EVENT/USA/rankinfs.EVT:6:0	0259283a89d6	First Local Mag Ranking
+EVENT/USA/reji1.EVT:19:0	b21d7e2dafc4	'Hand over all the cash!'%nToday's sales were all stolen.%nBoss, I think we'd better get a security camera!
+EVENT/USA/reji1.EVT:6:0	564042b391cd	Register Robbery
+EVENT/USA/reji2.EVT:19:0	6baf896775f2	'Quiet! Just hand over the money.'%nAaah! Robbery!%nBut the robber saw our security camera and fled.
+EVENT/USA/reji2.EVT:6:0	564042b391cd	Register Robbery
+EVENT/USA/soujinin.EVT:19:0	5ed49e20fd87	The cleaning company is here.
+EVENT/USA/soujinin.EVT:6:0	d5507251fc74	Cleaners Arrive
+EVENT/USA/tvcome.EVT:19:0	7aa31cd0335b	Great! A TV crew came to interview us!%nWe're sure to get a lot better known.
+EVENT/USA/tvcome.EVT:6:0	041262a16e05	TV Coverage
+EVENT/USA/yachin1.EVT:19:0	f5b3cb259e1a	What? Are you serious, landlord?%nThe rent is now 1.2 times what it was.
+EVENT/USA/yachin1.EVT:6:0	3600b66d81e6	Rent Increase
+EVENT/USA/yame.EVT:23:0	bf36055e19d0	Oh no, you're kidding!%nA staff member quit for no reason.%nWell... never mind. Let's reassign everyone's areas, quick.
+EVENT/USA/yame.EVT:6:0	9349757211f4	Staff Quits
+EVENT/USA/zashi.EVT:19:0	e693882d278e	A trend magazine reporter came to interview us.%nThat should make us a lot better known.
+EVENT/USA/zashi.EVT:6:0	e02f1b5dd586	Magazine Interview
+EVENT/china/aircom.EVT:20:0	f5a7d0200380	Oh no, the A/C broke down. Until it's fixed, it's as hot or cold inside as out.%nIt's spoiling the guests' meals.
+EVENT/china/aircom.EVT:6:0	149e856aa7a3	A/C Breakdown
+EVENT/china/boomi1.EVT:19:0	6ab957a5cdbb	Italian food is suddenly all the rage around the world.
+EVENT/china/boomi1.EVT:6:0	1c5203f50a72	Italian Food Boom
+EVENT/china/boomk1.EVT:19:0	5fcd81d5c694	African food is suddenly all the rage around the world.
+EVENT/china/boomk1.EVT:6:0	38a7d69b2e0e	African Food Boom
+EVENT/china/boya1.EVT:20:0	ae0f2ed1dcfe	Aaah, a fire!%nLuckily our fire safety equipment kept the loss to ¥5,000.%nThe guests were evacuated. Let's tidy up and reopen!
+EVENT/china/boya1.EVT:6:0	aecd1a64748e	Kitchen Fire 1
+EVENT/china/boya2.EVT:20:0	61bc018b451c	Aaaaah! A fire!%nWith no fire safety equipment, we lost ¥800,000.%nSigh... what a mess.
+EVENT/china/boya2.EVT:6:0	00182c7a64d3	Kitchen Fire 2
+EVENT/china/dorobo.EVT:23:0	5efd0750fba0	Oh no, you're kidding!%nLooks like we've been burgled.%nYesterday's takings are all gone. I wonder if anything else was taken.
+EVENT/china/dorobo.EVT:6:0	6e4a5831fccd	Night Burglary
+EVENT/china/goki.EVT:19:0	f169eeff5f8e	Yikes! A cockroach! Are the restrooms too dirty?%nIt put the guests off their food.
+EVENT/china/goki.EVT:6:0	0dfa1e348587	Cockroach Sighting
+EVENT/china/goto1.EVT:24:0	c33c606ae292	'We're the infamous Restaurant Wolves! Hand over ¥1 million!!'%nArgh... ¥1 million in cash plus today's sales, all taken. What is the world coming to!
+EVENT/china/goto1.EVT:6:0	826b5faaecf9	Armed Robbery
+EVENT/china/goto2.EVT:24:0	9144dcf9533e	'We're the infamous Restaurant Wolves! What are you staring at? Never seen a crook?'%nR-r-r-robbery!%nPhew, close call! They saw our security company sign and camera and ran for it.
+EVENT/china/goto2.EVT:6:0	0680272592e6	Fierce Robbers
+EVENT/china/gus.EVT:20:0	ff039e3c5a69	Hey, do you smell gas? We'd better pay ¥5,000 to get it fixed, quick.%nThe guests have lost their appetite.
+EVENT/china/gus.EVT:6:0	a5288a251145	Gas Leak
+EVENT/china/hoken1.EVT:19:0	a288440dca89	Surprise health inspection.%nThe place was a bit dirty: we got fined.%nLoss: ¥5,000.
+EVENT/china/hoken1.EVT:6:0	91ccf4c48a5c	Health Inspection 1
+EVENT/china/hoken2.EVT:19:0	80883be06e7d	Surprise health inspection.%nNothing to improve.%nOf course! We keep this place spotless.
+EVENT/china/hoken2.EVT:6:0	3f8bbf9fff76	Health Inspection 2
+EVENT/china/hoken3.EVT:19:0	ce310f6c1b9a	Uh-oh! A health inspection!%nThe place was filthy: a fine for a serious violation.%nLoss: ¥25,000.%nRemember to clean properly next time.
+EVENT/china/hoken3.EVT:6:0	f85019300da3	Health Inspection 3
+EVENT/china/kakaku1.EVT:19:0	9fb7568af3f6	Hard times! Food now costs %%.1f times the usual price.%nThese prices will last 3 days.
+EVENT/china/kakaku1.EVT:6:0	31c6b62913a3	Food Prices Soar
+EVENT/china/kakaku2.EVT:18:0	667c70ec76b1	Wow! A bumper harvest!%nFood now costs %%.1f times the usual price.%nThese prices will last 3 days.
+EVENT/china/kakaku2.EVT:6:0	93f7e5be0666	Food Prices Drop
+EVENT/china/kuinige.EVT:22:0	007686428c43	Hey, that guy left without paying!%nThe rotten jerk!%nThe other guests are upset.
+EVENT/china/kuinige.EVT:6:0	d9e9a3205c31	Dine and Dash
+EVENT/china/level1.EVT:19:0	a45f90336ac8	Congratulations!%nWe ranked up! Bonus: ¥3 million.%nMove to a new location or buy whatever you like!
+EVENT/china/level1.EVT:6:0	7f31fa4bfa7b	Rank-Up Bonus 1
+EVENT/china/level2.EVT:19:0	ad59732d5177	Congratulations!%nWe ranked up! Bonus: ¥4 million.%nMove to a new location or buy whatever you like!
+EVENT/china/level2.EVT:6:0	a4b1443df56b	Rank-Up Bonus 2
+EVENT/china/level3.EVT:19:0	742d23cc8519	Congratulations!%nWe ranked up! Bonus: ¥5 million.%nMove to a new location or buy whatever you like!
+EVENT/china/level3.EVT:6:0	e3a24bd6df82	Rank-Up Bonus 3
+EVENT/china/level4.EVT:19:0	cb99983e56d7	Congratulations!%nWe ranked up! Bonus: ¥7 million.%nMove to a new location or buy whatever you like!
+EVENT/china/level4.EVT:6:0	821cc17724f5	Rank-Up Bonus 4
+EVENT/china/level5.EVT:19:0	930dc7d497ff	Congratulations!%nWe ranked up! Bonus: ¥10 million.%nMove to a new location or buy whatever you like!
+EVENT/china/level5.EVT:6:0	d215fcc0efa9	Rank-Up Bonus 5
+EVENT/china/rank1.EVT:19:0	b867340e21d1	We're No.1 in the magazine's food rankings! Bonus: ¥2 million.
+EVENT/china/rank1.EVT:6:0	0420f2831942	Local Mag No.1
+EVENT/china/rankfst.EVT:20:0	cb7feed34e97	The day we've waited for!%nNo.1 in the magazine's food rankings for the first time! Bonus: ¥1 million.
+EVENT/china/rankfst.EVT:6:0	8de1d86d4d30	First Local Mag No.1
+EVENT/china/rankin.EVT:19:0	679b6755364f	We made the magazine's food rankings! Bonus: ¥1 million.
+EVENT/china/rankin.EVT:6:0	7b6859a1f83c	Local Mag Ranked
+EVENT/china/rankinfs.EVT:19:0	741cf3c18b65	Hooray! Isn't that our restaurant?!%nFirst time in the local mag rankings: a ¥500,000 bonus!
+EVENT/china/rankinfs.EVT:6:0	0259283a89d6	First Local Mag Ranking
+EVENT/china/reji1.EVT:19:0	b21d7e2dafc4	'Hand over all the cash!'%nToday's sales were all stolen.%nBoss, I think we'd better get a security camera!
+EVENT/china/reji1.EVT:6:0	564042b391cd	Register Robbery
+EVENT/china/reji2.EVT:19:0	6baf896775f2	'Quiet! Just hand over the money.'%nAaah! Robbery!%nBut the robber saw our security camera and fled.
+EVENT/china/reji2.EVT:6:0	564042b391cd	Register Robbery
+EVENT/china/soujinin.EVT:19:0	5ed49e20fd87	The cleaning company is here.
+EVENT/china/soujinin.EVT:6:0	d5507251fc74	Cleaners Arrive
+EVENT/china/tvcome.EVT:19:0	7aa31cd0335b	Great! A TV crew came to interview us!%nWe're sure to get a lot better known.
+EVENT/china/tvcome.EVT:6:0	041262a16e05	TV Coverage
+EVENT/china/yachin1.EVT:19:0	f5b3cb259e1a	What? Are you serious, landlord?%nThe rent is now 1.2 times what it was.
+EVENT/china/yachin1.EVT:6:0	3600b66d81e6	Rent Increase
+EVENT/china/yame.EVT:23:0	bf36055e19d0	Oh no, you're kidding!%nA staff member quit for no reason.%nWell... never mind. Let's reassign everyone's areas, quick.
+EVENT/china/yame.EVT:6:0	9349757211f4	Staff Quits
+EVENT/china/zashi.EVT:19:0	e693882d278e	A trend magazine reporter came to interview us.%nThat should make us a lot better known.
+EVENT/china/zashi.EVT:6:0	e02f1b5dd586	Magazine Interview
+EVENT/france/aircom.EVT:20:0	f5a7d0200380	Oh no, the A/C broke down. Until it's fixed, it's as hot or cold inside as out.%nIt's spoiling the guests' meals.
+EVENT/france/aircom.EVT:6:0	149e856aa7a3	A/C Breakdown
+EVENT/france/boomi1.EVT:19:0	6ab957a5cdbb	Italian food is suddenly all the rage around the world.
+EVENT/france/boomi1.EVT:6:0	1c5203f50a72	Italian Food Boom
+EVENT/france/boomk1.EVT:19:0	5fcd81d5c694	African food is suddenly all the rage around the world.
+EVENT/france/boomk1.EVT:6:0	38a7d69b2e0e	African Food Boom
+EVENT/france/boya1.EVT:20:0	ae0f2ed1dcfe	Aaah, a fire!%nLuckily our fire safety equipment kept the loss to ¥5,000.%nThe guests were evacuated. Let's tidy up and reopen!
+EVENT/france/boya1.EVT:6:0	aecd1a64748e	Kitchen Fire 1
+EVENT/france/boya2.EVT:20:0	7e3f991c1618	Aaaaah! A fire!%nWith no fire safety equipment, we lost ¥800,000.%nSigh... what a mess.
+EVENT/france/boya2.EVT:6:0	00182c7a64d3	Kitchen Fire 2
+EVENT/france/dorobo.EVT:23:0	5efd0750fba0	Oh no, you're kidding!%nLooks like we've been burgled.%nYesterday's takings are all gone. I wonder if anything else was taken.
+EVENT/france/dorobo.EVT:6:0	6e4a5831fccd	Night Burglary
+EVENT/france/goki.EVT:19:0	f169eeff5f8e	Yikes! A cockroach! Are the restrooms too dirty?%nIt put the guests off their food.
+EVENT/france/goki.EVT:6:0	0dfa1e348587	Cockroach Sighting
+EVENT/france/goto1.EVT:24:0	c33c606ae292	'We're the infamous Restaurant Wolves! Hand over ¥1 million!!'%nArgh... ¥1 million in cash plus today's sales, all taken. What is the world coming to!
+EVENT/france/goto1.EVT:6:0	826b5faaecf9	Armed Robbery
+EVENT/france/goto2.EVT:24:0	9144dcf9533e	'We're the infamous Restaurant Wolves! What are you staring at? Never seen a crook?'%nR-r-r-robbery!%nPhew, close call! They saw our security company sign and camera and ran for it.
+EVENT/france/goto2.EVT:6:0	0680272592e6	Fierce Robbers
+EVENT/france/gus.EVT:20:0	ff039e3c5a69	Hey, do you smell gas? We'd better pay ¥5,000 to get it fixed, quick.%nThe guests have lost their appetite.
+EVENT/france/gus.EVT:6:0	a5288a251145	Gas Leak
+EVENT/france/hoken1.EVT:19:0	0d90e72e3783	Surprise health inspection.%nThe place was a bit dirty: we got fined.%nLoss: ¥5,000.
+EVENT/france/hoken1.EVT:6:0	91ccf4c48a5c	Health Inspection 1
+EVENT/france/hoken2.EVT:19:0	80883be06e7d	Surprise health inspection.%nNothing to improve.%nOf course! We keep this place spotless.
+EVENT/france/hoken2.EVT:6:0	3f8bbf9fff76	Health Inspection 2
+EVENT/france/hoken3.EVT:19:0	d577e0debe60	Uh-oh! A health inspection!%nThe place was filthy: a fine for a serious violation.%nLoss: ¥25,000.%nRemember to clean properly next time.
+EVENT/france/hoken3.EVT:6:0	f85019300da3	Health Inspection 3
+EVENT/france/kakaku1.EVT:19:0	9fb7568af3f6	Hard times! Food now costs %%.1f times the usual price.%nThese prices will last 3 days.
+EVENT/france/kakaku1.EVT:6:0	31c6b62913a3	Food Prices Soar
+EVENT/france/kakaku2.EVT:18:0	f28f9c41edc8	Wow! A bumper harvest!%nFood now costs %%.1f times the usual price.%nThese prices will last 3 days.
+EVENT/france/kakaku2.EVT:6:0	93f7e5be0666	Food Prices Drop
+EVENT/france/kuinige.EVT:22:0	007686428c43	Hey, that guy left without paying!%nThe rotten jerk!%nThe other guests are upset.
+EVENT/france/kuinige.EVT:6:0	d9e9a3205c31	Dine and Dash
+EVENT/france/level1.EVT:19:0	a45f90336ac8	Congratulations!%nWe ranked up! Bonus: ¥3 million.%nMove to a new location or buy whatever you like!
+EVENT/france/level1.EVT:6:0	7f31fa4bfa7b	Rank-Up Bonus 1
+EVENT/france/level2.EVT:19:0	ad59732d5177	Congratulations!%nWe ranked up! Bonus: ¥4 million.%nMove to a new location or buy whatever you like!
+EVENT/france/level2.EVT:6:0	a4b1443df56b	Rank-Up Bonus 2
+EVENT/france/level3.EVT:19:0	742d23cc8519	Congratulations!%nWe ranked up! Bonus: ¥5 million.%nMove to a new location or buy whatever you like!
+EVENT/france/level3.EVT:6:0	e3a24bd6df82	Rank-Up Bonus 3
+EVENT/france/level4.EVT:19:0	cb99983e56d7	Congratulations!%nWe ranked up! Bonus: ¥7 million.%nMove to a new location or buy whatever you like!
+EVENT/france/level4.EVT:6:0	821cc17724f5	Rank-Up Bonus 4
+EVENT/france/level5.EVT:19:0	930dc7d497ff	Congratulations!%nWe ranked up! Bonus: ¥10 million.%nMove to a new location or buy whatever you like!
+EVENT/france/level5.EVT:6:0	d215fcc0efa9	Rank-Up Bonus 5
+EVENT/france/rank1.EVT:19:0	b867340e21d1	We're No.1 in the magazine's food rankings! Bonus: ¥2 million.
+EVENT/france/rank1.EVT:6:0	0420f2831942	Local Mag No.1
+EVENT/france/rankfst.EVT:20:0	cb7feed34e97	The day we've waited for!%nNo.1 in the magazine's food rankings for the first time! Bonus: ¥1 million.
+EVENT/france/rankfst.EVT:6:0	8de1d86d4d30	First Local Mag No.1
+EVENT/france/rankin.EVT:19:0	679b6755364f	We made the magazine's food rankings! Bonus: ¥1 million.
+EVENT/france/rankin.EVT:6:0	7b6859a1f83c	Local Mag Ranked
+EVENT/france/rankinfs.EVT:19:0	741cf3c18b65	Hooray! Isn't that our restaurant?!%nFirst time in the local mag rankings: a ¥500,000 bonus!
+EVENT/france/rankinfs.EVT:6:0	0259283a89d6	First Local Mag Ranking
+EVENT/france/reji1.EVT:19:0	b21d7e2dafc4	'Hand over all the cash!'%nToday's sales were all stolen.%nBoss, I think we'd better get a security camera!
+EVENT/france/reji1.EVT:6:0	564042b391cd	Register Robbery
+EVENT/france/reji2.EVT:19:0	6baf896775f2	'Quiet! Just hand over the money.'%nAaah! Robbery!%nBut the robber saw our security camera and fled.
+EVENT/france/reji2.EVT:6:0	564042b391cd	Register Robbery
+EVENT/france/soujinin.EVT:19:0	5ed49e20fd87	The cleaning company is here.
+EVENT/france/soujinin.EVT:6:0	d5507251fc74	Cleaners Arrive
+EVENT/france/tvcome.EVT:19:0	7aa31cd0335b	Great! A TV crew came to interview us!%nWe're sure to get a lot better known.
+EVENT/france/tvcome.EVT:6:0	041262a16e05	TV Coverage
+EVENT/france/yachin1.EVT:19:0	f5b3cb259e1a	What? Are you serious, landlord?%nThe rent is now 1.2 times what it was.
+EVENT/france/yachin1.EVT:6:0	3600b66d81e6	Rent Increase
+EVENT/france/yame.EVT:23:0	bf36055e19d0	Oh no, you're kidding!%nA staff member quit for no reason.%nWell... never mind. Let's reassign everyone's areas, quick.
+EVENT/france/yame.EVT:6:0	9349757211f4	Staff Quits
+EVENT/france/zashi.EVT:19:0	e693882d278e	A trend magazine reporter came to interview us.%nThat should make us a lot better known.
+EVENT/france/zashi.EVT:6:0	e02f1b5dd586	Magazine Interview
+EVENT/india/aircom.EVT:20:0	f5a7d0200380	Oh no, the A/C broke down. Until it's fixed, it's as hot or cold inside as out.%nIt's spoiling the guests' meals.
+EVENT/india/aircom.EVT:6:0	149e856aa7a3	A/C Breakdown
+EVENT/india/boomi1.EVT:19:0	6ab957a5cdbb	Italian food is suddenly all the rage around the world.
+EVENT/india/boomi1.EVT:6:0	1c5203f50a72	Italian Food Boom
+EVENT/india/boomk1.EVT:19:0	5fcd81d5c694	African food is suddenly all the rage around the world.
+EVENT/india/boomk1.EVT:6:0	38a7d69b2e0e	African Food Boom
+EVENT/india/boya1.EVT:20:0	ae0f2ed1dcfe	Aaah, a fire!%nLuckily our fire safety equipment kept the loss to ¥5,000.%nThe guests were evacuated. Let's tidy up and reopen!
+EVENT/india/boya1.EVT:6:0	aecd1a64748e	Kitchen Fire 1
+EVENT/india/boya2.EVT:20:0	7e3f991c1618	Aaaaah! A fire!%nWith no fire safety equipment, we lost ¥800,000.%nSigh... what a mess.
+EVENT/india/boya2.EVT:6:0	00182c7a64d3	Kitchen Fire 2
+EVENT/india/dorobo.EVT:23:0	5efd0750fba0	Oh no, you're kidding!%nLooks like we've been burgled.%nYesterday's takings are all gone. I wonder if anything else was taken.
+EVENT/india/dorobo.EVT:6:0	6e4a5831fccd	Night Burglary
+EVENT/india/goki.EVT:19:0	f169eeff5f8e	Yikes! A cockroach! Are the restrooms too dirty?%nIt put the guests off their food.
+EVENT/india/goki.EVT:6:0	0dfa1e348587	Cockroach Sighting
+EVENT/india/goto1.EVT:24:0	c33c606ae292	'We're the infamous Restaurant Wolves! Hand over ¥1 million!!'%nArgh... ¥1 million in cash plus today's sales, all taken. What is the world coming to!
+EVENT/india/goto1.EVT:6:0	826b5faaecf9	Armed Robbery
+EVENT/india/goto2.EVT:24:0	9144dcf9533e	'We're the infamous Restaurant Wolves! What are you staring at? Never seen a crook?'%nR-r-r-robbery!%nPhew, close call! They saw our security company sign and camera and ran for it.
+EVENT/india/goto2.EVT:6:0	0680272592e6	Fierce Robbers
+EVENT/india/gus.EVT:20:0	ff039e3c5a69	Hey, do you smell gas? We'd better pay ¥5,000 to get it fixed, quick.%nThe guests have lost their appetite.
+EVENT/india/gus.EVT:6:0	a5288a251145	Gas Leak
+EVENT/india/hoken1.EVT:19:0	0d90e72e3783	Surprise health inspection.%nThe place was a bit dirty: we got fined.%nLoss: ¥5,000.
+EVENT/india/hoken1.EVT:6:0	91ccf4c48a5c	Health Inspection 1
+EVENT/india/hoken2.EVT:19:0	80883be06e7d	Surprise health inspection.%nNothing to improve.%nOf course! We keep this place spotless.
+EVENT/india/hoken2.EVT:6:0	3f8bbf9fff76	Health Inspection 2
+EVENT/india/hoken3.EVT:19:0	d577e0debe60	Uh-oh! A health inspection!%nThe place was filthy: a fine for a serious violation.%nLoss: ¥25,000.%nRemember to clean properly next time.
+EVENT/india/hoken3.EVT:6:0	f85019300da3	Health Inspection 3
+EVENT/india/kakaku1.EVT:19:0	9fb7568af3f6	Hard times! Food now costs %%.1f times the usual price.%nThese prices will last 3 days.
+EVENT/india/kakaku1.EVT:6:0	31c6b62913a3	Food Prices Soar
+EVENT/india/kakaku2.EVT:18:0	f28f9c41edc8	Wow! A bumper harvest!%nFood now costs %%.1f times the usual price.%nThese prices will last 3 days.
+EVENT/india/kakaku2.EVT:6:0	93f7e5be0666	Food Prices Drop
+EVENT/india/kuinige.EVT:22:0	007686428c43	Hey, that guy left without paying!%nThe rotten jerk!%nThe other guests are upset.
+EVENT/india/kuinige.EVT:6:0	d9e9a3205c31	Dine and Dash
+EVENT/india/level1.EVT:19:0	a45f90336ac8	Congratulations!%nWe ranked up! Bonus: ¥3 million.%nMove to a new location or buy whatever you like!
+EVENT/india/level1.EVT:6:0	7f31fa4bfa7b	Rank-Up Bonus 1
+EVENT/india/level2.EVT:19:0	ad59732d5177	Congratulations!%nWe ranked up! Bonus: ¥4 million.%nMove to a new location or buy whatever you like!
+EVENT/india/level2.EVT:6:0	a4b1443df56b	Rank-Up Bonus 2
+EVENT/india/level3.EVT:19:0	742d23cc8519	Congratulations!%nWe ranked up! Bonus: ¥5 million.%nMove to a new location or buy whatever you like!
+EVENT/india/level3.EVT:6:0	e3a24bd6df82	Rank-Up Bonus 3
+EVENT/india/level4.EVT:19:0	cb99983e56d7	Congratulations!%nWe ranked up! Bonus: ¥7 million.%nMove to a new location or buy whatever you like!
+EVENT/india/level4.EVT:6:0	821cc17724f5	Rank-Up Bonus 4
+EVENT/india/level5.EVT:19:0	930dc7d497ff	Congratulations!%nWe ranked up! Bonus: ¥10 million.%nMove to a new location or buy whatever you like!
+EVENT/india/level5.EVT:6:0	d215fcc0efa9	Rank-Up Bonus 5
+EVENT/india/rank1.EVT:19:0	b867340e21d1	We're No.1 in the magazine's food rankings! Bonus: ¥2 million.
+EVENT/india/rank1.EVT:6:0	0420f2831942	Local Mag No.1
+EVENT/india/rankfst.EVT:20:0	cb7feed34e97	The day we've waited for!%nNo.1 in the magazine's food rankings for the first time! Bonus: ¥1 million.
+EVENT/india/rankfst.EVT:6:0	8de1d86d4d30	First Local Mag No.1
+EVENT/india/rankin.EVT:19:0	679b6755364f	We made the magazine's food rankings! Bonus: ¥1 million.
+EVENT/india/rankin.EVT:6:0	7b6859a1f83c	Local Mag Ranked
+EVENT/india/rankinfs.EVT:19:0	741cf3c18b65	Hooray! Isn't that our restaurant?!%nFirst time in the local mag rankings: a ¥500,000 bonus!
+EVENT/india/rankinfs.EVT:6:0	0259283a89d6	First Local Mag Ranking
+EVENT/india/reji1.EVT:19:0	b21d7e2dafc4	'Hand over all the cash!'%nToday's sales were all stolen.%nBoss, I think we'd better get a security camera!
+EVENT/india/reji1.EVT:6:0	564042b391cd	Register Robbery
+EVENT/india/reji2.EVT:19:0	6baf896775f2	'Quiet! Just hand over the money.'%nAaah! Robbery!%nBut the robber saw our security camera and fled.
+EVENT/india/reji2.EVT:6:0	564042b391cd	Register Robbery
+EVENT/india/soujinin.EVT:19:0	5ed49e20fd87	The cleaning company is here.
+EVENT/india/soujinin.EVT:6:0	d5507251fc74	Cleaners Arrive
+EVENT/india/tvcome.EVT:19:0	7aa31cd0335b	Great! A TV crew came to interview us!%nWe're sure to get a lot better known.
+EVENT/india/tvcome.EVT:6:0	041262a16e05	TV Coverage
+EVENT/india/yachin1.EVT:19:0	f5b3cb259e1a	What? Are you serious, landlord?%nThe rent is now 1.2 times what it was.
+EVENT/india/yachin1.EVT:6:0	3600b66d81e6	Rent Increase
+EVENT/india/yame.EVT:23:0	bf36055e19d0	Oh no, you're kidding!%nA staff member quit for no reason.%nWell... never mind. Let's reassign everyone's areas, quick.
+EVENT/india/yame.EVT:6:0	9349757211f4	Staff Quits
+EVENT/india/zashi.EVT:19:0	e693882d278e	A trend magazine reporter came to interview us.%nThat should make us a lot better known.
+EVENT/india/zashi.EVT:6:0	e02f1b5dd586	Magazine Interview
+EVENT/italy/aircom.EVT:20:0	f5a7d0200380	Oh no, the A/C broke down. Until it's fixed, it's as hot or cold inside as out.%nIt's spoiling the guests' meals.
+EVENT/italy/aircom.EVT:6:0	149e856aa7a3	A/C Breakdown
+EVENT/italy/boomi1.EVT:19:0	6ab957a5cdbb	Italian food is suddenly all the rage around the world.
+EVENT/italy/boomi1.EVT:6:0	1c5203f50a72	Italian Food Boom
+EVENT/italy/boomk1.EVT:19:0	5fcd81d5c694	African food is suddenly all the rage around the world.
+EVENT/italy/boomk1.EVT:6:0	38a7d69b2e0e	African Food Boom
+EVENT/italy/boya1.EVT:20:0	ae0f2ed1dcfe	Aaah, a fire!%nLuckily our fire safety equipment kept the loss to ¥5,000.%nThe guests were evacuated. Let's tidy up and reopen!
+EVENT/italy/boya1.EVT:6:0	aecd1a64748e	Kitchen Fire 1
+EVENT/italy/boya2.EVT:20:0	7e3f991c1618	Aaaaah! A fire!%nWith no fire safety equipment, we lost ¥800,000.%nSigh... what a mess.
+EVENT/italy/boya2.EVT:6:0	00182c7a64d3	Kitchen Fire 2
+EVENT/italy/dorobo.EVT:23:0	5efd0750fba0	Oh no, you're kidding!%nLooks like we've been burgled.%nYesterday's takings are all gone. I wonder if anything else was taken.
+EVENT/italy/dorobo.EVT:6:0	6e4a5831fccd	Night Burglary
+EVENT/italy/goki.EVT:19:0	f169eeff5f8e	Yikes! A cockroach! Are the restrooms too dirty?%nIt put the guests off their food.
+EVENT/italy/goki.EVT:6:0	0dfa1e348587	Cockroach Sighting
+EVENT/italy/goto1.EVT:24:0	c33c606ae292	'We're the infamous Restaurant Wolves! Hand over ¥1 million!!'%nArgh... ¥1 million in cash plus today's sales, all taken. What is the world coming to!
+EVENT/italy/goto1.EVT:6:0	826b5faaecf9	Armed Robbery
+EVENT/italy/goto2.EVT:24:0	9144dcf9533e	'We're the infamous Restaurant Wolves! What are you staring at? Never seen a crook?'%nR-r-r-robbery!%nPhew, close call! They saw our security company sign and camera and ran for it.
+EVENT/italy/goto2.EVT:6:0	0680272592e6	Fierce Robbers
+EVENT/italy/gus.EVT:20:0	ff039e3c5a69	Hey, do you smell gas? We'd better pay ¥5,000 to get it fixed, quick.%nThe guests have lost their appetite.
+EVENT/italy/gus.EVT:6:0	a5288a251145	Gas Leak
+EVENT/italy/hoken1.EVT:19:0	0d90e72e3783	Surprise health inspection.%nThe place was a bit dirty: we got fined.%nLoss: ¥5,000.
+EVENT/italy/hoken1.EVT:6:0	91ccf4c48a5c	Health Inspection 1
+EVENT/italy/hoken2.EVT:19:0	80883be06e7d	Surprise health inspection.%nNothing to improve.%nOf course! We keep this place spotless.
+EVENT/italy/hoken2.EVT:6:0	3f8bbf9fff76	Health Inspection 2
+EVENT/italy/hoken3.EVT:19:0	d577e0debe60	Uh-oh! A health inspection!%nThe place was filthy: a fine for a serious violation.%nLoss: ¥25,000.%nRemember to clean properly next time.
+EVENT/italy/hoken3.EVT:6:0	f85019300da3	Health Inspection 3
+EVENT/italy/kakaku1.EVT:19:0	9fb7568af3f6	Hard times! Food now costs %%.1f times the usual price.%nThese prices will last 3 days.
+EVENT/italy/kakaku1.EVT:6:0	31c6b62913a3	Food Prices Soar
+EVENT/italy/kakaku2.EVT:18:0	f28f9c41edc8	Wow! A bumper harvest!%nFood now costs %%.1f times the usual price.%nThese prices will last 3 days.
+EVENT/italy/kakaku2.EVT:6:0	93f7e5be0666	Food Prices Drop
+EVENT/italy/kuinige.EVT:22:0	007686428c43	Hey, that guy left without paying!%nThe rotten jerk!%nThe other guests are upset.
+EVENT/italy/kuinige.EVT:6:0	d9e9a3205c31	Dine and Dash
+EVENT/italy/level1.EVT:19:0	a45f90336ac8	Congratulations!%nWe ranked up! Bonus: ¥3 million.%nMove to a new location or buy whatever you like!
+EVENT/italy/level1.EVT:6:0	7f31fa4bfa7b	Rank-Up Bonus 1
+EVENT/italy/level2.EVT:19:0	ad59732d5177	Congratulations!%nWe ranked up! Bonus: ¥4 million.%nMove to a new location or buy whatever you like!
+EVENT/italy/level2.EVT:6:0	a4b1443df56b	Rank-Up Bonus 2
+EVENT/italy/level3.EVT:19:0	742d23cc8519	Congratulations!%nWe ranked up! Bonus: ¥5 million.%nMove to a new location or buy whatever you like!
+EVENT/italy/level3.EVT:6:0	e3a24bd6df82	Rank-Up Bonus 3
+EVENT/italy/level4.EVT:19:0	cb99983e56d7	Congratulations!%nWe ranked up! Bonus: ¥7 million.%nMove to a new location or buy whatever you like!
+EVENT/italy/level4.EVT:6:0	821cc17724f5	Rank-Up Bonus 4
+EVENT/italy/level5.EVT:19:0	930dc7d497ff	Congratulations!%nWe ranked up! Bonus: ¥10 million.%nMove to a new location or buy whatever you like!
+EVENT/italy/level5.EVT:6:0	d215fcc0efa9	Rank-Up Bonus 5
+EVENT/italy/rank1.EVT:19:0	b867340e21d1	We're No.1 in the magazine's food rankings! Bonus: ¥2 million.
+EVENT/italy/rank1.EVT:6:0	0420f2831942	Local Mag No.1
+EVENT/italy/rankfst.EVT:20:0	cb7feed34e97	The day we've waited for!%nNo.1 in the magazine's food rankings for the first time! Bonus: ¥1 million.
+EVENT/italy/rankfst.EVT:6:0	8de1d86d4d30	First Local Mag No.1
+EVENT/italy/rankin.EVT:19:0	679b6755364f	We made the magazine's food rankings! Bonus: ¥1 million.
+EVENT/italy/rankin.EVT:6:0	7b6859a1f83c	Local Mag Ranked
+EVENT/italy/rankinfs.EVT:19:0	741cf3c18b65	Hooray! Isn't that our restaurant?!%nFirst time in the local mag rankings: a ¥500,000 bonus!
+EVENT/italy/rankinfs.EVT:6:0	0259283a89d6	First Local Mag Ranking
+EVENT/italy/reji1.EVT:19:0	b21d7e2dafc4	'Hand over all the cash!'%nToday's sales were all stolen.%nBoss, I think we'd better get a security camera!
+EVENT/italy/reji1.EVT:6:0	564042b391cd	Register Robbery
+EVENT/italy/reji2.EVT:19:0	6baf896775f2	'Quiet! Just hand over the money.'%nAaah! Robbery!%nBut the robber saw our security camera and fled.
+EVENT/italy/reji2.EVT:6:0	564042b391cd	Register Robbery
+EVENT/italy/soujinin.EVT:19:0	5ed49e20fd87	The cleaning company is here.
+EVENT/italy/soujinin.EVT:6:0	d5507251fc74	Cleaners Arrive
+EVENT/italy/tvcome.EVT:19:0	7aa31cd0335b	Great! A TV crew came to interview us!%nWe're sure to get a lot better known.
+EVENT/italy/tvcome.EVT:6:0	041262a16e05	TV Coverage
+EVENT/italy/yachin1.EVT:19:0	f5b3cb259e1a	What? Are you serious, landlord?%nThe rent is now 1.2 times what it was.
+EVENT/italy/yachin1.EVT:6:0	3600b66d81e6	Rent Increase
+EVENT/italy/yame.EVT:23:0	bf36055e19d0	Oh no, you're kidding!%nA staff member quit for no reason.%nWell... never mind. Let's reassign everyone's areas, quick.
+EVENT/italy/yame.EVT:6:0	9349757211f4	Staff Quits
+EVENT/italy/zashi.EVT:19:0	e693882d278e	A trend magazine reporter came to interview us.%nThat should make us a lot better known.
+EVENT/italy/zashi.EVT:6:0	e02f1b5dd586	Magazine Interview
+EVENT/japan/aircom.EVT:20:0	f5a7d0200380	Oh no, the A/C broke down. Until it's fixed, it's as hot or cold inside as out.%nIt's spoiling the guests' meals.
+EVENT/japan/aircom.EVT:6:0	149e856aa7a3	A/C Breakdown
+EVENT/japan/boomi1.EVT:19:0	6ab957a5cdbb	Italian food is suddenly all the rage around the world.
+EVENT/japan/boomi1.EVT:6:0	1c5203f50a72	Italian Food Boom
+EVENT/japan/boomk1.EVT:19:0	5fcd81d5c694	African food is suddenly all the rage around the world.
+EVENT/japan/boomk1.EVT:6:0	38a7d69b2e0e	African Food Boom
+EVENT/japan/boya1.EVT:20:0	ae0f2ed1dcfe	Aaah, a fire!%nLuckily our fire safety equipment kept the loss to ¥5,000.%nThe guests were evacuated. Let's tidy up and reopen!
+EVENT/japan/boya1.EVT:6:0	aecd1a64748e	Kitchen Fire 1
+EVENT/japan/boya2.EVT:20:0	7e3f991c1618	Aaaaah! A fire!%nWith no fire safety equipment, we lost ¥800,000.%nSigh... what a mess.
+EVENT/japan/boya2.EVT:6:0	00182c7a64d3	Kitchen Fire 2
+EVENT/japan/dorobo.EVT:23:0	5efd0750fba0	Oh no, you're kidding!%nLooks like we've been burgled.%nYesterday's takings are all gone. I wonder if anything else was taken.
+EVENT/japan/dorobo.EVT:6:0	6e4a5831fccd	Night Burglary
+EVENT/japan/goki.EVT:19:0	f169eeff5f8e	Yikes! A cockroach! Are the restrooms too dirty?%nIt put the guests off their food.
+EVENT/japan/goki.EVT:6:0	0dfa1e348587	Cockroach Sighting
+EVENT/japan/goto1.EVT:24:0	c33c606ae292	'We're the infamous Restaurant Wolves! Hand over ¥1 million!!'%nArgh... ¥1 million in cash plus today's sales, all taken. What is the world coming to!
+EVENT/japan/goto1.EVT:6:0	826b5faaecf9	Armed Robbery
+EVENT/japan/goto2.EVT:24:0	9144dcf9533e	'We're the infamous Restaurant Wolves! What are you staring at? Never seen a crook?'%nR-r-r-robbery!%nPhew, close call! They saw our security company sign and camera and ran for it.
+EVENT/japan/goto2.EVT:6:0	0680272592e6	Fierce Robbers
+EVENT/japan/grw_ent.EVT:18:0	c02d8c25fd8c	The Greatest Restaurant in the World!!!%nYour restaurant has been nominated!!
+EVENT/japan/grw_ent.EVT:6:0	24b8bf9d3abf	Nominated
+EVENT/japan/grw_get.EVT:18:0	117be62fb26d	The Greatest Restaurant in the World!!!%nYour restaurant won!!!!
+EVENT/japan/grw_get.EVT:6:0	cbb86b236844	Award Won
+EVENT/japan/gus.EVT:20:0	ff039e3c5a69	Hey, do you smell gas? We'd better pay ¥5,000 to get it fixed, quick.%nThe guests have lost their appetite.
+EVENT/japan/gus.EVT:6:0	a5288a251145	Gas Leak
+EVENT/japan/hoken1.EVT:19:0	0d90e72e3783	Surprise health inspection.%nThe place was a bit dirty: we got fined.%nLoss: ¥5,000.
+EVENT/japan/hoken1.EVT:6:0	91ccf4c48a5c	Health Inspection 1
+EVENT/japan/hoken2.EVT:19:0	80883be06e7d	Surprise health inspection.%nNothing to improve.%nOf course! We keep this place spotless.
+EVENT/japan/hoken2.EVT:6:0	3f8bbf9fff76	Health Inspection 2
+EVENT/japan/hoken3.EVT:19:0	d577e0debe60	Uh-oh! A health inspection!%nThe place was filthy: a fine for a serious violation.%nLoss: ¥25,000.%nRemember to clean properly next time.
+EVENT/japan/hoken3.EVT:6:0	f85019300da3	Health Inspection 3
+EVENT/japan/kakaku1.EVT:19:0	9fb7568af3f6	Hard times! Food now costs %%.1f times the usual price.%nThese prices will last 3 days.
+EVENT/japan/kakaku1.EVT:6:0	31c6b62913a3	Food Prices Soar
+EVENT/japan/kakaku2.EVT:18:0	f28f9c41edc8	Wow! A bumper harvest!%nFood now costs %%.1f times the usual price.%nThese prices will last 3 days.
+EVENT/japan/kakaku2.EVT:6:0	93f7e5be0666	Food Prices Drop
+EVENT/japan/kuinige.EVT:22:0	007686428c43	Hey, that guy left without paying!%nThe rotten jerk!%nThe other guests are upset.
+EVENT/japan/kuinige.EVT:6:0	d9e9a3205c31	Dine and Dash
+EVENT/japan/level1.EVT:19:0	a45f90336ac8	Congratulations!%nWe ranked up! Bonus: ¥3 million.%nMove to a new location or buy whatever you like!
+EVENT/japan/level1.EVT:6:0	7f31fa4bfa7b	Rank-Up Bonus 1
+EVENT/japan/level2.EVT:19:0	ad59732d5177	Congratulations!%nWe ranked up! Bonus: ¥4 million.%nMove to a new location or buy whatever you like!
+EVENT/japan/level2.EVT:6:0	a4b1443df56b	Rank-Up Bonus 2
+EVENT/japan/level3.EVT:19:0	742d23cc8519	Congratulations!%nWe ranked up! Bonus: ¥5 million.%nMove to a new location or buy whatever you like!
+EVENT/japan/level3.EVT:6:0	e3a24bd6df82	Rank-Up Bonus 3
+EVENT/japan/level4.EVT:19:0	cb99983e56d7	Congratulations!%nWe ranked up! Bonus: ¥7 million.%nMove to a new location or buy whatever you like!
+EVENT/japan/level4.EVT:6:0	821cc17724f5	Rank-Up Bonus 4
+EVENT/japan/level5.EVT:19:0	930dc7d497ff	Congratulations!%nWe ranked up! Bonus: ¥10 million.%nMove to a new location or buy whatever you like!
+EVENT/japan/level5.EVT:6:0	d215fcc0efa9	Rank-Up Bonus 5
+EVENT/japan/rank1.EVT:19:0	b867340e21d1	We're No.1 in the magazine's food rankings! Bonus: ¥2 million.
+EVENT/japan/rank1.EVT:6:0	0420f2831942	Local Mag No.1
+EVENT/japan/rankfst.EVT:20:0	cb7feed34e97	The day we've waited for!%nNo.1 in the magazine's food rankings for the first time! Bonus: ¥1 million.
+EVENT/japan/rankfst.EVT:6:0	8de1d86d4d30	First Local Mag No.1
+EVENT/japan/rankin.EVT:19:0	679b6755364f	We made the magazine's food rankings! Bonus: ¥1 million.
+EVENT/japan/rankin.EVT:6:0	7b6859a1f83c	Local Mag Ranked
+EVENT/japan/rankinfs.EVT:19:0	741cf3c18b65	Hooray! Isn't that our restaurant?!%nFirst time in the local mag rankings: a ¥500,000 bonus!
+EVENT/japan/rankinfs.EVT:6:0	0259283a89d6	First Local Mag Ranking
+EVENT/japan/reji1.EVT:19:0	b21d7e2dafc4	'Hand over all the cash!'%nToday's sales were all stolen.%nBoss, I think we'd better get a security camera!
+EVENT/japan/reji1.EVT:6:0	564042b391cd	Register Robbery
+EVENT/japan/reji2.EVT:19:0	6baf896775f2	'Quiet! Just hand over the money.'%nAaah! Robbery!%nBut the robber saw our security camera and fled.
+EVENT/japan/reji2.EVT:6:0	564042b391cd	Register Robbery
+EVENT/japan/soujinin.EVT:19:0	5ed49e20fd87	The cleaning company is here.
+EVENT/japan/soujinin.EVT:6:0	d5507251fc74	Cleaners Arrive
+EVENT/japan/tvcome.EVT:19:0	7aa31cd0335b	Great! A TV crew came to interview us!%nWe're sure to get a lot better known.
+EVENT/japan/tvcome.EVT:6:0	041262a16e05	TV Coverage
+EVENT/japan/yachin1.EVT:19:0	f5b3cb259e1a	What? Are you serious, landlord?%nThe rent is now 1.2 times what it was.
+EVENT/japan/yachin1.EVT:6:0	3600b66d81e6	Rent Increase
+EVENT/japan/yame.EVT:23:0	bf36055e19d0	Oh no, you're kidding!%nA staff member quit for no reason.%nWell... never mind. Let's reassign everyone's areas, quick.
+EVENT/japan/yame.EVT:6:0	9349757211f4	Staff Quits
+EVENT/japan/zashi.EVT:19:0	e693882d278e	A trend magazine reporter came to interview us.%nThat should make us a lot better known.
+EVENT/japan/zashi.EVT:6:0	e02f1b5dd586	Magazine Interview
+EVENT/kenia/aircom.EVT:20:0	f5a7d0200380	Oh no, the A/C broke down. Until it's fixed, it's as hot or cold inside as out.%nIt's spoiling the guests' meals.
+EVENT/kenia/aircom.EVT:6:0	149e856aa7a3	A/C Breakdown
+EVENT/kenia/boomi1.EVT:19:0	6ab957a5cdbb	Italian food is suddenly all the rage around the world.
+EVENT/kenia/boomi1.EVT:6:0	1c5203f50a72	Italian Food Boom
+EVENT/kenia/boomk1.EVT:19:0	5fcd81d5c694	African food is suddenly all the rage around the world.
+EVENT/kenia/boomk1.EVT:6:0	38a7d69b2e0e	African Food Boom
+EVENT/kenia/boya1.EVT:20:0	ae0f2ed1dcfe	Aaah, a fire!%nLuckily our fire safety equipment kept the loss to ¥5,000.%nThe guests were evacuated. Let's tidy up and reopen!
+EVENT/kenia/boya1.EVT:6:0	aecd1a64748e	Kitchen Fire 1
+EVENT/kenia/boya2.EVT:20:0	7e3f991c1618	Aaaaah! A fire!%nWith no fire safety equipment, we lost ¥800,000.%nSigh... what a mess.
+EVENT/kenia/boya2.EVT:6:0	00182c7a64d3	Kitchen Fire 2
+EVENT/kenia/dorobo.EVT:23:0	5efd0750fba0	Oh no, you're kidding!%nLooks like we've been burgled.%nYesterday's takings are all gone. I wonder if anything else was taken.
+EVENT/kenia/dorobo.EVT:6:0	6e4a5831fccd	Night Burglary
+EVENT/kenia/goki.EVT:19:0	f169eeff5f8e	Yikes! A cockroach! Are the restrooms too dirty?%nIt put the guests off their food.
+EVENT/kenia/goki.EVT:6:0	0dfa1e348587	Cockroach Sighting
+EVENT/kenia/goto1.EVT:24:0	c33c606ae292	'We're the infamous Restaurant Wolves! Hand over ¥1 million!!'%nArgh... ¥1 million in cash plus today's sales, all taken. What is the world coming to!
+EVENT/kenia/goto1.EVT:6:0	826b5faaecf9	Armed Robbery
+EVENT/kenia/goto2.EVT:24:0	9144dcf9533e	'We're the infamous Restaurant Wolves! What are you staring at? Never seen a crook?'%nR-r-r-robbery!%nPhew, close call! They saw our security company sign and camera and ran for it.
+EVENT/kenia/goto2.EVT:6:0	0680272592e6	Fierce Robbers
+EVENT/kenia/gus.EVT:20:0	ff039e3c5a69	Hey, do you smell gas? We'd better pay ¥5,000 to get it fixed, quick.%nThe guests have lost their appetite.
+EVENT/kenia/gus.EVT:6:0	a5288a251145	Gas Leak
+EVENT/kenia/hoken1.EVT:19:0	0d90e72e3783	Surprise health inspection.%nThe place was a bit dirty: we got fined.%nLoss: ¥5,000.
+EVENT/kenia/hoken1.EVT:6:0	91ccf4c48a5c	Health Inspection 1
+EVENT/kenia/hoken2.EVT:19:0	80883be06e7d	Surprise health inspection.%nNothing to improve.%nOf course! We keep this place spotless.
+EVENT/kenia/hoken2.EVT:6:0	3f8bbf9fff76	Health Inspection 2
+EVENT/kenia/hoken3.EVT:19:0	d577e0debe60	Uh-oh! A health inspection!%nThe place was filthy: a fine for a serious violation.%nLoss: ¥25,000.%nRemember to clean properly next time.
+EVENT/kenia/hoken3.EVT:6:0	f85019300da3	Health Inspection 3
+EVENT/kenia/kakaku1.EVT:19:0	9fb7568af3f6	Hard times! Food now costs %%.1f times the usual price.%nThese prices will last 3 days.
+EVENT/kenia/kakaku1.EVT:6:0	31c6b62913a3	Food Prices Soar
+EVENT/kenia/kakaku2.EVT:18:0	f28f9c41edc8	Wow! A bumper harvest!%nFood now costs %%.1f times the usual price.%nThese prices will last 3 days.
+EVENT/kenia/kakaku2.EVT:6:0	93f7e5be0666	Food Prices Drop
+EVENT/kenia/kuinige.EVT:22:0	007686428c43	Hey, that guy left without paying!%nThe rotten jerk!%nThe other guests are upset.
+EVENT/kenia/kuinige.EVT:6:0	d9e9a3205c31	Dine and Dash
+EVENT/kenia/level1.EVT:19:0	a45f90336ac8	Congratulations!%nWe ranked up! Bonus: ¥3 million.%nMove to a new location or buy whatever you like!
+EVENT/kenia/level1.EVT:6:0	7f31fa4bfa7b	Rank-Up Bonus 1
+EVENT/kenia/level2.EVT:19:0	ad59732d5177	Congratulations!%nWe ranked up! Bonus: ¥4 million.%nMove to a new location or buy whatever you like!
+EVENT/kenia/level2.EVT:6:0	a4b1443df56b	Rank-Up Bonus 2
+EVENT/kenia/level3.EVT:19:0	742d23cc8519	Congratulations!%nWe ranked up! Bonus: ¥5 million.%nMove to a new location or buy whatever you like!
+EVENT/kenia/level3.EVT:6:0	e3a24bd6df82	Rank-Up Bonus 3
+EVENT/kenia/level4.EVT:19:0	cb99983e56d7	Congratulations!%nWe ranked up! Bonus: ¥7 million.%nMove to a new location or buy whatever you like!
+EVENT/kenia/level4.EVT:6:0	821cc17724f5	Rank-Up Bonus 4
+EVENT/kenia/level5.EVT:19:0	930dc7d497ff	Congratulations!%nWe ranked up! Bonus: ¥10 million.%nMove to a new location or buy whatever you like!
+EVENT/kenia/level5.EVT:6:0	d215fcc0efa9	Rank-Up Bonus 5
+EVENT/kenia/rank1.EVT:19:0	b867340e21d1	We're No.1 in the magazine's food rankings! Bonus: ¥2 million.
+EVENT/kenia/rank1.EVT:6:0	0420f2831942	Local Mag No.1
+EVENT/kenia/rankfst.EVT:20:0	cb7feed34e97	The day we've waited for!%nNo.1 in the magazine's food rankings for the first time! Bonus: ¥1 million.
+EVENT/kenia/rankfst.EVT:6:0	8de1d86d4d30	First Local Mag No.1
+EVENT/kenia/rankin.EVT:19:0	679b6755364f	We made the magazine's food rankings! Bonus: ¥1 million.
+EVENT/kenia/rankin.EVT:6:0	7b6859a1f83c	Local Mag Ranked
+EVENT/kenia/rankinfs.EVT:19:0	741cf3c18b65	Hooray! Isn't that our restaurant?!%nFirst time in the local mag rankings: a ¥500,000 bonus!
+EVENT/kenia/rankinfs.EVT:6:0	0259283a89d6	First Local Mag Ranking
+EVENT/kenia/reji1.EVT:19:0	b21d7e2dafc4	'Hand over all the cash!'%nToday's sales were all stolen.%nBoss, I think we'd better get a security camera!
+EVENT/kenia/reji1.EVT:6:0	564042b391cd	Register Robbery
+EVENT/kenia/reji2.EVT:19:0	6baf896775f2	'Quiet! Just hand over the money.'%nAaah! Robbery!%nBut the robber saw our security camera and fled.
+EVENT/kenia/reji2.EVT:6:0	564042b391cd	Register Robbery
+EVENT/kenia/soujinin.EVT:19:0	5ed49e20fd87	The cleaning company is here.
+EVENT/kenia/soujinin.EVT:6:0	d5507251fc74	Cleaners Arrive
+EVENT/kenia/tvcome.EVT:19:0	7aa31cd0335b	Great! A TV crew came to interview us!%nWe're sure to get a lot better known.
+EVENT/kenia/tvcome.EVT:6:0	041262a16e05	TV Coverage
+EVENT/kenia/yachin1.EVT:19:0	f5b3cb259e1a	What? Are you serious, landlord?%nThe rent is now 1.2 times what it was.
+EVENT/kenia/yachin1.EVT:6:0	3600b66d81e6	Rent Increase
+EVENT/kenia/yame.EVT:23:0	bf36055e19d0	Oh no, you're kidding!%nA staff member quit for no reason.%nWell... never mind. Let's reassign everyone's areas, quick.
+EVENT/kenia/yame.EVT:6:0	9349757211f4	Staff Quits
+EVENT/kenia/zashi.EVT:19:0	e693882d278e	A trend magazine reporter came to interview us.%nThat should make us a lot better known.
+EVENT/kenia/zashi.EVT:6:0	e02f1b5dd586	Magazine Interview

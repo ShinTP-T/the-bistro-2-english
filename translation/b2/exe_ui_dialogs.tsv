@@ -1,0 +1,626 @@
+id	sha1	en
+dlg:100:0:65535	8a28799d5a00	The Bistro 2
+dlg:100:3:65535	a3799e5fc429	The Bistro 2 - Taiwanese Edition
+dlg:100:4:65535	9f6eb2cc3b5b	Copyright (C) 1999\nWayi International Co., Ltd.
+dlg:100:title	d931a609faf6	About The Bistro 2
+dlg:130:0:2	d52d86efaa62	Cancel
+dlg:130:10:65535	29c8066f919b	Item:
+dlg:130:12:1391	d3d6b1ad6c0d	Decide where each waiter (circle) stands.\nIf you have 2+ waiters, assign each one tables, the register and seating.
+dlg:130:2:1006	1d5393d3e697	Reserve
+dlg:130:3:1008	e499c8e618f4	Order
+dlg:130:7:65535	6f64eb24b9cf	Type:
+dlg:130:9:65535	d9f578dfe058	Waiter:
+dlg:130:title	922bcae446fd	Floor Layout
+dlg:133:0:65535	86eb778f99d9	Background Music
+dlg:133:14:65535	228d1135f1c3	Day Off
+dlg:133:17:65535	679ff18d2426	Air Conditioning
+dlg:133:1:65535	13af49ab6561	Security
+dlg:133:22:65535	7dacc67a46d6	Room temp:
+dlg:133:24:65535	e4e2aef8bc11	C
+dlg:133:25:1032	2c11129daacd	Cameras
+dlg:133:26:1033	90482663d0b5	Fire Safety
+dlg:133:27:1034	4fe9952db8b1	Infrared Alarm
+dlg:133:28:1035	79e9b8f9dbc9	Guard Service
+dlg:133:2:65535	5a3f77b50f65	Business Hours
+dlg:133:31:65535	ec978b92aa5c	Waiter
+dlg:133:34:65535	c945fee27883	Waitress
+dlg:133:35:65535	3b9dc6ffc288	Uniforms
+dlg:133:36:65535	fbac5e963dce	Auto A/C
+dlg:133:37:65535	775bd38e5fde	Auto A/C costs ¥500 a day.
+dlg:133:3:65535	7041c079656d	:
+dlg:133:4:65535	9608a70165d3	~
+dlg:133:5:65535	7041c079656d	:
+dlg:133:title	49d5334210c4	General Settings
+dlg:134:10:1007	a3c06c7da29a	Build
+dlg:134:13:65535	977426103c0f	Cost:
+dlg:134:14:65535	a053a1093017	Upkeep:
+dlg:134:15:65535	052742b32818	Work days:
+dlg:134:19:65535	55c146b6c293	d
+dlg:134:1:65535	cf1f607f4fcb	Exterior Style
+dlg:134:20:65535	977426103c0f	Cost:
+dlg:134:21:65535	a053a1093017	Upkeep:
+dlg:134:22:65535	052742b32818	Work days:
+dlg:134:26:65535	55c146b6c293	d
+dlg:134:5:1006	a3c06c7da29a	Build
+dlg:134:6:65535	910418c6dbb8	Entrance Style
+dlg:134:title	aa39cef355ce	Change Exterior
+dlg:135:10:1046	a3c06c7da29a	Build
+dlg:135:13:65535	977426103c0f	Cost:
+dlg:135:14:65535	a053a1093017	Upkeep:
+dlg:135:15:65535	052742b32818	Work days:
+dlg:135:19:65535	55c146b6c293	d
+dlg:135:1:65535	e8f174c208f9	Interior Style
+dlg:135:20:65535	977426103c0f	Cost:
+dlg:135:21:65535	a053a1093017	Upkeep:
+dlg:135:22:65535	052742b32818	Work days:
+dlg:135:26:65535	55c146b6c293	d
+dlg:135:5:1045	a3c06c7da29a	Build
+dlg:135:6:65535	223e898dbb25	Floor/Carpet Style
+dlg:135:title	f595d0cb99cd	Change Interior
+dlg:136:1:65535	2a2dfc1bb8b8	Decor / Table Sets
+dlg:136:2:65535	d45818e167bb	Storage
+dlg:136:title	764990b66b64	Place Items
+dlg:137:10:65535	4db1ed316347	Upkeep ¥5,000/mo
+dlg:137:11:65535	90482663d0b5	Fire Safety
+dlg:137:12:65535	1e27d9a12705	¥400,000
+dlg:137:13:65535	4db1ed316347	Upkeep ¥5,000/mo
+dlg:137:14:65535	155c26c695ac	Infrared Alarm
+dlg:137:15:65535	fba40ec2a0ce	¥800,000
+dlg:137:16:65535	0da1da8a97b2	Upkeep ¥10,000/mo
+dlg:137:17:65535	2ddb2d40cf7c	Guard Service
+dlg:137:18:65535	5aa99cac951b	¥2,000,000
+dlg:137:19:65535	ea5bf54536a9	Upkeep ¥15,000/mo
+dlg:137:1:65535	632d07550dc0	Equipment
+dlg:137:20:1006	d7e9aa3211e3	Buy
+dlg:137:21:1007	d7e9aa3211e3	Buy
+dlg:137:22:1008	d7e9aa3211e3	Buy
+dlg:137:23:1009	d7e9aa3211e3	Buy
+dlg:137:24:1321	7d61765904d9	Remove
+dlg:137:25:1365	99a015fc78c1	Item
+dlg:137:2:65535	cdf95cfe457f	Buy Security Equipment
+dlg:137:8:65535	2c11129daacd	Cameras
+dlg:137:9:65535	1e27d9a12705	¥400,000
+dlg:137:title	632d07550dc0	Equipment
+dlg:138:10:1331	129255f39e32	Location
+dlg:138:3:1006	db84691077a3	Move Here
+dlg:138:8:65535	36798bf40172	Dep.
+dlg:138:9:65535	34d1eb11c51e	Rent
+dlg:138:title	691ff7f00de3	Location
+dlg:139:10:1169	51dff51c2ce6	Dish 1
+dlg:139:11:1171	51dff51c2ce6	Dish 1
+dlg:139:12:1174	51dff51c2ce6	Dish 1
+dlg:139:1:65535	8896e5dff623	(Guests per hour)
+dlg:139:27:1303	7ef626615838	guests
+dlg:139:28:1305	7ef626615838	guests
+dlg:139:29:1306	7ef626615838	guests
+dlg:139:2:65535	bb41a5913233	Guests so far
+dlg:139:30:1308	7ef626615838	guests
+dlg:139:31:1310	7ef626615838	guests
+dlg:139:32:65535	51b911aeb633	Reservations
+dlg:139:33:65535	cd3e09644179	Food cost
+dlg:139:35:65535	525b6faff68b	Gross
+dlg:139:3:65535	14682c9189e4	Sales
+dlg:139:6:65535	3a8586cbb416	Today's\nTop 5 Dishes
+dlg:139:7:1165	51dff51c2ce6	Dish 1
+dlg:139:9:1167	51dff51c2ce6	Dish 1
+dlg:139:title	1245d1e5209c	Today's Data
+dlg:140:10:65535	8f06347ae241	Top 10 Guest Types
+dlg:140:1:65535	f2e02792319e	(Guest types by day)
+dlg:140:2:65535	13f98ce3d7a2	Guests to date
+dlg:140:31:65535	b005e157edd7	Top 10 Dishes
+dlg:140:32:1165	51dff51c2ce6	Dish 1
+dlg:140:33:1167	51dff51c2ce6	Dish 1
+dlg:140:34:1169	51dff51c2ce6	Dish 1
+dlg:140:35:1171	51dff51c2ce6	Dish 1
+dlg:140:36:1174	51dff51c2ce6	Dish 1
+dlg:140:37:1203	51dff51c2ce6	Dish 1
+dlg:140:38:1205	51dff51c2ce6	Dish 1
+dlg:140:39:1179	51dff51c2ce6	Dish 1
+dlg:140:3:65535	14682c9189e4	Sales
+dlg:140:40:1184	51dff51c2ce6	Dish 1
+dlg:140:41:1189	51dff51c2ce6	Dish 1
+dlg:140:6:65535	cd3e09644179	Food cost
+dlg:140:8:65535	525b6faff68b	Gross
+dlg:140:title	47392e4b4471	This Month's Data
+dlg:141:0:65535	a57ede03f202	Total Guests
+dlg:141:15:1203	51dff51c2ce6	Dish 1
+dlg:141:17:1205	51dff51c2ce6	Dish 1
+dlg:141:19:1179	51dff51c2ce6	Dish 1
+dlg:141:21:1184	51dff51c2ce6	Dish 1
+dlg:141:23:1189	51dff51c2ce6	Dish 1
+dlg:141:25:65535	cd3e09644179	Food cost
+dlg:141:27:65535	525b6faff68b	Gross
+dlg:141:29:65535	8f06347ae241	Top 10 Guest Types
+dlg:141:2:65535	14682c9189e4	Sales
+dlg:141:4:65535	b005e157edd7	Top 10 Dishes
+dlg:141:5:1165	51dff51c2ce6	Dish 1
+dlg:141:6:1167	51dff51c2ce6	Dish 1
+dlg:141:7:1169	51dff51c2ce6	Dish 1
+dlg:141:8:1171	51dff51c2ce6	Dish 1
+dlg:141:9:1174	51dff51c2ce6	Dish 1
+dlg:141:title	b0d1bf1b034d	Overall Data
+dlg:142:0:65535	e400435ca4f0	Your stars:
+dlg:142:10:65535	d63312ac54fa	 
+dlg:142:11:65535	d63312ac54fa	 
+dlg:142:12:65535	d63312ac54fa	 
+dlg:142:13:65535	d63312ac54fa	 
+dlg:142:14:65535	b5aaed577d6e	Magazine features:
+dlg:142:15:65535	c70c9e526546	TV features:
+dlg:142:18:65535	ee06b52d92eb	 
+dlg:142:19:65535	ee06b52d92eb	 
+dlg:142:20:65535	3f1d9442dce4	Top 5 Guest Types
+dlg:142:2:65535	8efcbba9e5de	Current rank:
+dlg:142:31:1327	6614b70cec57	Kiba
+dlg:142:32:1329	6614b70cec57	Kiba
+dlg:142:34:65535	01093515941f	Local rating:
+dlg:142:35:65535	1d42523a4cd1	Visitor rating:
+dlg:142:3:65535	7c29f50702a0	Best ever:
+dlg:142:4:65535	8efcbba9e5de	Current rank:
+dlg:142:5:65535	7c29f50702a0	Best ever:
+dlg:142:title	6975d057c89e	Popularity and Rating
+dlg:143:10:65535	d694d59935a4	Food
+dlg:143:12:65535	af494589f577	Payroll
+dlg:143:14:65535	34d1eb11c51e	Rent
+dlg:143:16:65535	224fcc843bfb	Utilities
+dlg:143:18:65535	96f55098631a	Supplies
+dlg:143:1:65535	383f634db5cc	Month
+dlg:143:20:65535	aea3f14efd5a	Misc
+dlg:143:22:65535	0e57d4503dae	Repayments
+dlg:143:24:65535	3b8768d558a0	Operating Profit
+dlg:143:25:65535	039ddd40c8a8	Bank Interest
+dlg:143:27:65535	15bd7c5f0646	Top 10 Dishes
+dlg:143:28:1247	5f4a2627796a	Classic Hamburg Steak
+dlg:143:2:65535	35a45e528140	Income
+dlg:143:30:1250	5f4a2627796a	Classic Hamburg Steak
+dlg:143:32:1252	5f4a2627796a	Classic Hamburg Steak
+dlg:143:34:1255	5f4a2627796a	Classic Hamburg Steak
+dlg:143:36:1259	5f4a2627796a	Classic Hamburg Steak
+dlg:143:38:1261	5f4a2627796a	Classic Hamburg Steak
+dlg:143:3:65535	14682c9189e4	Sales
+dlg:143:40:1264	5f4a2627796a	Classic Hamburg Steak
+dlg:143:42:1266	5f4a2627796a	Classic Hamburg Steak
+dlg:143:44:1268	5f4a2627796a	Classic Hamburg Steak
+dlg:143:46:1272	5f4a2627796a	Classic Hamburg Steak
+dlg:143:48:65535	4d723ddbc9b8	Net Profit
+dlg:143:4:65535	0561ff314c47	Bonuses/Misc
+dlg:143:50:65535	f4660fb1a50e	Total Guests
+dlg:143:52:65535	64ad68c9ec8b	From Last Month
+dlg:143:53:65535	eebaf442674e	Total
+dlg:143:55:65535	08c106d9533c	Upkeep
+dlg:143:57:65535	eebaf442674e	Total
+dlg:143:7:65535	74362384988d	Total Funds
+dlg:143:9:65535	2701116ccfa4	Expenses
+dlg:143:title	25076598ad20	Monthly Report
+dlg:144:12:1006	1d8b1de61dbc	Add to Menu
+dlg:144:13:1145	7d61765904d9	Remove
+dlg:144:14:1144	a6d6b984e1f8	Current Menu
+dlg:144:title	a6d6b984e1f8	Choose Dishes
+dlg:145:11:65535	8c92c5bc3f91	Cooked by:
+dlg:145:13:65535	ddca26f13579	Order qty:
+dlg:145:16:65535	bbdad5bdcb86	Size
+dlg:145:17:65535	12b029dd5197	Flavor
+dlg:145:18:65535	9015c3cc3b88	Standard time:
+dlg:145:20:1145	7d61765904d9	Remove
+dlg:145:21:1144	a6d6b984e1f8	Current Menu
+dlg:145:23:65535	cbde48f8247f	Cook time:
+dlg:145:28:65535	abc6dc1a0c92	Quality
+dlg:145:29:65535	2a1e50be7060	In stock:
+dlg:145:2:65535	44a5611e385a	Name
+dlg:145:32:65535	a2c4e0c84ba6	Spice
+dlg:145:34:65535	c1323a42a786	Oil
+dlg:145:3:1150	1fd235c6ddc8	Croquettes II
+dlg:145:4:65535	5be141cef1e1	Type
+dlg:145:6:65535	6cafa74b34e7	Cost:
+dlg:145:8:65535	2d8528d399ef	Price:
+dlg:145:title	207cc7b9901a	Dish Settings
+dlg:146:title	884cf07d57d0	Develop New Dishes
+dlg:147:title	b684e726fa0d	Plating
+dlg:148:title	f0c7281f57a7	Staff List
+dlg:149:10:65535	6265a4a07968	 
+dlg:149:11:65535	cb8e6e938876	yrs
+dlg:149:12:65535	cb8e6e938876	yrs
+dlg:149:13:65535	7db57e80ad9d	Wage/hr:
+dlg:149:16:65535	43c187dc584f	yen
+dlg:149:17:65535	e9e884e84721	Leave:
+dlg:149:20:65535	cefe5d6150c7	days/yr
+dlg:149:21:1111	c779d17c7094	Fire
+dlg:149:22:65535	8d8a9d40d943	Satisfaction:
+dlg:149:25:65535	96b26caad55f	mo
+dlg:149:3:65535	04648376f5cc	Age:
+dlg:149:5:65535	c4cb290e6d51	Experience:
+dlg:149:6:65535	6a00b8f43d9b	Years with us:
+dlg:149:title	357630072edc	Waiter
+dlg:150:10:65535	cb8e6e938876	yrs
+dlg:150:11:65535	7db57e80ad9d	Wage/hr:
+dlg:150:14:65535	43c187dc584f	yen
+dlg:150:15:65535	e9e884e84721	Leave:
+dlg:150:18:65535	cefe5d6150c7	days/yr
+dlg:150:19:1111	c779d17c7094	Fire
+dlg:150:20:65535	8d8a9d40d943	Satisfaction:
+dlg:150:23:65535	cb8e6e938876	yrs
+dlg:150:25:65535	96b26caad55f	mo
+dlg:150:3:65535	04648376f5cc	Age:
+dlg:150:5:65535	c4cb290e6d51	Experience:
+dlg:150:6:65535	6a00b8f43d9b	Years with us:
+dlg:150:9:65535	6265a4a07968	 
+dlg:150:title	f351f958ab51	Cook
+dlg:151:10:65535	6265a4a07968	 
+dlg:151:11:65535	cb8e6e938876	yrs
+dlg:151:12:65535	43c187dc584f	yen
+dlg:151:14:1006	b7fb60bd1442	Hire
+dlg:151:3:65535	04648376f5cc	Age:
+dlg:151:5:65535	c4cb290e6d51	Experience:
+dlg:151:6:65535	6f2404ae3e06	Asking/hr:
+dlg:151:title	bc449cbf8fef	Hire Waiter
+dlg:152:10:65535	6265a4a07968	 
+dlg:152:11:65535	cb8e6e938876	yrs
+dlg:152:12:65535	43c187dc584f	yen
+dlg:152:14:1006	b7fb60bd1442	Hire
+dlg:152:3:65535	04648376f5cc	Age:
+dlg:152:5:65535	c4cb290e6d51	Experience:
+dlg:152:6:65535	6f2404ae3e06	Asking/hr:
+dlg:152:title	abc07fdd19c9	Hire Cook
+dlg:153:0:1006	726ac75c6031	Clean Restroom
+dlg:153:10:65535	16418db48c62	Clean
+dlg:153:13:65535	70d3e461c55d	Restroom dirt
+dlg:153:14:65535	16418db48c62	Clean
+dlg:153:16:1144	aa3a9f4f83e6	Roster
+dlg:153:17:65535	e98ca34b6efe	h
+dlg:153:18:65535	0cebeadd6145	min
+dlg:153:19:65535	0b468cc54537	Next cleaning
+dlg:153:21:65535	0dde3038d246	Every
+dlg:153:6:1116	0daf188540f2	Add Cleaner
+dlg:153:7:1117	a7bb50b89ec8	Remove Cleaner
+dlg:153:9:65535	5b1c48d54ac2	Shop dirt
+dlg:153:title	0e9a12400ef6	Cleaning Status
+dlg:154:1:1032	ce60bfdbe36d	Book Tomorrow
+dlg:154:2:65535	712df62b63d0	Last cleaned
+dlg:154:4:65535	d3c1427fb671	days ago.
+dlg:154:5:1096	acdd3913b441	Light Course
+dlg:154:6:1095	7bfa368ad247	Cleaning troubles? Leave them to us! Any grime in your restaurant is gone in one sweep, guaranteed!
+dlg:154:title	3e005791026c	Cleaning Company
+dlg:155:12:4294967295	43c187dc584f	yen
+dlg:155:13:4294967295	84cdb9b2f217	 
+dlg:155:14:4294967295	43c187dc584f	yen
+dlg:155:3:1100	d42ca2034a9b	Ginza
+dlg:155:4:1101	e83a4cf766de	PSD Restaurant
+dlg:155:5:4294967295	dbc7f2bb8b9f	Funds:
+dlg:155:6:4294967295	299b31bac643	Guests today:
+dlg:155:7:4294967295	39abea7fafa7	Sales today:
+dlg:156:1:2	d52d86efaa62	Cancel
+dlg:156:2:65535	aeb182815558	Name:
+dlg:156:4:1336	895e7b3b5a9c	Male
+dlg:156:5:1337	808ba13186ec	Female
+dlg:156:6:65535	c99ccc8ee798	Your gender:
+dlg:156:7:65535	b1e0d97796d9	Played The Bistro (the first game)? Pick its save file for bonus starting funds based on that restaurant's rank.
+dlg:156:8:1006	63692b6dcbe4	Select
+dlg:156:9:65535	cce45135344b	A bonus for players of The Bistro!
+dlg:156:title	55a6c4f46aad	Restaurant Name
+dlg:157:0:1	1ecaa0e4f239	Add
+dlg:157:1:2	d52d86efaa62	Cancel
+dlg:157:title	0daf188540f2	Add Cleaner
+dlg:162:1:1148	b29dd2f52133	Testing...
+dlg:162:3:50	4f43f74f5523	Button2
+dlg:169:10:65535	7ef626615838	guests
+dlg:169:11:1006	97225f8744f5	Ask to Leave
+dlg:169:2:65535	3dda4e9cbb98	Temper
+dlg:169:4:65535	895edffae7dd	Party:
+dlg:169:5:65535	75dbb81c0413	State:
+dlg:169:6:65535	bc1d19946497	Order
+dlg:169:title	fb5bc1f7a723	Guest Status
+dlg:170:11:65535	8d2ec1dddd1d	C
+dlg:170:13:65535	43c187dc584f	yen
+dlg:170:14:65535	04ca850b49e6	Today's Reservations
+dlg:170:1:65535	23a9a4ca9fac	Morning! Time to open!
+dlg:170:25:1303	7ef626615838	guests
+dlg:170:26:1305	7ef626615838	guests
+dlg:170:27:1306	7ef626615838	guests
+dlg:170:28:1308	7ef626615838	guests
+dlg:170:29:1310	7ef626615838	guests
+dlg:170:3:65535	aae952f2a7a6	/
+dlg:170:5:65535	55c146b6c293	 
+dlg:170:6:1283	0a3c8ab054de	(Fri)
+dlg:170:7:1285	5d64884931ab	Cloudy
+dlg:170:8:65535	648b1ef975fa	Outside:
+dlg:170:9:65535	adf47325842f	Food cost:
+dlg:170:title	54722b887da9	Opening
+dlg:171:13:4294967295	43c187dc584f	yen
+dlg:171:14:4294967295	43c187dc584f	yen
+dlg:171:15:4294967295	43c187dc584f	yen
+dlg:171:16:4294967295	43c187dc584f	yen
+dlg:171:17:1165	fd5b45316296	Dish 1
+dlg:171:18:1167	fd5b45316296	Dish 1
+dlg:171:19:1169	fd5b45316296	Dish 1
+dlg:171:1:4294967295	55e8ee7b8c23	Nice work! We're closed.
+dlg:171:20:1171	fd5b45316296	Dish 1
+dlg:171:21:1174	fd5b45316296	Dish 1
+dlg:171:27:4294967295	907d4dd7ddf5	Today's Top 5 Dishes
+dlg:171:2:4294967295	fa7d73af7a90	Guests today
+dlg:171:30:4294967295	1fe829845785	Notes
+dlg:171:31:1006	6cfc1b446079	General Settings
+dlg:171:32:1007	9d90272a98e8	Cleaning
+dlg:171:33:1008	ac56bdd8fc73	Dishes/Menu
+dlg:171:34:1009	fa377cfcabfd	Staff
+dlg:171:35:1010	28708db41f1c	Advertising
+dlg:171:3:4294967295	359a1be4c57a	Sales today
+dlg:171:4:4294967295	d82d725f4105	Food cost
+dlg:171:5:4294967295	5007ed9c6b6b	Gross profit
+dlg:171:6:4294967295	74ab47ab159f	Spend/guest
+dlg:171:8:4294967295	d63312ac54fa	 
+dlg:171:title	3201767b415c	Closing
+dlg:173:0:65535	127e72e0fe25	Credit limit
+dlg:173:10:65535	43c187dc584f	yen
+dlg:173:11:65535	671a68b00ddb	Mo. interest
+dlg:173:12:65535	1c2f960aacc5	Yr 1
+dlg:173:13:65535	86c53627bcb3	Yr 2
+dlg:173:14:65535	b0ca7a7e50da	Yr 3
+dlg:173:18:65535	43c187dc584f	yen
+dlg:173:19:65535	43c187dc584f	yen
+dlg:173:20:65535	43c187dc584f	yen
+dlg:173:21:1317	fe1f44cd5126	Borrow
+dlg:173:2:65535	c047ff25595a	x10k yen
+dlg:173:3:65535	24b6e2cb2a06	3 years at 5% a year
+dlg:173:5:65535	a82ee48e8d61	Amount
+dlg:173:6:1006	2d9b1fc27aa8	Show Schedule
+dlg:173:7:65535	6c9b1c06ce25	Repayments
+dlg:173:8:65535	2dd5f9e57ba3	Monthly
+dlg:173:title	09ea45bd5475	Loan
+dlg:174:0:65535	36a60c66232a	Restroom
+dlg:174:10:65535	53087bce8a89	Register
+dlg:174:12:65535	724d73a3317e	Cost
+dlg:174:14:1008	ba9297d7346f	Renovate
+dlg:174:15:65535	f68def4e72b2	Air Conditioning
+dlg:174:16:65535	724d73a3317e	Cost
+dlg:174:18:1009	ba9297d7346f	Renovate
+dlg:174:2:65535	724d73a3317e	Cost
+dlg:174:4:1006	ba9297d7346f	Renovate
+dlg:174:5:65535	9dc1f20fc3ca	Kitchen
+dlg:174:7:65535	724d73a3317e	Cost
+dlg:174:9:1007	ba9297d7346f	Renovate
+dlg:174:title	77a3810d43a7	Renovation
+dlg:175:10:4294967295	2701116ccfa4	Expenses
+dlg:175:11:4294967295	d694d59935a4	Food
+dlg:175:13:4294967295	af494589f577	Payroll
+dlg:175:15:4294967295	34d1eb11c51e	Rent
+dlg:175:17:4294967295	224fcc843bfb	Utilities
+dlg:175:19:4294967295	96f55098631a	Supplies
+dlg:175:21:4294967295	aea3f14efd5a	Misc
+dlg:175:23:4294967295	0e57d4503dae	Repayments
+dlg:175:25:4294967295	3b8768d558a0	Operating Profit
+dlg:175:26:4294967295	039ddd40c8a8	Bank Interest
+dlg:175:28:4294967295	15bd7c5f0646	Top 10 Dishes
+dlg:175:29:1247	5f4a2627796a	Classic Hamburg Steak
+dlg:175:2:4294967295	383f634db5cc	Month
+dlg:175:31:1250	5f4a2627796a	Classic Hamburg Steak
+dlg:175:33:1252	5f4a2627796a	Classic Hamburg Steak
+dlg:175:35:1255	5f4a2627796a	Classic Hamburg Steak
+dlg:175:37:1259	5f4a2627796a	Classic Hamburg Steak
+dlg:175:39:1261	5f4a2627796a	Classic Hamburg Steak
+dlg:175:3:4294967295	35a45e528140	Income
+dlg:175:41:1264	5f4a2627796a	Classic Hamburg Steak
+dlg:175:43:1266	5f4a2627796a	Classic Hamburg Steak
+dlg:175:45:1268	5f4a2627796a	Classic Hamburg Steak
+dlg:175:47:1272	5f4a2627796a	Classic Hamburg Steak
+dlg:175:49:4294967295	4d723ddbc9b8	Net Profit
+dlg:175:4:4294967295	14682c9189e4	Sales
+dlg:175:51:4294967295	279036720360	Total Guests
+dlg:175:53:4294967295	64ad68c9ec8b	From Last Month
+dlg:175:54:4294967295	eebaf442674e	Total
+dlg:175:56:4294967295	08c106d9533c	Upkeep
+dlg:175:58:4294967295	eebaf442674e	Total
+dlg:175:5:4294967295	0561ff314c47	Bonuses/Misc
+dlg:175:8:4294967295	74362384988d	Total Funds
+dlg:175:title	25076598ad20	Monthly Report
+dlg:177:1:2	d52d86efaa62	Cancel
+dlg:177:title	b2ae7a21b1b3	Commands
+dlg:178:11:1340	1d12b3667fda	Bistro Republic
+dlg:178:13:1342	1d12b3667fda	Bistro Republic
+dlg:178:15:1344	1d12b3667fda	Bistro Republic
+dlg:178:17:1346	1d12b3667fda	Bistro Republic
+dlg:178:19:1348	1d12b3667fda	Bistro Republic
+dlg:178:1:1096	54564b4d6abb	Ginza Life
+dlg:178:21:1350	1d12b3667fda	Bistro Republic
+dlg:178:23:1352	1d12b3667fda	Bistro Republic
+dlg:178:25:1354	1d12b3667fda	Bistro Republic
+dlg:178:27:1356	1d12b3667fda	Bistro Republic
+dlg:178:29:1358	1d12b3667fda	Bistro Republic
+dlg:178:31:1360	1d12b3667fda	Bistro Republic
+dlg:178:33:1362	1d12b3667fda	Bistro Republic
+dlg:178:35:1364	1d12b3667fda	Bistro Republic
+dlg:178:37:1366	1d12b3667fda	Bistro Republic
+dlg:178:39:1368	1d12b3667fda	Bistro Republic
+dlg:178:3:1206	d4623b5f5bd6	This month: #11
+dlg:178:41:1370	1d12b3667fda	Bistro Republic
+dlg:178:43:1372	1d12b3667fda	Bistro Republic
+dlg:178:45:4294967295	830095c0fb7e	Your Results
+dlg:178:46:4294967295	4b53a4fb9ca5	Sales/mo
+dlg:178:48:4294967295	d63312ac54fa	 
+dlg:178:49:4294967295	c630d0ca8191	After-tax profit
+dlg:178:4:4294967295	e96e9f96a037	Ranking
+dlg:178:51:4294967295	d63312ac54fa	 
+dlg:178:52:4294967295	a57ede03f202	Total guests
+dlg:178:54:4294967295	d63312ac54fa	 
+dlg:178:55:4294967295	a4af67c68c91	Total sales
+dlg:178:57:4294967295	d63312ac54fa	 
+dlg:178:58:4294967295	ae17aba95fe4	Local rating
+dlg:178:5:1334	1d12b3667fda	Bistro Republic
+dlg:178:60:4294967295	d63312ac54fa	 
+dlg:178:61:4294967295	9e516ef1f058	Cooking
+dlg:178:63:4294967295	d63312ac54fa	 
+dlg:178:64:4294967295	5128162e16f9	Waiter speed
+dlg:178:66:4294967295	d63312ac54fa	 
+dlg:178:7:1336	1d12b3667fda	Bistro Republic
+dlg:178:9:1338	1d12b3667fda	Bistro Republic
+dlg:178:title	6826ed7acfb6	Local Magazine Ranking
+dlg:179:11:1340	1d12b3667fda	Bistro Republic
+dlg:179:13:1342	1d12b3667fda	Bistro Republic
+dlg:179:15:1344	1d12b3667fda	Bistro Republic
+dlg:179:17:1346	1d12b3667fda	Bistro Republic
+dlg:179:19:1348	1d12b3667fda	Bistro Republic
+dlg:179:1:1096	54564b4d6abb	Ginza Life
+dlg:179:21:1350	1d12b3667fda	Bistro Republic
+dlg:179:23:1352	1d12b3667fda	Bistro Republic
+dlg:179:25:1354	1d12b3667fda	Bistro Republic
+dlg:179:27:1356	1d12b3667fda	Bistro Republic
+dlg:179:29:1358	1d12b3667fda	Bistro Republic
+dlg:179:31:1360	1d12b3667fda	Bistro Republic
+dlg:179:33:1362	1d12b3667fda	Bistro Republic
+dlg:179:35:1364	1d12b3667fda	Bistro Republic
+dlg:179:37:1366	1d12b3667fda	Bistro Republic
+dlg:179:39:1368	1d12b3667fda	Bistro Republic
+dlg:179:3:1206	d4623b5f5bd6	This month: #11
+dlg:179:41:1370	1d12b3667fda	Bistro Republic
+dlg:179:43:1372	1d12b3667fda	Bistro Republic
+dlg:179:45:4294967295	830095c0fb7e	Your Results
+dlg:179:46:4294967295	4b53a4fb9ca5	Sales/mo
+dlg:179:48:4294967295	d63312ac54fa	 
+dlg:179:49:4294967295	c630d0ca8191	After-tax profit
+dlg:179:4:4294967295	e96e9f96a037	Ranking
+dlg:179:51:4294967295	d63312ac54fa	 
+dlg:179:52:4294967295	a2ca50263787	Total guests
+dlg:179:54:4294967295	d63312ac54fa	 
+dlg:179:55:4294967295	a4af67c68c91	Total sales
+dlg:179:57:4294967295	d63312ac54fa	 
+dlg:179:58:4294967295	e9ec583229c6	Local rating
+dlg:179:5:1334	1d12b3667fda	Bistro Republic
+dlg:179:60:4294967295	d63312ac54fa	 
+dlg:179:61:4294967295	66a885d08516	Visitor rating
+dlg:179:63:4294967295	d63312ac54fa	 
+dlg:179:64:4294967295	9e516ef1f058	Cooking
+dlg:179:66:4294967295	d63312ac54fa	 
+dlg:179:67:4294967295	5128162e16f9	Waiter speed
+dlg:179:69:4294967295	d63312ac54fa	 
+dlg:179:7:1336	1d12b3667fda	Bistro Republic
+dlg:179:9:1338	1d12b3667fda	Bistro Republic
+dlg:179:title	5f9d751339ba	City Magazine Ranking
+dlg:180:10:1384	3243e330ddb6	Local rating
+dlg:180:11:1386	9e516ef1f058	Cooking
+dlg:180:12:1387	f2ecbe5b822b	Waiter speed
+dlg:180:13:1315	d2620924db2a	Reputation
+dlg:180:14:1316	a4af67c68c91	Total sales
+dlg:180:15:1388	45fc495711fc	Staff satisfaction
+dlg:180:16:1399	a847223e3ea9	Best local rank
+dlg:180:17:1390	33866864a43d	Debt
+dlg:180:18:1391	55a4fee23251	Stars earned
+dlg:180:2:4294967295	9b1131ec4522	Your stars:
+dlg:180:4:4294967295	a4ff14e42aad	 
+dlg:180:5:4294967295	3a793909a659	Why You Did Not Rank Up
+dlg:180:6:1376	4b53a4fb9ca5	Sales/mo
+dlg:180:7:1378	098071e61348	Profit/mo
+dlg:180:8:1380	a2ca50263787	Total guests
+dlg:180:9:1382	7f698717d92c	Guests/mo
+dlg:180:title	883aa247494e	Restaurant Rating
+dlg:181:title	5d770cee2fed	The Bistro 2
+dlg:182:0:65535	a2ca50263787	Total guests
+dlg:182:10:65535	2701116ccfa4	Expenses
+dlg:182:11:65535	4d723ddbc9b8	Net Profit
+dlg:182:12:65535	bea17e6d0023	Jan
+dlg:182:2:65535	a4af67c68c91	Total sales
+dlg:182:31:65535	14682c9189e4	Sales
+dlg:182:32:65535	2701116ccfa4	Expenses
+dlg:182:33:65535	4d723ddbc9b8	Net Profit
+dlg:182:4:65535	ae6993b29282	Expenses
+dlg:182:52:65535	b8b051a8c752	Feb
+dlg:182:53:65535	d264145c8f25	Mar
+dlg:182:54:65535	d8946f4c4047	Apr
+dlg:182:55:65535	4c40c6e62a91	May
+dlg:182:56:65535	26235c23a290	Jun
+dlg:182:57:65535	7e33268e4f4b	Jul
+dlg:182:58:65535	af58d1dab0f5	Aug
+dlg:182:59:65535	1b1571c51440	Sep
+dlg:182:60:65535	a0b5dfaa0080	Oct
+dlg:182:61:65535	ee8198771419	Nov
+dlg:182:62:65535	276290d08e11	Dec
+dlg:182:6:65535	4d723ddbc9b8	Net Profit
+dlg:182:8:65535	02165b2ed690	(Monthly)
+dlg:182:9:65535	14682c9189e4	Sales
+dlg:182:title	42f7676c9d65	Financial Results
+dlg:183:0:65535	a2ca50263787	Total guests
+dlg:183:10:65535	2701116ccfa4	Expenses
+dlg:183:11:65535	4d723ddbc9b8	Net Profit
+dlg:183:12:65535	bea17e6d0023	Jan
+dlg:183:2:65535	a4af67c68c91	Total sales
+dlg:183:31:65535	14682c9189e4	Sales
+dlg:183:32:65535	2701116ccfa4	Expenses
+dlg:183:33:65535	4d723ddbc9b8	Net Profit
+dlg:183:4:65535	ae6993b29282	Expenses
+dlg:183:52:65535	b8b051a8c752	Feb
+dlg:183:53:65535	d264145c8f25	Mar
+dlg:183:54:65535	d8946f4c4047	Apr
+dlg:183:55:65535	4c40c6e62a91	May
+dlg:183:56:65535	26235c23a290	Jun
+dlg:183:57:65535	7e33268e4f4b	Jul
+dlg:183:58:65535	af58d1dab0f5	Aug
+dlg:183:59:65535	1b1571c51440	Sep
+dlg:183:60:65535	a0b5dfaa0080	Oct
+dlg:183:61:65535	ee8198771419	Nov
+dlg:183:62:65535	276290d08e11	Dec
+dlg:183:6:65535	4d723ddbc9b8	Net Profit
+dlg:183:8:65535	02165b2ed690	(Monthly)
+dlg:183:9:65535	14682c9189e4	Sales
+dlg:183:title	dc7d4e6cab20	Last Year's Results
+dlg:184:1:1	129255f39e32	Location
+dlg:184:3:2	d52d86efaa62	Cancel
+dlg:184:title	3564907d1b41	Location
+dlg:185:10:1169	51dff51c2ce6	Dish 1
+dlg:185:11:1171	51dff51c2ce6	Dish 1
+dlg:185:12:1174	51dff51c2ce6	Dish 1
+dlg:185:1:65535	8896e5dff623	(Guests per hour)
+dlg:185:27:1303	7ef626615838	guests
+dlg:185:28:1305	7ef626615838	guests
+dlg:185:29:1306	7ef626615838	guests
+dlg:185:2:65535	55d055090d62	Guests yesterday
+dlg:185:30:1308	7ef626615838	guests
+dlg:185:31:1310	7ef626615838	guests
+dlg:185:32:65535	f182cc11ea52	Reservations
+dlg:185:33:65535	cd3e09644179	Food cost
+dlg:185:35:65535	525b6faff68b	Gross
+dlg:185:3:65535	14682c9189e4	Sales
+dlg:185:6:65535	ff0b57977f52	Yesterday's\nTop 5 Dishes
+dlg:185:7:1165	51dff51c2ce6	Dish 1
+dlg:185:9:1167	51dff51c2ce6	Dish 1
+dlg:185:title	f8d213ded126	Yesterday's Data
+dlg:190:1:1338	fe347b591bc7	Loading passerby data...
+dlg:190:title	42137fc482f9	Processing
+dlg:192:0:2	d52d86efaa62	Cancel
+dlg:192:10:1349	87609a531324	Magazine
+dlg:192:11:1353	b550c0c6004f	Ad Truck
+dlg:192:12:1352	c56f6cd02e7e	Prize Draw
+dlg:192:13:1351	e3a2b20dea45	Tissues
+dlg:192:14:1354	9f06f15e64eb	Billboard
+dlg:192:15:1350	ceac4a7b1980	Flyers
+dlg:192:1:1	42c9c8104974	Advertise
+dlg:192:23:1362	ebe34f8f0b76	5 days
+dlg:192:24:1363	88669b320fa3	4 days
+dlg:192:25:1367	3ea12108f427	2 days
+dlg:192:26:1366	96869570af50	3 days
+dlg:192:27:1365	96869570af50	3 days
+dlg:192:28:1368	ebe34f8f0b76	5 days
+dlg:192:29:1364	ebe34f8f0b76	5 days
+dlg:192:30:65535	234f5d46d964	Cost
+dlg:192:31:65535	77de6d5b37fa	Days
+dlg:192:9:1348	8cdf56f3dc1e	TV Ad
+dlg:192:title	28708db41f1c	Advertising
+dlg:194:0:1006	e12dd7f8a95f	New Restaurant
+dlg:194:1:1007	5a473919222f	Open Restaurant
+dlg:194:2:1008	a3038db70e8a	Exit
+dlg:194:title	f508706c6fc6	Start Game
+dlginit:130:0	9f740ff3f505	(None)
+dlginit:133:0	ddfa32831d90	None
+dlginit:133:1	67b75546cb4d	Monday
+dlginit:133:2	a63e14af8527	Tuesday
+dlginit:133:3	83c8408e7a8c	Wednesday
+dlginit:133:4	94e0c8042546	Thursday
+dlginit:133:5	4c4040f40a59	Friday
+dlginit:133:6	799f3fe338bb	Saturday
+dlginit:133:7	23d80e92bf2d	Sunday
+dlginit:173:0	8c52d0d31d5d	1 million yen
+dlginit:173:1	4a789f2e640a	2 million yen
+dlginit:173:2	c65d2d905abb	3 million yen
+dlginit:173:3	778a441ade8f	4 million yen
+dlginit:173:4	8ceceea5169a	5 million yen
+dlginit:173:5	5fd75f3a873b	6 million yen
+dlginit:173:6	0f9d05c81add	7 million yen
+dlginit:173:7	cf0b32f61635	8 million yen
+dlginit:173:8	c3ff93fcd0a5	9 million yen
+dlginit:173:9	73d8e7a2d17f	10 million yen

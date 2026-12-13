@@ -1,0 +1,367 @@
+id	sha1	en
+data:4BB2F4	e1963ecc027a	The Bistro 2 Files (*.biw)|*.biw||
+data:4BB48C	dc205f66a2ed	The Bistro 2
+data:4BB498	83bdea07fdd0	Save your progress?
+data:4BB69C	ba49128ad224	Year %2d, %2d/%2d %s
+data:4BCF80	b95e875ed042	The Bistro save files (*.bis)|*.bis||
+menu:128:0	9342274b95bf	&File
+menu:128:0.0	d84421afc787	&New Restaurant\tCtrl+N
+menu:128:0.1	6b93829efd8f	&Open Restaurant...\tCtrl+O
+menu:128:0.3	b575741e6b96	&Save\tCtrl+S
+menu:128:0.4	d73bff1221c1	Save &As...
+menu:128:0.6	072f6a534cb4	Recent File
+menu:128:0.8	ddbc278db53d	E&xit
+menu:128:1	f35c34497d57	&Settings
+menu:128:1.0	829baac84aa0	Restaurant Data
+menu:128:1.1	6cfc1b446079	General Settings
+menu:128:1.10	922bcae446fd	Floor Layout
+menu:128:1.3	08be809d22c9	Relocate
+menu:128:1.5	9d90272a98e8	Cleaning
+menu:128:1.6	ac56bdd8fc73	Dishes/Menu
+menu:128:1.7	fa377cfcabfd	Staff
+menu:128:1.8	28708db41f1c	Advertising
+menu:128:2	a80892be9e4b	&Options
+menu:128:2.0	93087e87481b	Sound Effects
+menu:128:2.1	991028c7ee86	BGM
+menu:128:2.3	a4a14edf5a2e	Game Speed
+menu:128:2.3.0	04c78427be06	Normal
+menu:128:2.3.1	0eb634ef779e	Fast
+menu:128:3	e9e56c5a2bec	&Help
+menu:128:3.0	9465f5a72d6a	&About The Bistro 2...
+menu:128:4	d750eabf0333	Sample Restaurants
+menu:129:0	9342274b95bf	&File
+menu:129:0.0	d84421afc787	&New Restaurant\tCtrl+N
+menu:129:0.1	6b93829efd8f	&Open Restaurant...\tCtrl+O
+menu:129:0.3	b575741e6b96	&Save\tCtrl+S
+menu:129:0.4	d73bff1221c1	Save &As...
+menu:129:0.6	072f6a534cb4	Recent File
+menu:129:0.8	ddbc278db53d	E&xit
+menu:129:1	f35c34497d57	&Settings
+menu:129:1.0	829baac84aa0	Restaurant Data
+menu:129:1.1	6cfc1b446079	General Settings
+menu:129:1.10	922bcae446fd	Floor Layout
+menu:129:1.3	08be809d22c9	Relocate
+menu:129:1.5	9d90272a98e8	Cleaning
+menu:129:1.6	ac56bdd8fc73	Dishes/Menu
+menu:129:1.7	fa377cfcabfd	Staff
+menu:129:1.8	28708db41f1c	Advertising
+menu:129:2	a80892be9e4b	&Options
+menu:129:2.0	93087e87481b	Sound Effects
+menu:129:2.1	991028c7ee86	BGM
+menu:129:2.3	a4a14edf5a2e	Game Speed
+menu:129:2.3.0	04c78427be06	Normal
+menu:129:2.3.1	0eb634ef779e	Fast
+menu:129:3	e9e56c5a2bec	&Help
+menu:129:3.0	9465f5a72d6a	&About The Bistro 2...
+menu:129:4	89786e8935b8	Cheats
+menu:129:4.0	b34977889d99	Everyone Is Superhuman
+menu:129:4.1	192f22f504e1	Go Rob a Bank
+menu:129:4.2	8b9301b41859	Packed House
+menu:129:5	d750eabf0333	Sample Restaurants
+str:1000	754ea5ae89ef	(Sun)
+str:1001	41092ef9be9b	(Mon)
+str:1002	109238b15970	(Tue)
+str:1003	34887e5b6d04	(Wed)
+str:1004	ad28797e0019	(Thu)
+str:1005	0a3c8ab054de	(Fri)
+str:1006	8ec3a505594f	(Sat)
+str:1007	e6c9da68beda	Sunny
+str:1008	dbabc7c99036	Rain
+str:1009	30120fe2cab7	Cloudy
+str:1010	b761cd228aab	Snow
+str:1011	aea3f14efd5a	Other
+str:104	fbcfd754032e	Unknown
+str:105	00cd77a9c876	Properties Test
+str:109	6cfc1b446079	General Settings
+str:110	829baac84aa0	Restaurant Data
+str:1102	e499c8e618f4	Order
+str:1103	b3ce3d8bb25c	OK
+str:1104	3a6603e5dd96	Loading location data...
+str:1105	fe347b591bc7	Loading passerby data...
+str:1106	f46f9a36be5e	Loading event data...
+str:111	9d90272a98e8	Cleaning
+str:1110	5e5d7f590611	Congratulations!\nYour first guest has arrived!
+str:1111	99e3e7373ea1	%1's Charm +1!
+str:1112	822a0b6d14f4	%1's Speed +1!
+str:1113	b1a95464fc9f	%1's Skill +1!
+str:1114	99e3e7373ea1	%1's Charm +1!
+str:1115	8cdf56f3dc1e	TV Ad
+str:1116	87609a531324	Magazine
+str:1117	179b03645304	Flyers
+str:1118	c554b7e7b8fd	Tissues
+str:1119	c56f6cd02e7e	Prize Draw
+str:112	ac56bdd8fc73	Dishes/Menu
+str:1120	b550c0c6004f	Ad Truck
+str:1121	9f06f15e64eb	Billboard
+str:113	fa377cfcabfd	Staff
+str:128	ee81c4491986	The Bistro 2\n\nbistro2\nThe Bistro 2 Files (*.biw)\n.BIW\nbistro2.Document\nbistro2 Document
+str:129	ee81c4491986	The Bistro 2\n\nbistro2\nThe Bistro 2 Files (*.biw)\n.BIW\nbistro2.Document\nbistro2 Document
+str:2000	3c12851b85b3	Cannot load the base palette.\nPlease insert The Bistro 2 CD-ROM, or install the\ndata files on your hard disk.
+str:20000	98d86bf1403f	Please enter at least %1 characters.
+str:2001	821dafb81f8b	Cannot load the speech image.
+str:2002	88026f5140f0	Cannot load the dish image.
+str:2003	2ab6cadc7324	Cannot load the plate image.
+str:2004	43030c412192	Cannot load the category image.
+str:2005	9d1ca8f4d89b	Cannot load the face image.
+str:2006	4ce335ea92ac	Cannot load the sunny weather image.
+str:2007	5938a81df9d6	Cannot load the cloudy weather image.
+str:2008	b38f82d6724b	Cannot load the rainy weather image.
+str:2009	3ede05289573	Cannot load the snowy weather image.
+str:2010	e0cc03e30204	Cannot load the idle-cook image.
+str:2011	1783843e1252	Cannot load the busy-cook image.
+str:2012	7a1a8e38e697	Cannot load the star image.
+str:2013	a0c8d877b09b	Cannot load the small logo.
+str:2014	3cf01e8c0b45	The country directory format is invalid.
+str:2015	182ee1548903	Save file from The Bistro (first game) not found.
+str:2016	90648755f72e	This is not a save file from The Bistro (first game).
+str:2017	09f95c4dcefc	You reached %1 stars in The Bistro (first game), so your funds increase by %2.
+str:3000	016c1ebf6368	Manager
+str:3001	710509e2d39a	You have run a restaurant in this area before.
+str:400	9e6671e57275	Arial
+str:401	16cd6328ccf6	Movable items
+str:402	d22c40025de6	Fixed items
+str:403	225bb2c6bbe7	Guests
+str:404	9525aa346e59	Table
+str:405	53087bce8a89	Register
+str:406	9dc1f20fc3ca	Kitchen
+str:407	36a60c66232a	Restroom
+str:408	99a015fc78c1	Decoration
+str:409	13ae39861a23	Senior
+str:410	e244802f27bf	Middle-aged man
+str:411	bc83fbce9009	Middle-aged woman
+str:412	8e6fd519e82b	Salaryman
+str:413	a5a24c5051ed	Middle-aged couple
+str:414	c18e3e5920b4	Family
+str:415	0919d671b27c	Young salaryman
+str:416	28346de2fdf9	Office lady
+str:417	4e119ba499fd	Adult couple
+str:418	7aa2bf0b8541	Young man
+str:419	b9392ecce242	Young woman
+str:420	49559b614599	Young couple
+str:421	cbeb19b56ae3	High school boy
+str:422	68e100962374	High school girl
+str:423	1e3646670c30	Student couple
+str:424	1f7c2747a4d2	Schoolchild
+str:425	aea3f14efd5a	Other
+str:426	4e95cbe0df6b	Mo
+str:427	faf3a19f572f	Tu
+str:428	dce7c0a1ac71	We
+str:429	c36439dd386c	Th
+str:430	d32bb518070b	Fr
+str:431	62c0219ac64b	Sa
+str:432	55c146b6c293	Su
+str:500	4fec1cdcf821	%1: Dar file not found.
+str:501	41d5ae46bb78	%1: Visitor file not found.
+str:502	fd893195569b	%1: Cannot register this part.
+str:503	55bf7bbd140d	There are guests here, or the table hasn't been cleared yet.
+str:504	acf6d77483f3	%1: Screen definition file not found.
+str:505	c5ecf5769d7c	Out of range.
+str:506	ed4c9b7ad47d	This area cannot be used.
+str:507	1c67fd84dbcc	Cannot overlap other items.
+str:508	32cdb98e5119	Empty seat.
+str:509	c393e0d4b817	Cannot open the global info file.
+str:510	1d5393d3e697	Reserve
+str:511	3f87b1a3d1ae	Unreserve
+str:512	3bde48c02ce7	Only tables and decorations can go in storage.
+str:513	a79bbc46829c	This has already been placed. You cannot place another.
+str:514	a50514128d62	You need at least one table set.
+str:515	2c1e3d558507	There is no register.
+str:516	004e8b97978b	There is no restroom.
+str:517	b4d15fc992e7	There is no kitchen.
+str:518	70b4de49ace0	Too many staff.
+str:519	909648b6333f	Please hire a waiter.
+str:520	5ea0ee15e679	Please hire a cook.
+str:521	b9e270c94315	Guests arrived: %1.
+str:522	aea462ce3090	Groups waiting for a table: %1.
+str:523	44612d9c2115	Ordered: %1.
+str:524	12e60b6c3818	Bill paid: %1
+str:525	dd12bfc06db0	Waiting for the food.
+str:526	a2967fc959b5	Enjoying the meal.
+str:527	c16fc48735d7	Finished eating.
+str:528	1d771949a913	Still deciding.
+str:529	dd9241069446	Food cost: %1.
+str:530	a0321e8558d4	Not enough funds. Consider a loan or relocating.
+str:531	289e5722adf2	No exterior wall selected.
+str:532	77f9c7499e4f	No entrance selected.
+str:533	665d86b25e92	No interior wall selected.
+str:534	89779cafdba0	No floor selected.
+str:535	4e750c8f0465	This is not a file for The Bistro 2.
+str:536	1e1c1ff09b37	%1: Cannot open.
+str:537	c1a9d532a187	Syntax error.
+str:538	309d022b1339	Missing left-hand side.
+str:539	b7703202ad31	Invalid comparison operator.
+str:540	b7703202ad31	Invalid comparison operator.
+str:541	e289b8485196	%1: Sound effect file not found.
+str:542	e56f9cd6589f	0 percent.
+str:543	9ba392480404	The guests got angry and left.
+str:544	43630a55259b	Is it too cold in here?
+str:545	1712f2a7bce8	Is it too hot in here?
+str:546	81f9ee2dbf20	The restroom looks too dirty.
+str:547	56cb80fb79be	The kitchen is swamped.
+str:548	45b2595b8c85	%1 seems overwhelmed.
+str:549	b124210295c5	The restaurant is too dirty. Consider hiring a cleaning company.
+str:550	31b86c44fdc1	The restroom is too old. Replace or renovate it.
+str:551	6bf0e3628443	The restroom is too old to use, so we cannot open from tomorrow. Please replace or renovate it.
+str:552	5e1d939b668d	The kitchen is too old. Replace or renovate it.
+str:553	991c228f2aab	The kitchen is too old to use, so we cannot open from tomorrow. Please replace or renovate it.
+str:554	e689fcf5e751	The register is too old. Replace or renovate it.
+str:555	162b4fc2f292	The register is too old to use, so we cannot open from tomorrow. Please replace or renovate it.
+str:556	8415fc94fdf7	%1's satisfaction seems a bit low.
+str:557	4cba26210f07	%1 guests with a reservation will arrive in 30 minutes.
+str:558	1646221fd5e5	Guests with a reservation have arrived. Seat them at their reserved table, quick!
+str:559	d0a894c61be1	Guests with a reservation have arrived. Seat them at an empty table, quick!
+str:560	6656829512ae	Guests with a reservation have arrived, but we forgot to hold their table and there are no seats left. They seem very unhappy.
+str:561	58b03309cb55	%1 is out of stock.
+str:562	0b7ce8d2167f	We have no soft drinks, and the guests were disappointed. 
+str:563	9dd79b6e2eaf	We have no %1, and the guests were disappointed. 
+str:564	99c2e7ef8e6e	Beer
+str:565	b98a03243442	Red wine
+str:566	1f9b776e526d	White wine
+str:567	e426798eff9b	The requested amount exceeds your credit limit. Loan denied.
+str:568	7d276b718fbf	Location file not found.
+str:569	0911979c08e4	No location selected.
+str:570	9b44786af286	%1: Movie file not found.
+str:571	93693d1b5344	Please insert the CD-ROM.
+str:572	0778feed1662	CD-ROM not found.
+str:573	69e6cea95d49	Already running.
+str:57345	53087bce8a89	Register
+str:574	4c69c67caa46	Please choose a dish.
+str:575	49dc9c338f49	General Settings (Funds %s)
+str:576	07f1486ae6c8	Guests with a reservation arrived, but we weren't open, so they went home. They seem very unhappy.
+str:57600	2fa883c4efaf	Create a new document\nNew
+str:57601	2dcca8e8af42	Open an existing document\nOpen
+str:57602	37b5953ad5ba	Close the active document\nClose
+str:57603	8edf329d4836	Save the active document\nSave
+str:57604	ba25f3714f94	Save the active document with a new name\nSave As
+str:57605	7bde24cf4b66	Change the printing options\nPage Setup
+str:57606	254fb42a24b3	Change the printer and printing options\nPrint Setup
+str:57607	012d5907c413	Print the active document\nPrint
+str:57609	f3aaf6403814	Display full pages\nPrint Preview
+str:57616	3ec56d8292a6	Open this document
+str:57617	3ec56d8292a6	Open this document
+str:57618	3ec56d8292a6	Open this document
+str:57619	3ec56d8292a6	Open this document
+str:57620	3ec56d8292a6	Open this document
+str:57621	3ec56d8292a6	Open this document
+str:57622	3ec56d8292a6	Open this document
+str:57623	3ec56d8292a6	Open this document
+str:57624	3ec56d8292a6	Open this document
+str:57625	3ec56d8292a6	Open this document
+str:57626	3ec56d8292a6	Open this document
+str:57627	3ec56d8292a6	Open this document
+str:57628	3ec56d8292a6	Open this document
+str:57629	3ec56d8292a6	Open this document
+str:57630	3ec56d8292a6	Open this document
+str:57631	3ec56d8292a6	Open this document
+str:57632	f0e340e08d0e	Erase the selection\nErase
+str:57633	44e9066bc094	Erase everything\nErase All
+str:57634	7e10ef51e07e	Copy the selection and put it on the Clipboard\nCopy
+str:57635	2b94d848912b	Cut the selection and put it on the Clipboard\nCut
+str:57636	1b3360eb51eb	Find the specified text\nFind
+str:57637	69e7f0df94a6	Insert Clipboard contents\nPaste
+str:57640	e6ba2165d54b	Repeat the last action\nRepeat
+str:57641	3e6340da4caf	Replace specific text with different text\nReplace
+str:57642	ddc1e7c325a5	Select the entire document\nSelect All
+str:57643	4f98cfa842f6	Undo the last action\nUndo
+str:57644	c22dace9512c	Redo the previously undone action\nRedo
+str:57653	960fd6d7a88b	Split the active window into panes\nSplit
+str:57664	93276cbe3744	Display program information, version number and copyright\nAbout
+str:57665	6bbb6083c4f9	Quit the application, prompting to save documents\nExit
+str:57680	2f2ee88cd132	Switch to the next window pane\nNext Pane
+str:57681	ca0f14b6fbe5	Switch back to the previous window pane\nPrevious Pane
+str:577	8dd9951d2286	A waiter can't reach some seats. Please rearrange the tables.
+str:578	a7d535ab3140	A waiter can't reach the waiting area. Please rearrange the tables.
+str:579	9c184c254415	A waiter can't reach the restroom. Please rearrange the tables.
+str:580	e092cedfc7b6	A waiter can't reach the register. Please rearrange the tables.
+str:581	50102f1e508c	A waiter can't reach the kitchen. Please rearrange the tables.
+str:582	113c32bf0e39	Choose a Location (Funds %s)
+str:59140	ae9f357c9916	OVR
+str:59141	ec16027e382a	REC
+str:59142	f1d397be576c	KANA
+str:59396	9da124cb508f	Show or hide the game info\nToggle Game Info
+str:600	2519fdbf73f9	Delete this?
+str:602	78a2dab963a5	If you relocate, your deposit is refunded in full, but you cannot take the items in the restaurant with you. Relocate?
+str:603	7947fa6526dc	The waiters' positions have been adjusted. Please check them.
+str:604	9f2cb0be0dda	Please set the opening time to 5:00 or later.
+str:605	8c288792f439	Please set the last order time to 23:00 or earlier.
+str:606	5f841aa9bbb8	You can be open at most 13 hours a day.
+str:607	c71abae58b54	Please set the opening time before the closing time.
+str:608	d30609c85ac4	Really ask the guests to leave?
+str:609	3050dd25d407	This month: #%1
+str:610	0b011082f177	Not ranked this month.
+str:611	e964fa814090	Congratulations!\nYour restaurant ranked up.\nMore items and dishes are now available. Take a look.\nYour bonus will be paid when you next open for business!
+str:61184	ae848385b19d	Change the window size
+str:61185	fc05608822fb	Change the window position
+str:61186	9b6f60f84e2a	Reduce the window to an icon
+str:61187	1e34e5390d44	Enlarge the window to full size
+str:61188	1d5622496feb	Switch to the next document window
+str:61189	e408ac0db442	Switch to the previous document window
+str:61190	d28d22f428e3	Close the active window, prompting to save documents
+str:612	9b13ddd735ad	Too many people for this table. Please choose another one.
+str:61202	94736d3bad5f	Restore the window to normal size
+str:61203	4c4a348d5c76	Activate Task List
+str:613	ee6a87f44eb3	A table or the register has no one assigned.
+str:614	6926e70cf0d7	%1: Contains characters that cannot be used.\nPlease start over.
+str:61445	a913796e6e85	Close print preview mode\nCancel Preview
+str:615	88251cdabd7c	Cannot cancel.
+str:616	57849199340b	Not enough food.\nThe guests got angry and left.
+str:617	f0d0b0d86d1d	Cannot create a temporary file.
+str:800	237b6abffd3e	What a terrible atmosphere.
+str:801	eda42e1f0619	The atmosphere is okay, I guess...
+str:802	df0b18920a28	Nice atmosphere.
+str:803	8fd8de1dc500	What a lovely atmosphere.
+str:804	516b9c8aa55e	This is the atmosphere I like!
+str:805	a0712b15fda4	It feels so empty in here.
+str:806	b8a9704de161	It's a bit cramped in here.
+str:807	3a7fc5235b0f	Delicious!
+str:808	dd546764c0da	Pretty tasty.
+str:809	47773defcb7a	The taste is all right.
+str:810	f3f436ea1d0d	Hmm, it's edible, I suppose.
+str:811	c66ac895c58c	What is this? It's absolutely awful.
+str:812	744ca4bb3efe	Way too spicy!
+str:813	373e3e4938cf	A bit too spicy.
+str:814	f784b41ab9b6	Not quite spicy enough.
+str:815	6d838b48589d	Not spicy at all!
+str:816	682fb34aef33	Way too strong!
+str:817	94dc5360dd9a	A bit too strong.
+str:818	cd741a08dae4	A bit bland.
+str:819	7adc58db11f4	Far too bland!
+str:820	f08038a79cae	Too greasy! Just looking at it makes me feel sick!
+str:821	c481f88126c3	A bit too greasy.
+str:822	33a89cab7298	A bit too light.
+str:823	606368f3355f	Way too light, it's not satisfying at all.
+str:824	6a23745a2b2d	That waiter was so friendly!
+str:825	304c2e6c7be2	That waiter was pretty good.
+str:826	4af62cf97787	That waiter had a terrible attitude.
+str:827	f9523f35cd26	How rude! What's with that waiter's attitude!
+str:828	dbc3d4e49860	What a bargain!
+str:829	ff3a084ed2db	It's pretty cheap here.
+str:830	8b8d904a4e55	Prices seem a bit high.
+str:831	89f26487496f	These prices are way too high!
+str:832	fa9610797922	No one has been assigned to clean the restroom.
+str:833	59a4e8748923	Ugh... the restroom stinks. Please clean it soon.
+str:834	84d2d506bd6d	The restroom seems very dirty.
+str:835	f0bc2f449bc6	The restroom is a bit dirty.
+str:836	b97188ec209e	%1 sold well today.
+str:837	0e353ed12997	%1 was really popular today!
+str:838	5ea4efb0583d	No one ordered %1 at all.
+str:839	e46d5f913b9a	The restaurant is a mess. Get a cleaning company in!
+str:840	4a8e6a855536	The restaurant is getting a bit dirty.
+str:841	1c4813999709	Ingredients for %1 are running low.
+str:842	64327c41c7f3	Too many ingredients left over. Change the purchase amounts!
+str:843	14c98e3ad115	The food cost is too high. Please review the menu.
+str:844	398ebab89f0e	Some ingredients are left over.
+str:845	cf08522c6d93	Profits seem too low.
+str:846	c3976a7be976	Profits are still too low. Time to improve the way you run things.
+str:847	fe18d5677378	Sales are still too low. Check the guest data to see what your guests want.
+str:848	44238f72b912	The problem is clearly the waiters' attitude and efficiency.\nCheck the waiters' positions, assigned areas and so on.
+str:849	aabeb0d16082	There is a problem with the waiters' attitude and efficiency.\nCheck the waiters' positions, assigned areas and so on.
+str:850	890c0fa27623	There seems to be a small problem with the waiters' attitude and efficiency.\nCheck the waiters' positions, assigned areas and so on.
+str:851	aa2d2816edf4	%1 seems unhappy with the job.
+str:852	ceb67da94956	The cleaning company is cleaning the restaurant.
+str:853	779980247685	A celebrity has come to the restaurant.
+str:854	061c70b24921	Ad campaign running (%1).
+str:855	4b5c6b21b892	The restroom, kitchen or register is missing or too old, so we cannot open.\nPlace one, or renovate or replace it.
+str:856	6dcbf52a9d8c	The renovation did not go well. Buy a new one, or renovate it again.
+str:900	1f6cf6087978	The trial version can only be played for one day.\nIf you like it, please buy the full version.
+str:901	2e877adfb8d6	\n 'The Bistro 2 Trial Version'\n\n  * How to Start\n\n    To start The Bistro 2 Trial Version, open the [Start] menu,\n    select [The Bistro 2 Trial Version] under [Programs], then [The Bistro 2 Trial Version].\n   \n\n  * Trial version limits (unlike the full version)\n\n    You can only play one day, in Ebisu.\n    You cannot save or load files.\n    Only part of the menus, staff, interior and exterior designs, tables and chairs,\n      BGM, etc. can be used.\n

@@ -1,0 +1,647 @@
+id	sha1	en
+ITEM/USA/ENTRANCE/R0ENTa2.ITM:10:0	07fde06208b7	Western River
+ITEM/USA/ENTRANCE/R0ENTa2.ITM:11:0	814da180ada2	A handsome wooden door in Southern US style.
+ITEM/USA/ENTRANCE/R2ENTa1.ITM:10:0	3da0e5a36426	Good Afternoon
+ITEM/USA/ENTRANCE/R2ENTa1.ITM:11:0	119513aab0c3	A smart, natural-looking entrance.
+ITEM/USA/ENTRANCE/R4ENTa3.ITM:10:0	5dcc53f34402	Dance Floor
+ITEM/USA/ENTRANCE/R4ENTa3.ITM:11:0	e26a328377ae	A near-future style entrance. Super cool!
+ITEM/USA/EQUITEM/R0kits.ITM:12:0	b082d5f083c6	Basic Kitchen
+ITEM/USA/EQUITEM/R0kits.ITM:13:0	57bf2ec8da75	An economical kitchen.
+ITEM/USA/EQUITEM/R0regs.ITM:12:0	aa953bd27ef3	Basic Register
+ITEM/USA/EQUITEM/R0regs.ITM:13:0	ef2b4c80f7e7	A standard-spec register at a low price.
+ITEM/USA/EQUITEM/R0wcs.ITM:12:0	df899364eb5e	Basic Restroom
+ITEM/USA/EQUITEM/R0wcs.ITM:13:0	c43f2cc12ded	An economical restroom.
+ITEM/USA/EQUITEM/R2KIa1.ITM:12:0	818c77db9a7a	Cool White
+ITEM/USA/EQUITEM/R2KIa1.ITM:13:0	af43226d511a	Standard multi-function pro kitchen.
+ITEM/USA/EQUITEM/R2REGa1.ITM:12:0	7baede481e6c	Future Cop
+ITEM/USA/EQUITEM/R2REGa1.ITM:13:0	b520f5a444ed	A register with a near-future look.
+ITEM/USA/EQUITEM/R2WCa1.ITM:12:0	838601207d36	Sharp Black
+ITEM/USA/EQUITEM/R2WCa1.ITM:13:0	e0abe765d5e0	A clean, urban restroom.
+ITEM/USA/EQUITEM/R4KIa2.ITM:12:0	cf7ee593fab7	Manhattan
+ITEM/USA/EQUITEM/R4KIa2.ITM:13:0	9ca698e9ed3e	A very spacious super multi-function kitchen.
+ITEM/USA/EQUITEM/R4REGa2.ITM:12:0	b7a08a2ccf97	Southern Pioneer
+ITEM/USA/EQUITEM/R4REGa2.ITM:13:0	e49aacae06c1	A register with a slightly wild feel.
+ITEM/USA/EQUITEM/R4WCa2.ITM:12:0	e486bab6d29a	Sky Blue
+ITEM/USA/EQUITEM/R4WCa2.ITM:13:0	6971cfea99cf	A restroom with a very clean feel.
+ITEM/USA/FLOOR/R0fls.ITM:6:0	a834a3fefa0d	Basic Floor
+ITEM/USA/FLOOR/R0fls.ITM:7:0	c8ad1273267a	An economical floor.
+ITEM/USA/FLOOR/R1FLa1.ITM:6:0	43f858e81640	Gray Squares
+ITEM/USA/FLOOR/R1FLa1.ITM:7:0	476a55d10d22	A gray floor that gives the restaurant an elegant air.
+ITEM/USA/FLOOR/R2FLa3.ITM:6:0	cb5d519efcfd	Hot Blood
+ITEM/USA/FLOOR/R2FLa3.ITM:7:0	41f4038b01f5	A luxurious deep crimson carpet.
+ITEM/USA/FLOOR/R3FLa2.ITM:6:0	0f42c9c15c96	Dark Floor
+ITEM/USA/FLOOR/R3FLa2.ITM:7:0	ac260d34a1d7	A floor blending country and urban flavor.
+ITEM/USA/TABITEM/R1itma3.itm:12:0	8c2d6bd563ea	Antique
+ITEM/USA/TABITEM/R1itma3.itm:13:0	69770813af29	A nostalgic old gramophone...
+ITEM/USA/TABITEM/R1itma5.itm:12:0	5054e73e26ad	Puppy
+ITEM/USA/TABITEM/R1itma5.itm:13:0	515aca2e7098	For dog lovers.
+ITEM/USA/TABITEM/R1itma6.itm:12:0	e75b616052d4	American Phone
+ITEM/USA/TABITEM/R1itma6.itm:13:0	6ee8369ec413	Of course a restaurant needs a phone.
+ITEM/USA/TABITEM/R1itms1.itm:12:0	38129f586fed	Ornamental Plant 1
+ITEM/USA/TABITEM/R1itms1.itm:13:0	3567de1623ac	Makes the place feel a bit cozier.
+ITEM/USA/TABITEM/R1itms2.itm:12:0	ae69cdbe30a4	Ornamental Plant 2
+ITEM/USA/TABITEM/R1itms2.itm:13:0	3567de1623ac	Makes the place feel a bit cozier.
+ITEM/USA/TABITEM/R1itms3.itm:12:0	6845c3524ab9	Ornamental Plant 3
+ITEM/USA/TABITEM/R1itms3.itm:13:0	3567de1623ac	Makes the place feel a bit cozier.
+ITEM/USA/TABITEM/R3itma1.itm:12:0	0c6ab30a827f	Country Bear
+ITEM/USA/TABITEM/R3itma1.itm:13:0	3f4fddd747d6	A very impressive bearskin. It adds class, too.
+ITEM/USA/TABITEM/R3itma2.itm:12:0	1ab6e535c0dc	Coin-op Telescope
+ITEM/USA/TABITEM/R3itma2.itm:13:0	807634109675	Your restaurant is up high, so guests can drop a coin and enjoy the view.
+ITEM/USA/TABITEM/R3itma4.itm:12:0	852e7d8dd420	Easter Island Moai
+ITEM/USA/TABITEM/R3itma4.itm:13:0	c7b6f64b69dd	The famous giant stone head. Very stylish.
+ITEM/USA/TABITEM/r0tbla3.ITM:12:0	11d5af99cdda	Pink
+ITEM/USA/TABITEM/r0tbla3.ITM:13:0	d6644ad071d0	Cute pink table set. Seats 4.
+ITEM/USA/TABITEM/r0tblla3.ITM:12:0	11d5af99cdda	Pink
+ITEM/USA/TABITEM/r0tblla3.ITM:13:0	3777d2b9fc55	Cute pink table set. Seats 6.
+ITEM/USA/TABITEM/r0tbma3.ITM:12:0	11d5af99cdda	Pink
+ITEM/USA/TABITEM/r0tbma3.ITM:13:0	77bca3afdccb	Cute pink table set. Seats 2.
+ITEM/USA/TABITEM/r0tbsa3.ITM:12:0	11d5af99cdda	Pink
+ITEM/USA/TABITEM/r0tbsa3.ITM:13:0	7a04f5f67da0	Cute pink table set. Seats 1.
+ITEM/USA/TABITEM/r2tbla2.ITM:12:0	3814536003c9	Stars and Stripes
+ITEM/USA/TABITEM/r2tbla2.ITM:13:0	9ee6cb289e9c	A table set to stir national pride. Seats 4.
+ITEM/USA/TABITEM/r2tblla2.ITM:12:0	3814536003c9	Stars and Stripes
+ITEM/USA/TABITEM/r2tblla2.ITM:13:0	a15f9d845619	A table set to stir national pride. Seats 6.
+ITEM/USA/TABITEM/r2tbma2.ITM:12:0	3814536003c9	Stars and Stripes
+ITEM/USA/TABITEM/r2tbma2.ITM:13:0	9cb995c9cffd	A table set to stir national pride. Seats 2.
+ITEM/USA/TABITEM/r2tbsa2.ITM:12:0	3814536003c9	Stars and Stripes
+ITEM/USA/TABITEM/r2tbsa2.ITM:13:0	b42018d5d1d6	A table set to stir national pride. Seats 1.
+ITEM/USA/TABITEM/r3tbla1.ITM:12:0	772e26e3a10a	New York
+ITEM/USA/TABITEM/r3tbla1.ITM:13:0	6358ccc1794b	Made of glass. A very cool table set. Seats 4.
+ITEM/USA/TABITEM/r3tblla1.ITM:12:0	d883e2db4117	New York 6
+ITEM/USA/TABITEM/r3tblla1.ITM:13:0	55a156b39173	Made of glass. A very cool table set. Seats 6.
+ITEM/USA/TABITEM/r3tbma1.ITM:12:0	772e26e3a10a	New York
+ITEM/USA/TABITEM/r3tbma1.ITM:13:0	da2f1be7c993	Made of glass. A very cool table set. Seats 2.
+ITEM/USA/TABITEM/r3tbsa1.ITM:12:0	772e26e3a10a	New York
+ITEM/USA/TABITEM/r3tbsa1.ITM:13:0	e74dbcbde6b2	Made of glass. A very cool table set. Seats 1.
+ITEM/USA/WALL1/R0w1s.ITM:10:0	eeec5dc3c070	An economical outer wall.
+ITEM/USA/WALL1/R0w1s.ITM:9:0	83cdfb4d4581	Basic Outer Wall
+ITEM/USA/WALL1/R1W1a3.ITM:10:0	5b2a4a8a4eae	Dark brown wood. Very comfortable.
+ITEM/USA/WALL1/R1W1a3.ITM:9:0	3113e65ac111	Log Cabin 69
+ITEM/USA/WALL1/R2W1a2.ITM:10:0	c58f5fec8db4	Black creates an elegant air.
+ITEM/USA/WALL1/R2W1a2.ITM:9:0	d0a2f7970641	Deep Black
+ITEM/USA/WALL1/R3W1a1.ITM:10:0	e8adb3bc8807	Floor-to-ceiling glass. Bright and pleasant.
+ITEM/USA/WALL1/R3W1a1.ITM:9:0	cff039245893	Urban Glass
+ITEM/USA/WALL2/R0w2s.ITM:10:0	4f02d8c5503b	Basic Inner Wall
+ITEM/USA/WALL2/R0w2s.ITM:11:0	8146ed00c517	Economical.
+ITEM/USA/WALL2/R1W2a1.ITM:10:0	4d0aafe0a450	Classic JJ3
+ITEM/USA/WALL2/R1W2a1.ITM:11:0	3a149748a7e0	A wall with a real quality feel.
+ITEM/USA/WALL2/R2W2a4.ITM:10:0	7e6eea0587bb	Pale Green
+ITEM/USA/WALL2/R2W2a4.ITM:11:0	78568c4e718c	A lovely pale green inner wall that lifts your spirits.
+ITEM/USA/WALL2/R3W2a3.ITM:10:0	e9da1a137f14	Tempered Glass No.87
+ITEM/USA/WALL2/R3W2a3.ITM:11:0	74069bb3a481	All glass, with a night view. Very trendy, but pricey.
+ITEM/USA/WALL2/R4W2a2.ITM:10:0	08b1ca3f8829	Chocolate Night
+ITEM/USA/WALL2/R4W2a2.ITM:11:0	15b1c6247441	Brown walls with spotlights. Very trendy.
+ITEM/china/ENTRANCE/R0ENTc1.ITM:10:0	4f073e1e911f	Guilin Bliss
+ITEM/china/ENTRANCE/R0ENTc1.ITM:11:0	4036395c6251	A sliding door full of character. Very economical.
+ITEM/china/ENTRANCE/R2ENTc3.ITM:10:0	5e79a5d80232	Welcome Welcome
+ITEM/china/ENTRANCE/R2ENTc3.ITM:11:0	9f92c9958e27	A typical Chinese-style entrance. Looks nice.
+ITEM/china/ENTRANCE/R4ENTc2.ITM:10:0	270325459a7b	Dragon Gate
+ITEM/china/ENTRANCE/R4ENTc2.ITM:11:0	bcccbf4b0e69	China's finest door. Truly grand.
+ITEM/china/EQUITEM/R0kits.ITM:12:0	959fa29d7448	Basic Kitchen
+ITEM/china/EQUITEM/R0kits.ITM:13:0	34c1415544a0	Cheap, with fairly standard specs.
+ITEM/china/EQUITEM/R0regs.ITM:12:0	aa953bd27ef3	Basic Register
+ITEM/china/EQUITEM/R0regs.ITM:13:0	ef2b4c80f7e7	A standard-spec register at a low price.
+ITEM/china/EQUITEM/R0wcs.ITM:12:0	df899364eb5e	Basic Restroom
+ITEM/china/EQUITEM/R0wcs.ITM:13:0	c43f2cc12ded	An economical restroom.
+ITEM/china/EQUITEM/R2KIc1.ITM:12:0	e7a58b60eab5	Chinese Chef
+ITEM/china/EQUITEM/R2KIc1.ITM:13:0	af43226d511a	Standard multi-function pro kitchen.
+ITEM/china/EQUITEM/R2REGc1.ITM:12:0	f373af3f8846	Big Fortune
+ITEM/china/EQUITEM/R2REGc1.ITM:13:0	0e8e313f0455	A register for ordinary folks.
+ITEM/china/EQUITEM/R2WCc1.ITM:12:0	f0ba022a91a9	Happy China
+ITEM/china/EQUITEM/R2WCc1.ITM:13:0	d15c27c8794a	An economical Chinese-style restroom.
+ITEM/china/EQUITEM/R4KIc2.ITM:12:0	a254352f261c	So Tasty
+ITEM/china/EQUITEM/R4KIc2.ITM:13:0	f74097c79e45	Luxury multi-function kitchen. There are pandas painted on the outside!
+ITEM/china/EQUITEM/R4REGc2.ITM:12:0	636561f041d1	Shangri-La
+ITEM/china/EQUITEM/R4REGc2.ITM:13:0	b40e1b7ab005	An ultra-luxury register of lacquered ebony.
+ITEM/china/EQUITEM/R4WCc2.ITM:12:0	9791e552f200	Shanghai Dream
+ITEM/china/EQUITEM/R4WCc2.ITM:13:0	1a5ccd26dc2c	This restroom has ink paintings inside!
+ITEM/china/FLOOR/R0fls.ITM:6:0	a834a3fefa0d	Basic Floor
+ITEM/china/FLOOR/R0fls.ITM:7:0	9dbed62ffb5d	An economical floor.
+ITEM/china/FLOOR/R1FLc1.ITM:6:0	2bc61bdc500c	Thank You Hong Kong
+ITEM/china/FLOOR/R1FLc1.ITM:7:0	3849f97695b8	A carpet with traditional Chinese patterns. Very economical.
+ITEM/china/FLOOR/R2FLc2.ITM:6:0	5e1d7214616e	Chinese Dark Brown
+ITEM/china/FLOOR/R2FLc2.ITM:7:0	141f8537b232	A wooden floor. Its color is its best feature.
+ITEM/china/FLOOR/R3FLc3.ITM:6:0	b351979d9b06	Mirror Stone
+ITEM/china/FLOOR/R3FLc3.ITM:7:0	0ca13a22a087	Top-grade imported Turkish stone. Elegant and graceful.
+ITEM/china/TABITEM/R1itmc1.itm:12:0	725dfe413f0f	Stone Lion
+ITEM/china/TABITEM/R1itmc1.itm:13:0	045fc96d8558	The most Chinese ornament of all: a stone lion. Place them in pairs.
+ITEM/china/TABITEM/R1itmc2.itm:12:0	dd41478ae2bf	Celadon Vase
+ITEM/china/TABITEM/R1itmc2.itm:13:0	592ad667a6a9	A celadon vase painted with little yellow flowers.
+ITEM/china/TABITEM/R1itmc3.itm:12:0	31b160829410	Chinese Bonsai
+ITEM/china/TABITEM/R1itmc3.itm:13:0	aa9ff0894d46	Chinese-style bonsai.
+ITEM/china/TABITEM/R1itmc6.itm:12:0	dff044b3414b	Chinese Phone
+ITEM/china/TABITEM/R1itmc6.itm:13:0	8030eaa974ff	Don't forget a public phone in the restaurant.
+ITEM/china/TABITEM/R1itmc7.itm:12:0	f18445552e10	Coat Rack
+ITEM/china/TABITEM/R1itmc7.itm:13:0	f18445552e10	Coat Rack
+ITEM/china/TABITEM/R1itms1.itm:12:0	38129f586fed	Ornamental Plant 1
+ITEM/china/TABITEM/R1itms1.itm:13:0	9d20aa67c364	Makes the place a bit more comfortable.
+ITEM/china/TABITEM/R1itms2.itm:12:0	ae69cdbe30a4	Ornamental Plant 2
+ITEM/china/TABITEM/R1itms2.itm:13:0	3567de1623ac	Makes the place feel a bit cozier.
+ITEM/china/TABITEM/R1itms3.itm:12:0	6845c3524ab9	Ornamental Plant 3
+ITEM/china/TABITEM/R1itms3.itm:13:0	3567de1623ac	Makes the place feel a bit cozier.
+ITEM/china/TABITEM/R3itmc4.itm:12:0	072323b83ccf	Rock
+ITEM/china/TABITEM/R3itmc4.itm:13:0	e4cbb55db7a0	A curious rock shipped from southern China. Very classy.
+ITEM/china/TABITEM/R3itmc5.itm:12:0	c16fa1266145	Three Kingdoms Soldier
+ITEM/china/TABITEM/R3itmc5.itm:13:0	d8d811932c55	An ancient soldier.
+ITEM/china/TABITEM/r0tblc3.ITM:12:0	58ad832d00a1	Happy Beijing
+ITEM/china/TABITEM/r0tblc3.ITM:13:0	727468038b14	Simple, classic table set. Seats 4.
+ITEM/china/TABITEM/r0tbllc3.ITM:12:0	58ad832d00a1	Happy Beijing
+ITEM/china/TABITEM/r0tbllc3.ITM:13:0	01ba30c7a3b6	Simple, classic table set. Seats 6.
+ITEM/china/TABITEM/r0tbmc3.ITM:12:0	58ad832d00a1	Happy Beijing
+ITEM/china/TABITEM/r0tbmc3.ITM:13:0	01a410e86831	Simple, classic table set. Seats 2.
+ITEM/china/TABITEM/r0tbsc3.ITM:12:0	58ad832d00a1	Happy Beijing
+ITEM/china/TABITEM/r0tbsc3.ITM:13:0	608adb170b02	Simple, classic table set. Seats 1.
+ITEM/china/TABITEM/r2tblc2.ITM:12:0	e359c829c32d	Renminbi
+ITEM/china/TABITEM/r2tblc2.ITM:13:0	a9cdad723698	A table set to boost national pride. Seats 4.
+ITEM/china/TABITEM/r2tbllc2.ITM:12:0	e359c829c32d	Renminbi
+ITEM/china/TABITEM/r2tbllc2.ITM:13:0	c4796047dc4f	A table set to boost national pride. Seats 6.
+ITEM/china/TABITEM/r2tbmc2.ITM:12:0	e359c829c32d	Renminbi
+ITEM/china/TABITEM/r2tbmc2.ITM:13:0	eda78860279b	A table set to boost national pride. Seats 2.
+ITEM/china/TABITEM/r2tbsc2.ITM:12:0	e359c829c32d	Renminbi
+ITEM/china/TABITEM/r2tbsc2.ITM:13:0	b83e9d0f5d35	A table set to boost national pride. Seats 1.
+ITEM/china/TABITEM/r3tblc1.ITM:12:0	60f6aef0d147	Peach Paradise
+ITEM/china/TABITEM/r3tblc1.ITM:13:0	227c6b883e1b	High class. Seats 4.
+ITEM/china/TABITEM/r3tbllc1.ITM:12:0	60f6aef0d147	Peach Paradise
+ITEM/china/TABITEM/r3tbllc1.ITM:13:0	3f55a9b59a68	High class. Seats 6.
+ITEM/china/TABITEM/r3tbmc1.ITM:12:0	60f6aef0d147	Peach Paradise
+ITEM/china/TABITEM/r3tbmc1.ITM:13:0	fafbe9710fcc	High class. Seats 2.
+ITEM/china/TABITEM/r3tbsc1.ITM:12:0	60f6aef0d147	Peach Paradise
+ITEM/china/TABITEM/r3tbsc1.ITM:13:0	3a7cb9597c88	High class. Seats 1.
+ITEM/china/WALL1/R0w1s.ITM:10:0	111b0798944f	A standard outer wall.
+ITEM/china/WALL1/R0w1s.ITM:9:0	23caa0f10c0c	Basic Outer Wall
+ITEM/china/WALL1/R1W1c1.ITM:10:0	366e80c30987	Simple, with a Chinese touch. Economical.
+ITEM/china/WALL1/R1W1c1.ITM:9:0	b922dec3788b	Hello, Future
+ITEM/china/WALL1/R2W1c3.ITM:10:0	e7885df99c24	A grass-colored outer wall that lifts your mood. Nice overall.
+ITEM/china/WALL1/R2W1c3.ITM:9:0	e3ddb330c48e	Mainland Prairie
+ITEM/china/WALL1/R4W1c2.ITM:10:0	9b0108a842a6	A traditional dark wall painted with dragons.
+ITEM/china/WALL1/R4W1c2.ITM:9:0	ab68f81626c9	Shanghai Temple
+ITEM/china/WALL2/R0w2s.ITM:10:0	0729c7e8f7c7	Basic Inner Wall
+ITEM/china/WALL2/R0w2s.ITM:11:0	882eb0e8ddf8	Simple and economical.
+ITEM/china/WALL2/R1W2c2.ITM:10:0	2cf2f13a5a01	Hong Kong Pink
+ITEM/china/WALL2/R1W2c2.ITM:11:0	15d1e0657bee	An economical inner wall in flamingo pink.
+ITEM/china/WALL2/R2W2c3.ITM:10:0	c8dd30755945	Yangtze Flow
+ITEM/china/WALL2/R2W2c3.ITM:11:0	40ccd08c78fc	Lines capture the surging waters of the Yangtze.
+ITEM/china/WALL2/R3W2c4.ITM:10:0	28df36dbd61c	Bamboo Scent
+ITEM/china/WALL2/R3W2c4.ITM:11:0	30aa7e43ff07	A matcha-green inner wall with a Japanese touch.
+ITEM/china/WALL2/R4W2c1.ITM:10:0	7ad8fe7da0d8	Dragon Soul Wall No.3
+ITEM/china/WALL2/R4W2c1.ITM:11:0	f0b18abdfb21	Outstandingly classy, in the color of oolong tea.
+ITEM/france/ENTRANCE/R0ENTf2.ITM:10:0	80fc58aac16f	Natural Wood Door
+ITEM/france/ENTRANCE/R0ENTf2.ITM:11:0	0501163d60ac	A door of natural wood. Feels good, right?
+ITEM/france/ENTRANCE/R2ENTf1.ITM:10:0	62474341cf42	Cannes Door
+ITEM/france/ENTRANCE/R2ENTf1.ITM:11:0	9ac6619ce1da	A clean, simple design with a calm feel.
+ITEM/france/ENTRANCE/R4ENTf3.ITM:10:0	76b94b847e55	Golden Door
+ITEM/france/ENTRANCE/R4ENTf3.ITM:11:0	29b6112fb3be	A luxury door that looks inlaid with jewels.
+ITEM/france/EQUITEM/R0kits.ITM:12:0	b082d5f083c6	Basic Kitchen
+ITEM/france/EQUITEM/R0kits.ITM:13:0	1ccb1c0dfbe0	A simple kitchen at a low price.
+ITEM/france/EQUITEM/R0regs.ITM:12:0	aa953bd27ef3	Basic Register
+ITEM/france/EQUITEM/R0regs.ITM:13:0	ef2b4c80f7e7	A standard-spec register at a low price.
+ITEM/france/EQUITEM/R0wcs.ITM:12:0	df899364eb5e	Basic Restroom
+ITEM/france/EQUITEM/R0wcs.ITM:13:0	8146ed00c517	Economical.
+ITEM/france/EQUITEM/R20REGf1.ITM:12:0	857f082daf4a	Simple Paris
+ITEM/france/EQUITEM/R20REGf1.ITM:13:0	12e3c52c8f77	A simple, natural register.
+ITEM/france/EQUITEM/R2KIf1.ITM:12:0	5d25e0655cf1	French Kitchen
+ITEM/france/EQUITEM/R2KIf1.ITM:13:0	af43226d511a	Standard multi-function pro kitchen.
+ITEM/france/EQUITEM/R2WCf2.ITM:12:0	274bb5635acc	Bordeaux
+ITEM/france/EQUITEM/R2WCf2.ITM:13:0	5436f44b3bef	A restroom styled like a wine cellar.
+ITEM/france/EQUITEM/R4KIf2.ITM:12:0	dde0e54ddce8	Chateau
+ITEM/france/EQUITEM/R4KIf2.ITM:13:0	800820c46fe1	Super multi-function kitchen.
+ITEM/france/EQUITEM/R4REGf2.ITM:12:0	5396a22da7b8	Dream of Nice
+ITEM/france/EQUITEM/R4REGf2.ITM:13:0	6f0a8e999a47	A register decorated with tiny flowers.
+ITEM/france/EQUITEM/R4WCf1.ITM:12:0	070bacdc3ed8	Eiffel 1
+ITEM/france/EQUITEM/R4WCf1.ITM:13:0	8e6c192e21d5	A high-tech French-style restroom. Very space-saving.
+ITEM/france/FLOOR/R0fls.ITM:6:0	a834a3fefa0d	Basic Floor
+ITEM/france/FLOOR/R0fls.ITM:7:0	43dfa9a76dce	A standard, economical floor.
+ITEM/france/FLOOR/R1FLf1.ITM:6:0	e0762f04ef07	Mediterranean Wind
+ITEM/france/FLOOR/R1FLf1.ITM:7:0	22c94bee8528	A simple, economical wood-grain floor.
+ITEM/france/FLOOR/R2FLf3.ITM:6:0	357a4ec67620	Brownie
+ITEM/france/FLOOR/R2FLf3.ITM:7:0	71ba6c721c4c	A wooden floor in the style of central France.
+ITEM/france/FLOOR/R3FLf2.ITM:6:0	2c999d342a56	Champs Elysees
+ITEM/france/FLOOR/R3FLf2.ITM:7:0	48b125d0b23c	An elegant floor of light-colored mosaic tiles.
+ITEM/france/TABITEM/R1itmf1.itm:12:0	60e7b77b068a	Old Clock
+ITEM/france/TABITEM/R1itmf1.itm:13:0	16dc3f640f8e	A large antique clock.
+ITEM/france/TABITEM/R1itmf5.itm:12:0	48a59903d228	Pillar
+ITEM/france/TABITEM/R1itmf5.itm:13:0	0cfb79340523	A trendy Greek-style ornament.
+ITEM/france/TABITEM/R1itmf6.itm:12:0	172dcd2eb9ad	French Phone
+ITEM/france/TABITEM/R1itmf6.itm:13:0	9b654f53cc9c	Remember to put a phone in the restaurant.
+ITEM/france/TABITEM/R1itmf7.itm:12:0	aaf125baa510	Light of France
+ITEM/france/TABITEM/R1itmf7.itm:13:0	96d964244c1a	The light of France, shining on our future!
+ITEM/france/TABITEM/R1itms1.itm:12:0	38129f586fed	Ornamental Plant 1
+ITEM/france/TABITEM/R1itms1.itm:13:0	3567de1623ac	Makes the place feel a bit cozier.
+ITEM/france/TABITEM/R1itms2.itm:12:0	ae69cdbe30a4	Ornamental Plant 2
+ITEM/france/TABITEM/R1itms2.itm:13:0	3567de1623ac	Makes the place feel a bit cozier.
+ITEM/france/TABITEM/R1itms3.itm:12:0	6845c3524ab9	Ornamental Plant 3
+ITEM/france/TABITEM/R1itms3.itm:13:0	3567de1623ac	Makes the place feel a bit cozier.
+ITEM/france/TABITEM/R3itmf2.itm:12:0	ac4db6e67236	Medieval Knight
+ITEM/france/TABITEM/R3itmf2.itm:13:0	80c8cfac268e	A medieval knight's armor. It still bears lance marks.
+ITEM/france/TABITEM/R3itmf3.itm:12:0	83729c6f17d6	Jug and Water Sprite
+ITEM/france/TABITEM/R3itmf3.itm:13:0	28948dac006f	A beautiful water sprite statue.
+ITEM/france/TABITEM/R3itmf4.itm:12:0	f2c99c4c6982	Piano
+ITEM/france/TABITEM/R3itmf4.itm:13:0	42ec01927458	A large grand piano.
+ITEM/france/TABITEM/r0tblf2.ITM:12:0	35beba406304	Cool Blue
+ITEM/france/TABITEM/r0tblf2.ITM:13:0	2a522b540305	A clean, elegant table set. Seats 4.
+ITEM/france/TABITEM/r0tbllf2.ITM:12:0	35beba406304	Cool Blue
+ITEM/france/TABITEM/r0tbllf2.ITM:13:0	4779457118c2	A clean, elegant table set. Seats 6.
+ITEM/france/TABITEM/r0tbmf2.ITM:12:0	35beba406304	Cool Blue
+ITEM/france/TABITEM/r0tbmf2.ITM:13:0	c18d503675ae	A clean, elegant table set. Seats 2.
+ITEM/france/TABITEM/r0tbmf3.ITM:12:0	5a042a8f2e73	White Versailles
+ITEM/france/TABITEM/r0tbmf3.ITM:13:0	6634b9de8ffe	An elegant, refined white table set. Seats 2.
+ITEM/france/TABITEM/r0tbsf2.ITM:12:0	35beba406304	Cool Blue
+ITEM/france/TABITEM/r0tbsf2.ITM:13:0	17caddf81db3	A clean, elegant table set. Seats 1.
+ITEM/france/TABITEM/r1tblf1.ITM:12:0	926ccbbbde02	French Victory
+ITEM/france/TABITEM/r1tblf1.ITM:13:0	d64261fc97bb	Stirs national pride. Seats 4.
+ITEM/france/TABITEM/r1tbllf1.ITM:12:0	926ccbbbde02	French Victory
+ITEM/france/TABITEM/r1tbllf1.ITM:13:0	ac44032e2a1f	Stirs national pride. Seats 6.
+ITEM/france/TABITEM/r1tbmf1.ITM:12:0	926ccbbbde02	French Victory
+ITEM/france/TABITEM/r1tbmf1.ITM:13:0	0f1bd4cc3824	Stirs national pride. Seats 2.
+ITEM/france/TABITEM/r1tbsf1.ITM:12:0	926ccbbbde02	French Victory
+ITEM/france/TABITEM/r1tbsf1.ITM:13:0	194fc3f86e11	Stirs national pride. Seats 1.
+ITEM/france/TABITEM/r3tblf3.ITM:12:0	5a042a8f2e73	White Versailles
+ITEM/france/TABITEM/r3tblf3.ITM:13:0	ed7c03c20602	An elegant, refined white table set. Seats 4.
+ITEM/france/TABITEM/r3tbllf3.ITM:12:0	5a042a8f2e73	White Versailles
+ITEM/france/TABITEM/r3tbllf3.ITM:13:0	8912a43e9e53	An elegant, refined white table set. Seats 6.
+ITEM/france/TABITEM/r3tbsf3.ITM:12:0	5a042a8f2e73	White Versailles
+ITEM/france/TABITEM/r3tbsf3.ITM:13:0	45918baba146	An elegant, refined white table set. Seats 1.
+ITEM/france/WALL1/R0w1s.ITM:10:0	111b0798944f	A standard outer wall.
+ITEM/france/WALL1/R0w1s.ITM:9:0	23caa0f10c0c	Basic Outer Wall
+ITEM/france/WALL1/R1W1f2.ITM:10:0	697354b3afc3	Brickwork in red and green. Its 3D look really stands out.
+ITEM/france/WALL1/R1W1f2.ITM:9:0	7ff1e399aba8	Red and Green
+ITEM/france/WALL1/R2W1f3.ITM:10:0	756845d843ed	A pale, luxury wall called White Knight.
+ITEM/france/WALL1/R2W1f3.ITM:9:0	b6ccb2954fdd	White Knight
+ITEM/france/WALL1/R3W1f1.ITM:10:0	978ff7f091eb	An outer wall of staggered brick.
+ITEM/france/WALL1/R3W1f1.ITM:9:0	2c999d342a56	Champs Elysees
+ITEM/france/WALL2/R0w2s.ITM:10:0	4f02d8c5503b	Basic Inner Wall
+ITEM/france/WALL2/R0w2s.ITM:11:0	f75d7a5de3ce	An economical standard wall.
+ITEM/france/WALL2/R1W2f3.ITM:10:0	ae082e33d610	Horizon Purple Cloud
+ITEM/france/WALL2/R1W2f3.ITM:11:0	5125979fcc57	Pale blue with natural stone. A little trendy.
+ITEM/france/WALL2/R2W2f4.ITM:10:0	b69604e1038a	Prince Paris
+ITEM/france/WALL2/R2W2f4.ITM:11:0	b43b6b93e40d	A wall inlaid with fine copperwork.
+ITEM/france/WALL2/R3W2f2.ITM:10:0	db0836015d8d	Cote d'Azur
+ITEM/france/WALL2/R3W2f2.ITM:11:0	9ac076c3f214	A refined, classy modern masterpiece.
+ITEM/france/WALL2/R4W2f1.ITM:10:0	a36c1f556919	Saint-Germain
+ITEM/france/WALL2/R4W2f1.ITM:11:0	79b2de6bd51e	Luxury pink walls and trim. A top-class gem.
+ITEM/india/ENTRANCE/R0ENTin1.ITM:10:0	da00dd6bf049	Great Maharaja
+ITEM/india/ENTRANCE/R0ENTin1.ITM:11:0	cc53ccaf3369	An economical yet gorgeous entrance.
+ITEM/india/ENTRANCE/R2ENTin2.ITM:10:0	8a7ff2d05a1e	Animal Kingdom No.2
+ITEM/india/ENTRANCE/R2ENTin2.ITM:11:0	60b37a18173b	A heavy door painted with Indian elephants.
+ITEM/india/ENTRANCE/R4ENTin3.ITM:10:0	7d1c08984562	Indian Culture
+ITEM/india/ENTRANCE/R4ENTin3.ITM:11:0	e64ce714a421	A striking, heavy door in ancient Indian style.
+ITEM/india/EQUITEM/R0kits.ITM:12:0	b082d5f083c6	Basic Kitchen
+ITEM/india/EQUITEM/R0kits.ITM:13:0	32abd230ebe4	A standard-spec kitchen at a low price.
+ITEM/india/EQUITEM/R0regs.ITM:12:0	aa953bd27ef3	Basic Register
+ITEM/india/EQUITEM/R0regs.ITM:13:0	ef2b4c80f7e7	A standard-spec register at a low price.
+ITEM/india/EQUITEM/R0wcs.ITM:12:0	b082d5f083c6	Basic Restroom
+ITEM/india/EQUITEM/R0wcs.ITM:13:0	57bf2ec8da75	An economical restroom.
+ITEM/india/EQUITEM/R2KIin1.ITM:12:0	62578e0fc155	Curry Curry
+ITEM/india/EQUITEM/R2KIin1.ITM:13:0	af43226d511a	Standard multi-function pro kitchen.
+ITEM/india/EQUITEM/R2REGin1.ITM:12:0	da00dd6bf049	Great Maharaja
+ITEM/india/EQUITEM/R2REGin1.ITM:13:0	30078759d761	A luxury Maharaja register.
+ITEM/india/EQUITEM/R2WCin1.ITM:12:0	2afad49ef1dd	Masala
+ITEM/india/EQUITEM/R2WCin1.ITM:13:0	39292259798a	An economical small restroom.
+ITEM/india/EQUITEM/R4KIin2.ITM:12:0	80c08d3d3e0c	Indian Mural
+ITEM/india/EQUITEM/R4KIin2.ITM:13:0	46d1eb80bab7	A traditional-style super multi-function kitchen.
+ITEM/india/EQUITEM/R4REGin2.ITM:12:0	dfacb952457e	Bodhi Tree
+ITEM/india/EQUITEM/R4REGin2.ITM:13:0	34a66a72a8a1	A fresh, natural-feeling register.
+ITEM/india/EQUITEM/R4WCin2.ITM:12:0	fea74264586b	Maharaja Night
+ITEM/india/EQUITEM/R4WCin2.ITM:13:0	878575c9806e	A luxurious restroom.
+ITEM/india/FLOOR/R0fls.ITM:6:0	a834a3fefa0d	Basic Floor
+ITEM/india/FLOOR/R0fls.ITM:7:0	c8ad1273267a	An economical floor.
+ITEM/india/FLOOR/R1FLin1.ITM:6:0	33376dab3a04	Square Eye
+ITEM/india/FLOOR/R1FLin1.ITM:7:0	c94dd8d01779	An elegant floor laid with square stones.
+ITEM/india/FLOOR/R3FLin2.ITM:6:0	d80b38734e9a	Deep Sky
+ITEM/india/FLOOR/R3FLin2.ITM:7:0	d9dd594171f9	A luxury carpet that captures the spirit of the cosmos.
+ITEM/india/FLOOR/R4FLin3.ITM:6:0	d7e299d90a58	Mandala Dream
+ITEM/india/FLOOR/R4FLin3.ITM:7:0	c7517c863db8	A luxury carpet with a mandala, a symbol of Indian thought.
+ITEM/india/TABITEM/R0TBLLIN.ITM:12:0	cadb5da9d56d	Elephant
+ITEM/india/TABITEM/R0TBLLIN.ITM:13:0	a100b197e9b5	Woven rattan. Seats 6.
+ITEM/india/TABITEM/R1itmin1.itm:12:0	d84ed7213a37	Light of India
+ITEM/india/TABITEM/R1itmin1.itm:13:0	df85d1082afb	The light of India, shining on our future!
+ITEM/india/TABITEM/R1itmin3.itm:12:0	1234eff38007	Flowers
+ITEM/india/TABITEM/R1itmin3.itm:13:0	9e69317d92d7	Reminds you of someone beautiful.
+ITEM/india/TABITEM/R1itmin4.itm:12:0	62798f4ee548	Ornamental Plant
+ITEM/india/TABITEM/R1itmin4.itm:13:0	ef3631c7fb68	Adds lots of color to the restaurant.
+ITEM/india/TABITEM/R1itmin5.itm:12:0	62798f4ee548	Ornamental Plant
+ITEM/india/TABITEM/R1itmin5.itm:13:0	99c59eb85411	Adds lots of color to the restaurant.
+ITEM/india/TABITEM/R1itmin6.itm:12:0	ed3434884169	Indian Phone
+ITEM/india/TABITEM/R1itmin6.itm:13:0	d57087e10bfb	A restaurant must have a phone.
+ITEM/india/TABITEM/R1itms1.itm:12:0	38129f586fed	Ornamental Plant 1
+ITEM/india/TABITEM/R1itms1.itm:13:0	3567de1623ac	Makes the place feel a bit cozier.
+ITEM/india/TABITEM/R1itms2.itm:12:0	ae69cdbe30a4	Ornamental Plant 2
+ITEM/india/TABITEM/R1itms2.itm:13:0	3567de1623ac	Makes the place feel a bit cozier.
+ITEM/india/TABITEM/R1itms3.itm:12:0	6845c3524ab9	Ornamental Plant 3
+ITEM/india/TABITEM/R1itms3.itm:13:0	3567de1623ac	Makes the place feel a bit cozier.
+ITEM/india/TABITEM/R2TBLLIN.ITM:12:0	b3f9af901f94	Delhi Delhi
+ITEM/india/TABITEM/R2TBLLIN.ITM:13:0	22141f4d5927	Boosts national pride. Seats 6.
+ITEM/india/TABITEM/R3TBLLIN.ITM:12:0	da00dd6bf049	Great Maharaja
+ITEM/india/TABITEM/R3TBLLIN.ITM:13:0	e6af4f9603c6	Classy and elegant. Seats 6.
+ITEM/india/TABITEM/R3itmin2.itm:12:0	c3341b00c3b1	Urn
+ITEM/india/TABITEM/R3itmin2.itm:13:0	336bb1ba1143	Modeled on a legendary mystic urn. Just for decoration.
+ITEM/india/TABITEM/R3itmin7.itm:12:0	c646dd64b243	Buddha Statue
+ITEM/india/TABITEM/R3itmin7.itm:13:0	0b0bb34ecc71	A Buddha statue that brings peace of mind.
+ITEM/india/TABITEM/r0tblin2.ITM:12:0	cadb5da9d56d	Elephant
+ITEM/india/TABITEM/r0tblin2.ITM:13:0	4960a841b911	Woven rattan. Seats 4.
+ITEM/india/TABITEM/r0tbllin2.ITM:12:0	cadb5da9d56d	Elephant
+ITEM/india/TABITEM/r0tbllin2.ITM:13:0	a100b197e9b5	Woven rattan. Seats 6.
+ITEM/india/TABITEM/r0tbmin2.ITM:12:0	cadb5da9d56d	Elephant
+ITEM/india/TABITEM/r0tbmin2.ITM:13:0	811f987afecd	Woven rattan. Seats 2.
+ITEM/india/TABITEM/r0tbsin2.ITM:12:0	cadb5da9d56d	Elephant
+ITEM/india/TABITEM/r0tbsin2.ITM:13:0	16cd1e30d8f0	Woven rattan. Seats 1.
+ITEM/india/TABITEM/r2tblin1.ITM:12:0	b3f9af901f94	Delhi Delhi
+ITEM/india/TABITEM/r2tblin1.ITM:13:0	3f780066fd47	Boosts national pride. Seats 4.
+ITEM/india/TABITEM/r2tbllin1.ITM:12:0	b3f9af901f94	Delhi Delhi
+ITEM/india/TABITEM/r2tbllin1.ITM:13:0	22141f4d5927	Boosts national pride. Seats 6.
+ITEM/india/TABITEM/r2tbmin1.ITM:12:0	b3f9af901f94	Delhi Delhi
+ITEM/india/TABITEM/r2tbmin1.ITM:13:0	c35af470fb23	Boosts national pride. Seats 2.
+ITEM/india/TABITEM/r2tbsin1.ITM:12:0	b3f9af901f94	Delhi Delhi
+ITEM/india/TABITEM/r2tbsin1.ITM:13:0	a709f981a145	Boosts national pride. Seats 1.
+ITEM/india/TABITEM/r3tblin3.ITM:12:0	da00dd6bf049	Great Maharaja
+ITEM/india/TABITEM/r3tblin3.ITM:13:0	52a9ac236c62	Classy and elegant. Seats 4.
+ITEM/india/TABITEM/r3tbllin3.ITM:12:0	da00dd6bf049	Great Maharaja
+ITEM/india/TABITEM/r3tbllin3.ITM:13:0	e6af4f9603c6	Classy and elegant. Seats 6.
+ITEM/india/TABITEM/r3tbmin3.ITM:12:0	da00dd6bf049	Great Maharaja
+ITEM/india/TABITEM/r3tbmin3.ITM:13:0	c0c09206149d	Classy and elegant. Seats 2.
+ITEM/india/TABITEM/r3tbsin3.ITM:12:0	da00dd6bf049	Great Maharaja
+ITEM/india/TABITEM/r3tbsin3.ITM:13:0	43edffb1059f	Classy and elegant. Seats 1.
+ITEM/india/WALL1/R0w1s.ITM:10:0	eac4e7206941	A standard wall.
+ITEM/india/WALL1/R0w1s.ITM:9:0	83cdfb4d4581	Basic Outer Wall
+ITEM/india/WALL1/R1W1in1.ITM:10:0	f4a75bdf15ac	Pale blue. A traditional design with a trendy touch.
+ITEM/india/WALL1/R1W1in1.ITM:9:0	b610e5f551e1	Dream 114
+ITEM/india/WALL1/R2W1in3.ITM:10:0	502ff88a2ae7	A bold, simple, trendy wall.
+ITEM/india/WALL1/R2W1in3.ITM:9:0	9b7a214bd1b9	New Delhi 01
+ITEM/india/WALL1/R3W1in2.ITM:10:0	65294484249f	A noble saffron yellow wall. Traditional design.
+ITEM/india/WALL1/R3W1in2.ITM:9:0	85ab9bbc1b35	Calicut Curry
+ITEM/india/WALL2/R0w2s.ITM:10:0	4f02d8c5503b	Basic Inner Wall
+ITEM/india/WALL2/R0w2s.ITM:11:0	c51864f21851	An economical wall.
+ITEM/india/WALL2/R1W2in3.ITM:10:0	d457df1e688a	Indus
+ITEM/india/WALL2/R1W2in3.ITM:11:0	8d71cba11221	A wall themed on ancient ruins. Great overall look.
+ITEM/india/WALL2/R2W2in4.ITM:10:0	3cdea0919361	Dusk
+ITEM/india/WALL2/R2W2in4.ITM:11:0	0a789493a372	A hint of the old British colonial days. Trendy Western style.
+ITEM/india/WALL2/R3W2in2.ITM:10:0	adfda3ebdecc	Shakyamuni
+ITEM/india/WALL2/R3W2in2.ITM:11:0	26bfa5872921	A decorative wall painted with sutras. Very classy.
+ITEM/india/WALL2/R4W2in1.ITM:10:0	73137bf84840	Indian Garden
+ITEM/india/WALL2/R4W2in1.ITM:11:0	0b6908e40157	Luxury with traditional Indian patterns. Trendy yet stately.
+ITEM/italy/ENTRANCE/R0ENTi3.ITM:10:0	bcd695624a1f	Grande
+ITEM/italy/ENTRANCE/R0ENTi3.ITM:11:0	23fb48e9cdee	A standard-spec entrance, both sleek and classy.
+ITEM/italy/ENTRANCE/R2ENTi2.ITM:10:0	baabb6029d3f	Venice
+ITEM/italy/ENTRANCE/R2ENTi2.ITM:11:0	be1d3f317d41	An entrance that is both classy and trendy.
+ITEM/italy/ENTRANCE/R4ENTi1.ITM:10:0	fda8eb38554c	Main Theme
+ITEM/italy/ENTRANCE/R4ENTi1.ITM:11:0	f8cf785f2707	Its refined design keeps you in step with the trends.
+ITEM/italy/EQUITEM/R0kits.ITM:12:0	b082d5f083c6	Basic Kitchen
+ITEM/italy/EQUITEM/R0kits.ITM:13:0	57bf2ec8da75	An economical kitchen.
+ITEM/italy/EQUITEM/R0regs.ITM:12:0	aa953bd27ef3	Basic Register
+ITEM/italy/EQUITEM/R0regs.ITM:13:0	ef2b4c80f7e7	A standard-spec register at a low price.
+ITEM/italy/EQUITEM/R0wcs.ITM:12:0	df899364eb5e	Basic Restroom
+ITEM/italy/EQUITEM/R0wcs.ITM:13:0	c43f2cc12ded	An economical restroom.
+ITEM/italy/EQUITEM/R2KIi1.ITM:12:0	e27318c05c6f	Italian Kitchen
+ITEM/italy/EQUITEM/R2KIi1.ITM:13:0	af43226d511a	Standard multi-function pro kitchen.
+ITEM/italy/EQUITEM/R2REGi1.ITM:12:0	aaf2d1b4da53	Venetian Wood
+ITEM/italy/EQUITEM/R2REGi1.ITM:13:0	ada91d8bf97f	An elegant, economical register.
+ITEM/italy/EQUITEM/R2WCi1.ITM:12:0	9727c5a106c0	Napoli
+ITEM/italy/EQUITEM/R2WCi1.ITM:13:0	4da850065dd8	A restroom with the solid weight of stacked stone.
+ITEM/italy/EQUITEM/R4KIi2.ITM:12:0	5a8cea37e733	Browning
+ITEM/italy/EQUITEM/R4KIi2.ITM:13:0	d4f162962af1	A super multi-function gem, artfully designed even inside.
+ITEM/italy/EQUITEM/R4REGi2.ITM:12:0	0dd6d2254391	Milan Milan
+ITEM/italy/EQUITEM/R4REGi2.ITM:13:0	85655090368c	This register is by a famous designer. Simply perfect.
+ITEM/italy/EQUITEM/R4WCi2.ITM:12:0	968f5929a028	Milan Brown
+ITEM/italy/EQUITEM/R4WCi2.ITM:13:0	0316de8ad238	A simple restroom with a great atmosphere.
+ITEM/italy/FLOOR/R0fls.ITM:6:0	a834a3fefa0d	Basic Floor
+ITEM/italy/FLOOR/R0fls.ITM:7:0	c8ad1273267a	An economical floor.
+ITEM/italy/FLOOR/R1FLi2.ITM:6:0	3b4b3a152cbf	Milky F
+ITEM/italy/FLOOR/R1FLi2.ITM:7:0	935543f02321	A carpet in bright, pleasant tones.
+ITEM/italy/FLOOR/R2FLi1.ITM:6:0	4fdb0ea04ba8	Classic Breeze
+ITEM/italy/FLOOR/R2FLi1.ITM:7:0	12b585d5fa54	Elegant natural wool carpet. Classic with a trendy twist.
+ITEM/italy/FLOOR/R3FLi3.ITM:6:0	87b16bdaeb66	Crushed Ice Glass
+ITEM/italy/FLOOR/R3FLi3.ITM:7:0	11017065c9fe	A very artistic luxury floor. Truly cutting-edge!
+ITEM/italy/TABITEM/R1itm01.itm:12:0	0e86ff63a42f	Potted Sunflowers
+ITEM/italy/TABITEM/R1itm01.itm:13:0	f1fb6aaacf33	Cute sunflowers make dining more pleasant.
+ITEM/italy/TABITEM/R1itm03.itm:12:0	eddc70f95e5c	Big Flowers
+ITEM/italy/TABITEM/R1itm03.itm:13:0	2a82a7295834	Makes the place feel more natural.
+ITEM/italy/TABITEM/R1itm06.itm:12:0	47804ddbbec4	Italian Phone
+ITEM/italy/TABITEM/R1itm06.itm:13:0	306034ecc115	A restaurant must have a phone.
+ITEM/italy/TABITEM/R1itms1.itm:12:0	38129f586fed	Ornamental Plant 1
+ITEM/italy/TABITEM/R1itms1.itm:13:0	3567de1623ac	Makes the place feel a bit cozier.
+ITEM/italy/TABITEM/R1itms2.itm:12:0	ae69cdbe30a4	Ornamental Plant 2
+ITEM/italy/TABITEM/R1itms2.itm:13:0	3567de1623ac	Makes the place feel a bit cozier.
+ITEM/italy/TABITEM/R1itms3.itm:12:0	6845c3524ab9	Ornamental Plant 3
+ITEM/italy/TABITEM/R1itms3.itm:13:0	3567de1623ac	Makes the place feel a bit cozier.
+ITEM/italy/TABITEM/R3itm02.itm:12:0	d674d8ae4dea	Elegant Statue
+ITEM/italy/TABITEM/R3itm02.itm:13:0	5ba16aa3d646	The trendiest Italian statue.
+ITEM/italy/TABITEM/R3itm04.itm:12:0	1038eef405e0	Medieval Knight
+ITEM/italy/TABITEM/R3itm04.itm:13:0	d69f94561c1b	Greatly raises the restaurant's class. Quite a presence.
+ITEM/italy/TABITEM/R3itm05.itm:12:0	9cba7478ecf1	Manneken Pis
+ITEM/italy/TABITEM/R3itm05.itm:13:0	174a64ea4c2f	A cute statue of a peeing boy. Makes the place cozier.
+ITEM/italy/TABITEM/r0tbli3.ITM:12:0	2b0e63d4a244	Simple Lines
+ITEM/italy/TABITEM/r0tbli3.ITM:13:0	fdf4cb6388cb	Clean and bright. Seats 4.
+ITEM/italy/TABITEM/r0tblli3.ITM:12:0	2b0e63d4a244	Simple Lines
+ITEM/italy/TABITEM/r0tblli3.ITM:13:0	687ca5ca0f0c	Clean and bright. Seats 6.
+ITEM/italy/TABITEM/r0tbmi3.ITM:12:0	2b0e63d4a244	Simple Lines
+ITEM/italy/TABITEM/r0tbmi3.ITM:13:0	6db85380f273	Clean and bright. Seats 2.
+ITEM/italy/TABITEM/r0tbsi3.ITM:12:0	2b0e63d4a244	Simple Lines
+ITEM/italy/TABITEM/r0tbsi3.ITM:13:0	36474fc29644	Clean and bright. Seats 1.
+ITEM/italy/TABITEM/r2tbli1.ITM:12:0	aaa8cbc58dbb	Forza Italia
+ITEM/italy/TABITEM/r2tbli1.ITM:13:0	8d1d6bc1ea5e	Stirs national pride. Seats 4.
+ITEM/italy/TABITEM/r2tblli1.ITM:12:0	aaa8cbc58dbb	Forza Italia
+ITEM/italy/TABITEM/r2tblli1.ITM:13:0	69818e240ccc	Stirs national pride. Seats 6.
+ITEM/italy/TABITEM/r2tbmi1.ITM:12:0	aaa8cbc58dbb	Forza Italia
+ITEM/italy/TABITEM/r2tbmi1.ITM:13:0	f50a976d4074	Stirs national pride. Seats 2.
+ITEM/italy/TABITEM/r2tbsi1.ITM:12:0	aaa8cbc58dbb	Forza Italia
+ITEM/italy/TABITEM/r2tbsi1.ITM:13:0	50d8f447ed09	Stirs national pride. Seats 1.
+ITEM/italy/TABITEM/r3tbli2.ITM:12:0	b355887d657f	Medici White 4
+ITEM/italy/TABITEM/r3tbli2.ITM:13:0	a613bc984d18	White shows off its elegance and style. Seats 4.
+ITEM/italy/TABITEM/r3tblli2.ITM:12:0	ea3cb65b0cac	Medici White 6
+ITEM/italy/TABITEM/r3tblli2.ITM:13:0	be45446be9d8	White shows off its elegance and style. Seats 6.
+ITEM/italy/TABITEM/r3tbmi2.ITM:12:0	2840ce03f390	Medici White 2
+ITEM/italy/TABITEM/r3tbmi2.ITM:13:0	0b3d251893d6	White shows off its elegance and style. Seats 2.
+ITEM/italy/TABITEM/r3tbsi2.ITM:12:0	58114d521130	Medici White 1
+ITEM/italy/TABITEM/r3tbsi2.ITM:13:0	18f543346acc	White shows off its elegance and style. Seats 1.
+ITEM/italy/WALL1/R0w1s.ITM:10:0	2033f10b4868	A standard basic outer wall.
+ITEM/italy/WALL1/R0w1s.ITM:9:0	83cdfb4d4581	Basic Outer Wall
+ITEM/italy/WALL1/R1W1i1.ITM:10:0	8d1884b4acfc	Ancient ruins given a modern twist.
+ITEM/italy/WALL1/R1W1i1.ITM:9:0	ebadfc80e05e	Roman Breeze
+ITEM/italy/WALL1/R2W1i2.ITM:10:0	ea91778e4852	Little flowerpots sit on the window frames. So cute.
+ITEM/italy/WALL1/R2W1i2.ITM:9:0	ab435d07dd04	Milan Garden
+ITEM/italy/WALL1/R3W1i3.ITM:10:0	4e338bf69f0b	Bright crimson: simply the trendiest wall!
+ITEM/italy/WALL1/R3W1i3.ITM:9:0	d36a3ef85858	Crimson Wall
+ITEM/italy/WALL2/R0w2s.ITM:10:0	4f02d8c5503b	Basic Inner Wall
+ITEM/italy/WALL2/R0w2s.ITM:11:0	c51864f21851	An economical wall.
+ITEM/italy/WALL2/R1W2i3.ITM:10:0	30d383d08162	Green B
+ITEM/italy/WALL2/R1W2i3.ITM:11:0	c219af8497ae	Vivid green is just fantastic!
+ITEM/italy/WALL2/R2W2i2.ITM:10:0	96f6a54d9456	Zofi
+ITEM/italy/WALL2/R2W2i2.ITM:11:0	9c9b7b246fa7	Trendy decoration of small oval paintings.
+ITEM/italy/WALL2/R3W2i1.ITM:10:0	988c02d81ad0	Stone Age
+ITEM/italy/WALL2/R3W2i1.ITM:11:0	81958617e450	An inner wall of piled pebbles. Lots of character.
+ITEM/italy/WALL2/R4W2i4.ITM:10:0	fa7e1cca5d7d	Italian Brick
+ITEM/italy/WALL2/R4W2i4.ITM:11:0	597db6077cf1	The trendiest inner wall.
+ITEM/japan/ENTRANCE/R0ENTj1.ITM:10:0	cb76fdba1b96	Nihonbashi Ichiban
+ITEM/japan/ENTRANCE/R0ENTj1.ITM:11:0	7f3fffecb2db	A purely Japanese entrance with a noren curtain.
+ITEM/japan/ENTRANCE/R2ENTj3.ITM:10:0	c1bd3e8af19a	Red Lantern
+ITEM/japan/ENTRANCE/R2ENTj3.ITM:11:0	5860ae0cd16a	An izakaya-style sliding door with a food sample window.
+ITEM/japan/ENTRANCE/R4ENTj2.ITM:10:0	b3de7fde2f34	Everyman's Heaven
+ITEM/japan/ENTRANCE/R4ENTj2.ITM:11:0	e7790451b1cb	A soba-shop sliding door. Down-to-earth at a glance.
+ITEM/japan/EQUITEM/R0kits.ITM:12:0	b082d5f083c6	Basic Kitchen
+ITEM/japan/EQUITEM/R0kits.ITM:13:0	57bf2ec8da75	An economical kitchen.
+ITEM/japan/EQUITEM/R0regs.ITM:12:0	aa953bd27ef3	Basic Register
+ITEM/japan/EQUITEM/R0regs.ITM:13:0	ef2b4c80f7e7	A standard-spec register at a low price.
+ITEM/japan/EQUITEM/R0wcs.ITM:12:0	df899364eb5e	Basic Restroom
+ITEM/japan/EQUITEM/R0wcs.ITM:13:0	c43f2cc12ded	An economical restroom.
+ITEM/japan/EQUITEM/R2KIj2.ITM:12:0	c72af03c7a93	Samurai
+ITEM/japan/EQUITEM/R2KIj2.ITM:13:0	4c045ea2c31a	A super multi-function kitchen in the true samurai spirit.
+ITEM/japan/EQUITEM/R2REGj1.ITM:12:0	b097198405f5	First Snow Register
+ITEM/japan/EQUITEM/R2REGj1.ITM:13:0	38e3b5d22b18	A register covered with a white cloth. A bit classy.
+ITEM/japan/EQUITEM/R2WCj1.ITM:12:0	ef0b758c8bfa	Oedo
+ITEM/japan/EQUITEM/R2WCj1.ITM:13:0	083e79f6447f	A very cheap compact restroom.
+ITEM/japan/EQUITEM/R4KIj1.ITM:12:0	adbd88d1adbf	Merchant Spirit No.1
+ITEM/japan/EQUITEM/R4KIj1.ITM:13:0	4d4b09e904d1	A compact multi-function kitchen to bring in good business.
+ITEM/japan/EQUITEM/R4REGj2.ITM:12:0	8b62f1328551	Happy Family
+ITEM/japan/EQUITEM/R4REGj2.ITM:13:0	a57efb7583e8	A down-to-earth register with pale stripes.
+ITEM/japan/EQUITEM/R4WCj2.ITM:12:0	9e1e51990b57	Nippon Ichiban
+ITEM/japan/EQUITEM/R4WCj2.ITM:13:0	d06c0b3076cb	A very Japanese restroom.
+ITEM/japan/FLOOR/R0fls.ITM:6:0	a834a3fefa0d	Basic Floor
+ITEM/japan/FLOOR/R0fls.ITM:7:0	c8ad1273267a	An economical floor.
+ITEM/japan/FLOOR/R1FLj1.ITM:6:0	a9ea669ae764	Wakakusa 115
+ITEM/japan/FLOOR/R1FLj1.ITM:7:0	28b9d4ab5798	An economical carpet with a warm feel.
+ITEM/japan/FLOOR/R2FLj3.ITM:6:0	1b8c8435c712	Ninja
+ITEM/japan/FLOOR/R2FLj3.ITM:7:0	a427e91dd3fe	Tiles of washed natural pebbles. Very trendy.
+ITEM/japan/FLOOR/R4FLj2.ITM:6:0	c94891032a60	Kachofugetsu 335
+ITEM/japan/FLOOR/R4FLj2.ITM:7:0	6200857c1826	A top-class traditional gem: Japanese taste in elegant colors.
+ITEM/japan/TABITEM/R1itmj1.itm:12:0	483e43504ed1	Edo Bonsai
+ITEM/japan/TABITEM/R1itmj1.itm:13:0	a4a8b6341c57	Full of the flavor of the Edo period.
+ITEM/japan/TABITEM/R1itmj6.itm:12:0	c04bbba8ffc4	Ninja Phone
+ITEM/japan/TABITEM/R1itmj6.itm:13:0	306034ecc115	A restaurant must have a phone.
+ITEM/japan/TABITEM/R1itmj7.itm:12:0	1234eff38007	Flowers
+ITEM/japan/TABITEM/R1itmj7.itm:13:0	ecf82ee76b7d	Fresh, lovely flowers.
+ITEM/japan/TABITEM/R3itmj2.itm:12:0	a3a0021b3cad	Ieyasu's Armor
+ITEM/japan/TABITEM/R3itmj2.itm:13:0	2a0aee50ffe2	A replica of Tokugawa Ieyasu's armor.
+ITEM/japan/TABITEM/R3itmj4.itm:12:0	9a81a59359f4	Let's All Dance!
+ITEM/japan/TABITEM/R3itmj4.itm:13:0	56000a881461	For lovers of ancient relics.
+ITEM/japan/TABITEM/R3itmj5.itm:12:0	9131190311e8	Swimsuit Girl
+ITEM/japan/TABITEM/R3itmj5.itm:13:0	65354f67a0db	A pretty girl in a swimsuit.
+ITEM/japan/TABITEM/R4itmj3.itm:12:0	df9bbe7dbad6	Our Future
+ITEM/japan/TABITEM/R4itmj3.itm:13:0	4125d8b1eb76	The game's creators, overjoyed to have finished their work.
+ITEM/japan/TABITEM/r0tblj1.ITM:12:0	a780058bfe3a	Heart of Japan
+ITEM/japan/TABITEM/r0tblj1.ITM:13:0	7235122148c9	Inspires patriotism. Seats 4.
+ITEM/japan/TABITEM/r0tblj2.ITM:12:0	7c8e85429af4	Kanazawa No.1
+ITEM/japan/TABITEM/r0tblj2.ITM:13:0	27d41f262e50	Gleams with golden light. Seats 4.
+ITEM/japan/TABITEM/r0tbllj1.ITM:12:0	a780058bfe3a	Heart of Japan
+ITEM/japan/TABITEM/r0tbllj1.ITM:13:0	2dca45a41ea8	Inspires patriotism. Seats 6.
+ITEM/japan/TABITEM/r0tbllj2.ITM:12:0	7c8e85429af4	Kanazawa No.1
+ITEM/japan/TABITEM/r0tbllj2.ITM:13:0	eefd80ed85b5	Gleams with golden light. Seats 6.
+ITEM/japan/TABITEM/r0tbmj1.ITM:12:0	a780058bfe3a	Heart of Japan
+ITEM/japan/TABITEM/r0tbmj1.ITM:13:0	d45548b67bc2	Inspires patriotism. Seats 2.
+ITEM/japan/TABITEM/r0tbmj2.ITM:12:0	7c8e85429af4	Kanazawa No.1
+ITEM/japan/TABITEM/r0tbmj2.ITM:13:0	f4b0106a01fa	Gleams with golden light. Seats 2.
+ITEM/japan/TABITEM/r0tbsj1.ITM:12:0	a780058bfe3a	Heart of Japan
+ITEM/japan/TABITEM/r0tbsj1.ITM:13:0	b350ce420edf	Inspires patriotism. Seats 1.
+ITEM/japan/TABITEM/r0tbsj2.ITM:12:0	7c8e85429af4	Kanazawa No.1
+ITEM/japan/TABITEM/r0tbsj2.ITM:13:0	65c5b1aaac7b	Gleams with golden light. Seats 1.
+ITEM/japan/WALL1/R0w1s.ITM:10:0	f6ce3dff6c01	Basic Outer Wall
+ITEM/japan/WALL1/R0w1s.ITM:9:0	83cdfb4d4581	Basic Outer Wall
+ITEM/japan/WALL1/R1W1j1.ITM:10:0	64aa9dcb9a53	A simple, classic Japanese-style wall. Cheap!
+ITEM/japan/WALL1/R1W1j1.ITM:9:0	e2f2607c48c9	Shibufuji No.3
+ITEM/japan/WALL1/R2W1j2.ITM:10:0	ca784700f476	A heavy wall modeled on Edo Castle. Awesome!
+ITEM/japan/WALL1/R2W1j2.ITM:9:0	bed7f708196e	Oedo Castle
+ITEM/japan/WALL1/R3W1j3.ITM:10:0	fa6f770d8597	Classic Japanese colors and materials, made modern. Trendy!
+ITEM/japan/WALL1/R3W1j3.ITM:9:0	b1dea7929b37	Tokyo Green
+ITEM/japan/WALL2/R0w2s.ITM:10:0	4f02d8c5503b	Basic Inner Wall
+ITEM/japan/WALL2/R0w2s.ITM:11:0	8146ed00c517	Economical.
+ITEM/japan/WALL2/R1W2j1.ITM:10:0	da1d876014b5	Just Great
+ITEM/japan/WALL2/R1W2j1.ITM:11:0	4d098ae03d2d	A standard-spec, economical wall.
+ITEM/japan/WALL2/R2W2j2.ITM:10:0	b2b53aff87b4	Edo Shinbashi
+ITEM/japan/WALL2/R2W2j2.ITM:11:0	ecdd646c3ba0	A Japanese-style wall with a wave pattern.
+ITEM/japan/WALL2/R3W2j3.ITM:10:0	c5864fe0d9f7	A-I-U-E-O
+ITEM/japan/WALL2/R3W2j3.ITM:11:0	63f743ddf4d5	A bold, simple wall. But it seems overpriced.
+ITEM/japan/WALL2/R4W2j4.ITM:10:0	d45564d654f7	Itamae Spirit
+ITEM/japan/WALL2/R4W2j4.ITM:11:0	64f3543f5582	A wall contrasting white and black.
+ITEM/kenia/ENTRANCE/R0ENTk1.ITM:10:0	0518fa42712c	Zebra Zebra
+ITEM/kenia/ENTRANCE/R0ENTk1.ITM:11:0	e9fd3f7858b2	A door made of zebra hide.
+ITEM/kenia/ENTRANCE/R2ENTk3.ITM:10:0	d258f9eff333	Lion King
+ITEM/kenia/ENTRANCE/R2ENTk3.ITM:11:0	d1bde4b7550b	An eye-catching door with lions. Very African and stylish.
+ITEM/kenia/ENTRANCE/R4ENTk2.ITM:10:0	fa177a25a978	Stone Pillar Gate 001
+ITEM/kenia/ENTRANCE/R4ENTk2.ITM:11:0	2cc122cf6e2d	A heavy door modeled on ancient ruins. Very trendy.
+ITEM/kenia/EQUITEM/R0kits.ITM:12:0	b082d5f083c6	Basic Kitchen
+ITEM/kenia/EQUITEM/R0kits.ITM:13:0	57bf2ec8da75	An economical kitchen.
+ITEM/kenia/EQUITEM/R0regs.ITM:12:0	aa953bd27ef3	Basic Register
+ITEM/kenia/EQUITEM/R0regs.ITM:13:0	ef2b4c80f7e7	A standard-spec register at a low price.
+ITEM/kenia/EQUITEM/R0wcs.ITM:12:0	df899364eb5e	Basic Restroom
+ITEM/kenia/EQUITEM/R0wcs.ITM:13:0	c43f2cc12ded	An economical restroom.
+ITEM/kenia/EQUITEM/R2KIk1.ITM:12:0	5c1e95c31b5f	African Dream
+ITEM/kenia/EQUITEM/R2KIk1.ITM:13:0	6b1c578a556d	Standard multi-function pro kitchen.
+ITEM/kenia/EQUITEM/R2REGk1.ITM:12:0	db678c9782ab	Savanna Wood
+ITEM/kenia/EQUITEM/R2REGk1.ITM:13:0	82257c0c841d	A plain, natural register.
+ITEM/kenia/EQUITEM/R2WCk1.ITM:12:0	a52572372c8e	Forest 2
+ITEM/kenia/EQUITEM/R2WCk1.ITM:13:0	cbe9cf75b08e	A simple, handy restroom.
+ITEM/kenia/EQUITEM/R4KIk2.ITM:12:0	ae0de74b7525	Hunter 01
+ITEM/kenia/EQUITEM/R4KIk2.ITM:13:0	6419712c3afb	A super multi-function kitchen with cleaning equipment.
+ITEM/kenia/EQUITEM/R4REGk2.ITM:12:0	90a610564ee2	Gentleman Brown
+ITEM/kenia/EQUITEM/R4REGk2.ITM:13:0	c5e731e94966	A simple but classy wooden register.
+ITEM/kenia/EQUITEM/R4WCk2.ITM:12:0	bbb0d9bd0e2d	Bamboo Strike
+ITEM/kenia/EQUITEM/R4WCk2.ITM:13:0	86827adfdf97	Fully equipped and economical.
+ITEM/kenia/FLOOR/R0fls.ITM:6:0	a834a3fefa0d	Basic Floor
+ITEM/kenia/FLOOR/R0fls.ITM:7:0	c8ad1273267a	An economical floor.
+ITEM/kenia/FLOOR/R1FLk2.ITM:6:0	1d21944b700a	Earth Wave
+ITEM/kenia/FLOOR/R1FLk2.ITM:7:0	cb6c47294f59	A lacquered wooden floor.
+ITEM/kenia/FLOOR/R2FLk1.ITM:6:0	dc9738c88655	Gray Cloud
+ITEM/kenia/FLOOR/R2FLk1.ITM:7:0	ced2c88ea8ea	A checked floor like pale clouds.
+ITEM/kenia/FLOOR/R3FLk3.ITM:6:0	2aa1fb2620f6	Wood Chip 123
+ITEM/kenia/FLOOR/R3FLk3.ITM:7:0	f4e07cf0e5ec	A floor of finely pieced wood chips.
+ITEM/kenia/TABITEM/R1itmk1.itm:12:0	48a59903d228	Pillar
+ITEM/kenia/TABITEM/R1itmk1.itm:13:0	7acd21232797	A pillar with African masks in an artistic style.
+ITEM/kenia/TABITEM/R1itmk6.itm:12:0	f2dd75ad5a13	African Phone
+ITEM/kenia/TABITEM/R1itmk6.itm:13:0	fc6b1024d400	A phone might come in handy.
+ITEM/kenia/TABITEM/R1itms1.itm:12:0	13c7e92a36b5	Ornamental Plant 1
+ITEM/kenia/TABITEM/R1itms1.itm:13:0	3567de1623ac	Makes the place feel a bit cozier.
+ITEM/kenia/TABITEM/R1itms2.itm:12:0	ae69cdbe30a4	Ornamental Plant 2
+ITEM/kenia/TABITEM/R1itms2.itm:13:0	3567de1623ac	Makes the place feel a bit cozier.
+ITEM/kenia/TABITEM/R1itms3.itm:12:0	6845c3524ab9	Ornamental Plant 3
+ITEM/kenia/TABITEM/R1itms3.itm:13:0	3567de1623ac	Makes the place feel a bit cozier.
+ITEM/kenia/TABITEM/R3itmk2.itm:12:0	4157e69b1491	Zebra
+ITEM/kenia/TABITEM/R3itmk2.itm:13:0	206ee3a1d3f5	A zebra ornament. Kind of charming...?
+ITEM/kenia/TABITEM/R3itmk3.itm:12:0	99b50f9bbc6c	Lion
+ITEM/kenia/TABITEM/R3itmk3.itm:13:0	a802cdd94bdf	A lion ornament. Sort of classy...?
+ITEM/kenia/TABITEM/R3itmk4.itm:12:0	2c4d2a8628e1	Primitive
+ITEM/kenia/TABITEM/R3itmk4.itm:13:0	bdf60abb11fc	Look at these ornaments. Aren't they great?!
+ITEM/kenia/TABITEM/R3itmk5.itm:12:0	cef12b780559	Giraffe
+ITEM/kenia/TABITEM/R3itmk5.itm:13:0	3add5a75acfd	A giraffe ornament. Did the mood improve...?
+ITEM/kenia/TABITEM/R3itmk7.itm:12:0	cadb5da9d56d	Elephant
+ITEM/kenia/TABITEM/R3itmk7.itm:13:0	85206930773c	An elephant ornament. Nice, isn't it...?
+ITEM/kenia/TABITEM/r0tblk3.ITM:12:0	790fb92b3918	Solid Wood
+ITEM/kenia/TABITEM/r0tblk3.ITM:13:0	3c7be3269c53	Plain, but full of strength. Seats 4.
+ITEM/kenia/TABITEM/r0tbllk3.ITM:12:0	790fb92b3918	Solid Wood
+ITEM/kenia/TABITEM/r0tbllk3.ITM:13:0	fef31bf4faf1	Plain, but full of strength. Seats 6.
+ITEM/kenia/TABITEM/r0tbmk3.ITM:12:0	790fb92b3918	Solid Wood
+ITEM/kenia/TABITEM/r0tbmk3.ITM:13:0	850d27aff3f5	Plain, but full of strength. Seats 2.
+ITEM/kenia/TABITEM/r0tbsk3.ITM:12:0	790fb92b3918	Solid Wood
+ITEM/kenia/TABITEM/r0tbsk3.ITM:13:0	95ac1868a111	Plain, but full of strength. Seats 1.
+ITEM/kenia/TABITEM/r2tblk1.ITM:12:0	da381c853054	Light of Kenya
+ITEM/kenia/TABITEM/r2tblk1.ITM:13:0	f5450bc892ba	Inspires national pride. Seats 4.
+ITEM/kenia/TABITEM/r2tbllk1.ITM:12:0	da381c853054	Light of Kenya
+ITEM/kenia/TABITEM/r2tbllk1.ITM:13:0	38351fe118b9	Inspires national pride. Seats 6.
+ITEM/kenia/TABITEM/r2tbmk1.ITM:12:0	da381c853054	Light of Kenya
+ITEM/kenia/TABITEM/r2tbmk1.ITM:13:0	9b1ae00d0b80	Inspires national pride. Seats 2.
+ITEM/kenia/TABITEM/r2tbsk1.ITM:12:0	da381c853054	Light of Kenya
+ITEM/kenia/TABITEM/r2tbsk1.ITM:13:0	7b5f92355aa2	Inspires national pride. Seats 1.
+ITEM/kenia/TABITEM/r3tblk2.ITM:12:0	283dd08f13f2	Savanna Cup
+ITEM/kenia/TABITEM/r3tblk2.ITM:13:0	3fb838c8ed9d	A fresh green table set with a savanna feel. Seats 4.
+ITEM/kenia/TABITEM/r3tbllk2.ITM:12:0	283dd08f13f2	Savanna Cup
+ITEM/kenia/TABITEM/r3tbllk2.ITM:13:0	b9123356a0ba	A fresh green table set with a savanna feel. Seats 6.
+ITEM/kenia/TABITEM/r3tbmk2.ITM:12:0	283dd08f13f2	Savanna Cup
+ITEM/kenia/TABITEM/r3tbmk2.ITM:13:0	a326d47df26a	A fresh green table set with a savanna feel. Seats 2.
+ITEM/kenia/TABITEM/r3tbsk2.ITM:12:0	283dd08f13f2	Savanna Cup
+ITEM/kenia/TABITEM/r3tbsk2.ITM:13:0	f3f2ac6ff6db	A fresh green table set with a savanna feel. Seats 1.
+ITEM/kenia/WALL1/R0w1s.ITM:10:0	83cdfb4d4581	Basic Outer Wall
+ITEM/kenia/WALL1/R0w1s.ITM:9:0	83cdfb4d4581	Basic Outer Wall
+ITEM/kenia/WALL1/R1W1k3.ITM:10:0	745b808b1e34	An open-air wall with an African flavor.
+ITEM/kenia/WALL1/R1W1k3.ITM:9:0	bb150a894b93	Savanna Breeze
+ITEM/kenia/WALL1/R2W1k2.ITM:10:0	d8c5d09d7947	Ancient African spirit, made modern. Africa is the trend now!
+ITEM/kenia/WALL1/R2W1k2.ITM:9:0	860dc1c0f1fa	Beast Night 55
+ITEM/kenia/WALL1/R3W1k1.ITM:10:0	1061faf9de18	Soft brown tones. Classy and trendy at once.
+ITEM/kenia/WALL1/R3W1k1.ITM:9:0	9a5dc5bcb892	Earth Wall No.4
+ITEM/kenia/WALL2/R0w2s.ITM:10:0	4f02d8c5503b	Basic Inner Wall
+ITEM/kenia/WALL2/R0w2s.ITM:11:0	05e4824aab32	An economical inner wall.
+ITEM/kenia/WALL2/R1W2k2.ITM:10:0	00a3646b4b50	Brown Wood
+ITEM/kenia/WALL2/R1W2k2.ITM:11:0	d935638c7d41	A natural wood wall, nice to the touch.
+ITEM/kenia/WALL2/R2W2k4.ITM:10:0	0518fa42712c	Zebra Zebra
+ITEM/kenia/WALL2/R2W2k4.ITM:11:0	f9aae7e546e4	An African inner wall with artistic zebra stripes.
+ITEM/kenia/WALL2/R3W2k3.ITM:10:0	143be9c0c7f5	Mural
+ITEM/kenia/WALL2/R3W2k3.ITM:11:0	93a5f143f8e0	Designed like a mural, yet surprisingly modern.
+ITEM/kenia/WALL2/R4W2k1.ITM:10:0	42b8453e5c1c	African Victory
+ITEM/kenia/WALL2/R4W2k1.ITM:11:0	8c46ce83d7a9	A wall decorated with African masks. Ethnic flavor.

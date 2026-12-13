@@ -1,0 +1,268 @@
+id	sha1	en
+PERSON/Orner/gent01.psn:10:0	61c086febba9	Takeshi Akiyama
+PERSON/Orner/lady01.psn:10:0	61c086febba9	Takeshi Akiyama
+PERSON/china/COOK/R0CKc01.PSN:10:0	6ca58fd2891e	Liu Xiaodong
+PERSON/china/COOK/R0CKc01.PSN:19:0	6f2039a65aea	I'm Liu Xiaodong.%nMy goal is to become a top chef. Don't hold back, please train me hard.%nI've got twice the stamina and grit of anyone else!
+PERSON/china/COOK/R0CKc01.PSN:37:0	9bde47c3f21b	Chinese
+PERSON/china/COOK/R0CKc01.PSN:38:0	9f9c8cca965d	American
+PERSON/china/COOK/R0CKc03.PSN:10:0	53c60a70c1c0	Huang Ming
+PERSON/china/COOK/R0CKc03.PSN:19:0	e9488c7daa4a	My name is Huang Ming.%nYou can tell from my looks that I'm a great cook. I look forward to working with you!
+PERSON/china/COOK/R0CKc03.PSN:37:0	9bde47c3f21b	Chinese
+PERSON/china/COOK/R0CKc03.PSN:38:0	53ce1bf03653	French
+PERSON/china/COOK/R0CKc04.PSN:10:0	14d42a63dfeb	Ji Guolong
+PERSON/china/COOK/R0CKc04.PSN:19:0	54c22d8b3e0a	Hello, I'm Ji.%nWell... never mind, I'm not much of a talker. My hobby is cooking.
+PERSON/china/COOK/R0CKc04.PSN:37:0	9bde47c3f21b	Chinese
+PERSON/china/COOK/R0CKc04.PSN:38:0	db0b2f81cfcf	Italian
+PERSON/china/COOK/R5CKc02.PSN:10:0	f9435ea4816d	Chen Hong
+PERSON/china/COOK/R5CKc02.PSN:19:0	c6f785cb0ca6	I'm Ah Hong.%nEveryone in the Chinese food world knows me.%nAs long as I'm here, I guarantee you'll always have a full house.
+PERSON/china/COOK/R5CKc02.PSN:37:0	9bde47c3f21b	Chinese
+PERSON/china/COOK/R5CKc02.PSN:38:0	9f9c8cca965d	American
+PERSON/china/WAITER/PSD00.PSN:10:0	f885ec3ac739	Takuma Kunisaki
+PERSON/china/WAITER/PSD00.PSN:19:0	a51255981065	I've never been a waiter before.%nI used to work at a computer company.%nOh, and don't tell anyone you found me, OK?
+PERSON/china/WAITER/PSD01.PSN:10:0	376d63f769f8	Kazuya Yamagishi
+PERSON/china/WAITER/PSD01.PSN:19:0	96a57a393924	I'm just a kid, I don't know anything!%nIf you hire me, you can't blame me when something goes wrong!
+PERSON/china/WAITER/PSD02.PSN:10:0	d45bc6af3295	Akihiro Okashita
+PERSON/china/WAITER/PSD02.PSN:19:0	ddfb5a3b84f5	Who sent in my resume this time? Oh well. My strong point is being thoughtful and caring. I can be too hard on myself sometimes, but don't mind that.
+PERSON/china/WAITER/PSD02.PSN:20:0	99afb6320d0e	In my free time I like going for drives and drawing. Nice to meet you!
+PERSON/china/WAITER/R0WTc01.PSN:10:0	ce6df9025c33	Li Jiaxin
+PERSON/china/WAITER/R0WTc01.PSN:19:0	4abfc613ab59	Hello, I'm Li.%nI've worked as a waitress before, so I'm sure I can do the job well. Oh, and I'm very quick on my feet!
+PERSON/china/WAITER/R0WTc02.PSN:10:0	bb538a30a6ed	Lin Ailin
+PERSON/china/WAITER/R0WTc02.PSN:19:0	0cc35fd1fe7c	I'm Lin.%nSorry, I have no experience at all. But I'm outgoing and get along with everyone. I'll work really hard!
+PERSON/china/WAITER/R0WTc03.PSN:10:0	7cbd96c0d1ec	Shu Xiuyi
+PERSON/china/WAITER/R0WTc03.PSN:19:0	505af4bd2bdb	I'm Shu, and I'm twenty.%nI have a little experience, but that place went under... I love taking orders and serving food. I'll work hard!
+PERSON/china/WAITER/R0WTc04.PSN:10:0	a2c606be733f	Yang Keyi
+PERSON/china/WAITER/R0WTc04.PSN:19:0	861ce8a23056	Hello.%nI can be a bit impatient, but nobody beats me for speed. My dream is to work in Japan.
+PERSON/china/WAITER/R0WTc05.PSN:10:0	d8918bf06231	Jiang Youping
+PERSON/china/WAITER/R0WTc05.PSN:19:0	4cf09bfc848b	Hello, I'm Jiang Youping.%nI may look like a rich kid, but don't worry: I've worked part-time in big restaurants since I was 15, so hard work is no problem for me.
+PERSON/china/WAITER/R0WTc06.PSN:10:0	bae532c4f2ba	Wang Zhixiang
+PERSON/china/WAITER/R0WTc06.PSN:19:0	40eea878195d	Hyaaaaaah!!!!!%nWhat? Did I scare you? Sorry! I'm just a bit hot-headed. Hiyaaaaah!!! Take that!%nDon't worry, I only just started learning martial arts. Hah!!!!!
+PERSON/china/WAITER/R0WTc07.PSN:10:0	f651ed097244	Zhu Jie
+PERSON/china/WAITER/R0WTc07.PSN:19:0	125a5a7a2eb3	Hello, I'm Zhu.%nJust call me Little Zhu.%nI'm young, but I have lots of experience! Still, there's no end to learning, and I have a lot more to learn. Anyway, I'll do my very best.
+PERSON/france/COOK/R0CKf01.PSN:10:0	14de17bb1378	Marie Doris
+PERSON/france/COOK/R0CKf01.PSN:19:0	ba08a489e15c	Good afternoon. I'm Marie.%nSorry, my eyesight isn't very good. Oh, these glasses seem a bit big.%nBy the way, I used to work at a restaurant near Nice.
+PERSON/france/COOK/R0CKf01.PSN:37:0	53ce1bf03653	French
+PERSON/france/COOK/R0CKf01.PSN:38:0	9f9c8cca965d	American
+PERSON/france/COOK/R0CKf02.PSN:10:0	53a9177318d3	Pierre Duret
+PERSON/france/COOK/R0CKf02.PSN:19:0	3f5a32b7abcc	Oh, hello. I'm Pierre.%nI used to cook at my father's restaurant, but for certain reasons I want to find work on my own now.%nWell, let's say I want some fresh air! I'm pretty confident in my cooking!
+PERSON/france/COOK/R0CKf02.PSN:37:0	53ce1bf03653	French
+PERSON/france/COOK/R0CKf02.PSN:38:0	664d93f4778f	Indian
+PERSON/france/COOK/R0CKf04.PSN:10:0	e657475249cb	Alain Philippe
+PERSON/france/COOK/R0CKf04.PSN:19:0	94b75f7ac38f	Hello. I'm Alain.%nI don't have much experience, but I think I'm a natural! Ha ha! Just kidding. But I really am confident. I learn fast, too, and I'll give it everything.
+PERSON/france/COOK/R0CKf04.PSN:37:0	53ce1bf03653	French
+PERSON/france/COOK/R0CKf04.PSN:38:0	9bde47c3f21b	Chinese
+PERSON/france/COOK/R5CKf03.PSN:10:0	384a7e7d1286	Claude Colin
+PERSON/france/COOK/R5CKf03.PSN:19:0	78e05ba17e9e	I am Claude Colin.%nI have devoted my life to cooking.%nAfter all my years as a chef, I have learned that French cuisine is not about ingredients or skill, but a heart that loves cooking.
+PERSON/france/COOK/R5CKf03.PSN:37:0	53ce1bf03653	French
+PERSON/france/COOK/R5CKf03.PSN:38:0	d99eedb9dcac	African
+PERSON/france/WAITER/PSD00.PSN:10:0	f885ec3ac739	Takuma Kunisaki
+PERSON/france/WAITER/PSD00.PSN:19:0	a51255981065	I've never been a waiter before.%nI used to work at a computer company.%nOh, and don't tell anyone you found me, OK?
+PERSON/france/WAITER/PSD01.PSN:10:0	376d63f769f8	Kazuya Yamagishi
+PERSON/france/WAITER/PSD01.PSN:19:0	96a57a393924	I'm just a kid, I don't know anything!%nIf you hire me, you can't blame me when something goes wrong!
+PERSON/france/WAITER/PSD02.PSN:10:0	d45bc6af3295	Akihiro Okashita
+PERSON/france/WAITER/PSD02.PSN:19:0	ddfb5a3b84f5	Who sent in my resume this time? Oh well. My strong point is being thoughtful and caring. I can be too hard on myself sometimes, but don't mind that.
+PERSON/france/WAITER/PSD02.PSN:20:0	99afb6320d0e	In my free time I like going for drives and drawing. Nice to meet you!
+PERSON/france/WAITER/R0WTf01.PSN:10:0	d890c0e59bfa	Juliette Lambert
+PERSON/france/WAITER/R0WTf01.PSN:19:0	34d2b03fd835	I'm Juliette.%nOh dear, why do I look so gloomy today?%nSorry, I'm not much of a talker. Nice to meet you.
+PERSON/france/WAITER/R0WTf02.PSN:10:0	a96f046aadfc	Jean Riviere
+PERSON/france/WAITER/R0WTf02.PSN:19:0	2335748c5dd7	Hello. I'm Jean Riviere.%nI was born in Paris. Yes. Of course I have experience. Well, I've been trained in the restaurant trade since I was little. Though I haven't actually worked much...
+PERSON/france/WAITER/R0WTf03.PSN:10:0	8f4da96e5c68	Sophie Lance
+PERSON/france/WAITER/R0WTf03.PSN:19:0	b2621e6e5183	I'm Sophie.%nI used to teach at a country school, but it closed down not long ago, so I had to look for work again. I hope we get along.%nI'm very strict when it comes to work.
+PERSON/france/WAITER/R0WTf04.PSN:10:0	e501d281f069	Michelle Blanc
+PERSON/france/WAITER/R0WTf04.PSN:19:0	076137ba6f91	I'm Michelle.%nI may be a bit strait-laced, but I'm as good a worker as any man.%nI'm studying painting right now.
+PERSON/france/WAITER/R0WTf05.PSN:10:0	b977b733cdfe	Emma Noel
+PERSON/france/WAITER/R0WTf05.PSN:19:0	d7512d85786b	Good day.%nI worked part-time at a restaurant in Paris in my college days. But since I got married I've been stuck at home, so I want to get out a bit... Nice to meet you.
+PERSON/france/WAITER/R0WTf06.PSN:10:0	37a1fac0ccc6	Sarah Pinoit
+PERSON/france/WAITER/R0WTf06.PSN:19:0	7ec00ec231e3	I'm Sarah.%nI used to work at an art museum, but the work was so boring that I'd like to try waiting tables. I've always wanted to work in a restaurant!
+PERSON/france/WAITER/R0WTf07.PSN:10:0	7d4b3155957a	Valerie Solange
+PERSON/france/WAITER/R0WTf07.PSN:19:0	9213a70b2af1	I'm Valerie.%nI'm a by-the-book kind of person, I think. My dream is to become a teacher. I hope working in a restaurant will help me grow. Nice to meet you.
+PERSON/india/COOK/R0CKin01.PSN:10:0	18c1c7efe748	Arshad Mehta
+PERSON/india/COOK/R0CKin01.PSN:19:0	cec35a23fab7	I'm Arshad.%nSo this is a new restaurant, eh?%nAll right, leave it to me!
+PERSON/india/COOK/R0CKin01.PSN:37:0	664d93f4778f	Indian
+PERSON/india/COOK/R0CKin01.PSN:38:0	9f9c8cca965d	American
+PERSON/india/COOK/R0CKin02.PSN:10:0	86e5424d2902	Rani Batra
+PERSON/india/COOK/R0CKin02.PSN:19:0	7bc3130afee4	Hello, I'm Rani.%nI love cooking. My friends even joke that I could cater a wedding by myself. So ordinary restaurant food is no problem at all for me.
+PERSON/india/COOK/R0CKin02.PSN:37:0	664d93f4778f	Indian
+PERSON/india/COOK/R0CKin02.PSN:38:0	a4307def4a7e	Japanese
+PERSON/india/COOK/R0CKin03.PSN:10:0	12f61dff269e	Ajay Kumar
+PERSON/india/COOK/R0CKin03.PSN:19:0	3340fa340a40	Oh, hello, hello!%nRun a restaurant? I'm your man! No restaurant has ever turned me down, and I have 20 years of experience. Too confident? Isn't everyone? My only headache... my old lady at home. Ha ha ha!
+PERSON/india/COOK/R0CKin03.PSN:37:0	664d93f4778f	Indian
+PERSON/india/COOK/R0CKin03.PSN:38:0	53ce1bf03653	French
+PERSON/india/COOK/R0CKin05.PSN:10:0	ecdb7d5143d6	Jugal Kashi
+PERSON/india/COOK/R0CKin05.PSN:19:0	46761571adf4	Hello, hello. I'm Jugal Kashi.%nEveryone says I'm handsome. Ha ha ha. I can cook any dish. Just like magic! Ha ha ha.
+PERSON/india/COOK/R0CKin05.PSN:37:0	664d93f4778f	Indian
+PERSON/india/COOK/R0CKin05.PSN:38:0	db0b2f81cfcf	Italian
+PERSON/india/COOK/R5CKin04.PSN:10:0	8c6c5f997c9f	Gulshan Rai
+PERSON/india/COOK/R5CKin04.PSN:19:0	8e3ca905d82d	I am Gulshan Rai.%nI started in this trade at 13. I still remember how nervous I was cooking for the Maharaja the first time. I'm getting on in years, but my skills are still pretty good.
+PERSON/india/COOK/R5CKin04.PSN:37:0	664d93f4778f	Indian
+PERSON/india/COOK/R5CKin04.PSN:38:0	9f9c8cca965d	American
+PERSON/india/WAITER/PSD00.PSN:10:0	f885ec3ac739	Takuma Kunisaki
+PERSON/india/WAITER/PSD00.PSN:19:0	a51255981065	I've never been a waiter before.%nI used to work at a computer company.%nOh, and don't tell anyone you found me, OK?
+PERSON/india/WAITER/PSD01.PSN:10:0	376d63f769f8	Kazuya Yamagishi
+PERSON/india/WAITER/PSD01.PSN:19:0	96a57a393924	I'm just a kid, I don't know anything!%nIf you hire me, you can't blame me when something goes wrong!
+PERSON/india/WAITER/PSD02.PSN:10:0	d45bc6af3295	Akihiro Okashita
+PERSON/india/WAITER/PSD02.PSN:19:0	ddfb5a3b84f5	Who sent in my resume this time? Oh well. My strong point is being thoughtful and caring. I can be too hard on myself sometimes, but don't mind that.
+PERSON/india/WAITER/PSD02.PSN:20:0	99afb6320d0e	In my free time I like going for drives and drawing. Nice to meet you!
+PERSON/india/WAITER/R0WTin01.PSN:10:0	ce8a4e885902	Aruna Shah
+PERSON/india/WAITER/R0WTin01.PSN:19:0	3d3c186b9315	I'm Aruna.%nI work at the airport right now, so I'm sure I can handle guests. And I come from a big family, so serving food and clearing plates is no problem at all.
+PERSON/india/WAITER/R0WTin02.PSN:10:0	584a2fe3df39	Madhuri Chawla
+PERSON/india/WAITER/R0WTin02.PSN:19:0	08112baffc61	Hello.%nI give everything my all. Nice to meet you.
+PERSON/india/WAITER/R0WTin03.PSN:10:0	53067c945b3a	Mithun Shroff
+PERSON/india/WAITER/R0WTin03.PSN:19:0	c0eec4c40955	Hello, I'm Mithun.%nI ran track in school, so I'm really confident in my legs and speed. My dream? Hmm... to become a big movie star!
+PERSON/india/WAITER/R0WTin04.PSN:10:0	31c3ddc50571	Pooja Rawal
+PERSON/india/WAITER/R0WTin04.PSN:19:0	920d251393be	I'm Pooja.%nI'm a bit easygoing, but I'm not boasting when I say I'm good with guests.
+PERSON/india/WAITER/R0WTin05.PSN:10:0	4fa7c1d9a78f	Jaya Jani
+PERSON/india/WAITER/R0WTin05.PSN:19:0	aff2ba84b211	I'm Jaya.%nI'm the eldest child, and maybe that's why I'm a serious type. I have no restaurant experience, but I'll give it my all.
+PERSON/india/WAITER/R0WTin06.PSN:10:0	3a55faab520f	Shilpa Irani
+PERSON/india/WAITER/R0WTin06.PSN:19:0	8465fe78d93b	I'm Shilpa Irani.%nMy hobby is reading. I often get lost in books. I like movies too, any kind. Oh, the job? I'll do my best!
+PERSON/italy/COOK/R0CKi01.PSN:10:0	abc5f52b2a57	Anna Capoli
+PERSON/italy/COOK/R0CKi01.PSN:19:0	403d08427fe3	Hello, I'm Anna.%nI have lots of experience as a cook. Oh, and besides Italian food, I'm interested in all sorts of things!
+PERSON/italy/COOK/R0CKi01.PSN:37:0	db0b2f81cfcf	Italian
+PERSON/italy/COOK/R0CKi01.PSN:38:0	0c285e10ce94	Indian
+PERSON/italy/COOK/R0CKi02.PSN:10:0	fbbc0eac2219	Gianni Solda
+PERSON/italy/COOK/R0CKi02.PSN:19:0	9bfebf7695a7	Gianni's the name. I'm Sicilian. I did lots of jobs back in Sicily, but cooking is my real trade. I'll work hard here.
+PERSON/italy/COOK/R0CKi02.PSN:37:0	db0b2f81cfcf	Italian
+PERSON/italy/COOK/R0CKi02.PSN:38:0	53ce1bf03653	French
+PERSON/italy/COOK/R0CKi03.PSN:10:0	034dfe69998d	Stefano Corda
+PERSON/italy/COOK/R0CKi03.PSN:19:0	52343b0eaee3	I'm Stefano Corda.%nMy family have been Naples pasta cooks since my grandfather's day, so I'm completely confident in my cooking. Ah! But I might not be much use with other countries' food.
+PERSON/italy/COOK/R0CKi03.PSN:37:0	db0b2f81cfcf	Italian
+PERSON/italy/COOK/R0CKi03.PSN:38:0	d99eedb9dcac	African
+PERSON/italy/COOK/R5CKi04.PSN:10:0	4f3a1371199b	Mario Spaghettio
+PERSON/italy/COOK/R5CKi04.PSN:19:0	b8674d0e8873	Hello.%nYou must know who I am by now. I am the world's greatest chef. To me, cooking is art.
+PERSON/italy/COOK/R5CKi04.PSN:37:0	db0b2f81cfcf	Italian
+PERSON/italy/COOK/R5CKi04.PSN:38:0	9f9c8cca965d	American
+PERSON/italy/WAITER/PSD00.PSN:10:0	f885ec3ac739	Takuma Kunisaki
+PERSON/italy/WAITER/PSD00.PSN:19:0	a51255981065	I've never been a waiter before.%nI used to work at a computer company.%nOh, and don't tell anyone you found me, OK?
+PERSON/italy/WAITER/PSD01.PSN:10:0	376d63f769f8	Kazuya Yamagishi
+PERSON/italy/WAITER/PSD01.PSN:19:0	96a57a393924	I'm just a kid, I don't know anything!%nIf you hire me, you can't blame me when something goes wrong!
+PERSON/italy/WAITER/PSD02.PSN:10:0	d45bc6af3295	Akihiro Okashita
+PERSON/italy/WAITER/PSD02.PSN:19:0	ddfb5a3b84f5	Who sent in my resume this time? Oh well. My strong point is being thoughtful and caring. I can be too hard on myself sometimes, but don't mind that.
+PERSON/italy/WAITER/PSD02.PSN:20:0	99afb6320d0e	In my free time I like going for drives and drawing. Nice to meet you!
+PERSON/italy/WAITER/R0WTi01.PSN:10:0	f43ab3577436	Karen Nocera
+PERSON/italy/WAITER/R0WTi01.PSN:19:0	9af3b19000a9	Good afternoon. I'm from Milan.%nI'm the quick and efficient type at work. This restaurant is so nicely decorated, I just had to come. I look forward to working with you.
+PERSON/italy/WAITER/R0WTi02.PSN:10:0	35cc21427acb	Luisa Batti
+PERSON/italy/WAITER/R0WTi02.PSN:19:0	6a6c5660de78	Hello, I'm Luisa. I love wine. My friends say I'm too competitive, but everyone agrees I'm popular. Nice to meet you!
+PERSON/italy/WAITER/R0WTi03.PSN:10:0	ef5b6cf0abc2	Luciano Vignelli
+PERSON/italy/WAITER/R0WTi03.PSN:19:0	e8e1de629bf7	I'm Luciano Vignelli. I used to work at a bank in Milan, but I really want to be a restaurant waiter, so I decided to follow my dream. I look forward to working with you.
+PERSON/italy/WAITER/R0WTi04.PSN:10:0	36ecf98410d9	Bruno Ruggero
+PERSON/italy/WAITER/R0WTi04.PSN:19:0	977c9fa68cf3	Hi! I'm Bruno.%nBorn in Milan, of course. Right now my goal is to become a singer. Oh, and I've always been a fast worker!
+PERSON/italy/WAITER/R0WTi05.PSN:10:0	aa501dfc8695	Carlo Madresi
+PERSON/italy/WAITER/R0WTi05.PSN:19:0	329c443e7e5d	I'm Madresi.%nI have plenty of restaurant experience. Anything to do with serving guests, leave it to me. I may not move as fast as the young ones, but my service is first class.
+PERSON/italy/WAITER/R0WTi06.PSN:10:0	ccf274f06d39	Susanna Villa
+PERSON/italy/WAITER/R0WTi06.PSN:19:0	572af4a6b10e	Hello, I'm Susanna.%nI may look a bit scatterbrained, but I'm really not. My dream is to have a little restaurant of my own. Yes, I love serving customers.
+PERSON/italy/WAITER/R0WTi07.PSN:10:0	4f1e7faca13e	Salvatore Leo
+PERSON/italy/WAITER/R0WTi07.PSN:19:0	73c21adb93e1	Hello! Just call me Leo.%nYes, one look and you can tell I love soccer. I'm cheerful and quick to learn new things. Nice to meet you!
+PERSON/japan/COOK/R0CKj01.PSN:10:0	0d48d7bcb95c	Hachisaburo Inokuma
+PERSON/japan/COOK/R0CKj01.PSN:19:0	a668fa92b3a1	I'm Hachisaburo Inokuma.%nI've worked at lots of restaurants, so I have plenty of experience. Oh, Western food, of course.%nHa ha ha ha, I've put on weight again lately, what a pain. Ha ha ha. Nice to meet you.
+PERSON/japan/COOK/R0CKj01.PSN:37:0	6c6268708317	Yoshoku
+PERSON/japan/COOK/R0CKj01.PSN:38:0	9f9c8cca965d	American
+PERSON/japan/COOK/R0CKj02.PSN:10:0	3faff90d86f2	Manabu Moriyama
+PERSON/japan/COOK/R0CKj02.PSN:19:0	09dc12f03c28	Hello, I'm Moriyama.%nI used to work at a bakery. I've been so busy studying how to pair bread with food that I'm not sure what my real job is anymore. Ha ha...
+PERSON/japan/COOK/R0CKj02.PSN:37:0	6c6268708317	Yoshoku
+PERSON/japan/COOK/R0CKj02.PSN:38:0	664d93f4778f	Indian
+PERSON/japan/COOK/R0CKj03.PSN:10:0	76e5ec1a5362	Nobuko Hirayama
+PERSON/japan/COOK/R0CKj03.PSN:19:0	4186f367cae8	The name's Hirayama. Ho ho ho ho.%nHa ha ha ha. Honestly, I know. You can't become a chef working at a bubble tea shop forever. I truly love cooking, so I want to try working here!
+PERSON/japan/COOK/R0CKj03.PSN:36:0	6c6268708317	Yoshoku
+PERSON/japan/COOK/R0CKj03.PSN:37:0	db0b2f81cfcf	Italian
+PERSON/japan/COOK/R5CKj04.PSN:10:0	37466cd6e6a9	Tsurunoshin Iga
+PERSON/japan/COOK/R5CKj04.PSN:19:0	0335c2347e1b	My name is Iga.%nYes, nearly 40 years now.%nYes, I will give my all and strive to improve.
+PERSON/japan/COOK/R5CKj04.PSN:37:0	6c6268708317	Yoshoku
+PERSON/japan/COOK/R5CKj04.PSN:38:0	53ce1bf03653	French
+PERSON/japan/WAITER/PSD00.PSN:10:0	76bfc5860947	Takuma Kunisaki
+PERSON/japan/WAITER/PSD00.PSN:19:0	de82ccf786ae	I've never been a waiter, but I'll give it my all!%nUntil now I did all sorts of things at a computer company.%nIf you found this, please keep it a secret.
+PERSON/japan/WAITER/PSD01.PSN:10:0	1a4c28ea7ce2	Kazuya Yamagishi
+PERSON/japan/WAITER/PSD01.PSN:19:0	99aafafe1515	I'm just a kid, so I don't really get programming stuff.%nAnd a kid like me made this.%nWhatever happens, you can't blame a kid!
+PERSON/japan/WAITER/PSD02.PSN:10:0	94ac712480e1	Akihiro Okashita
+PERSON/japan/WAITER/PSD02.PSN:19:0	4d1af949da9a	Who sent in my resume without asking? Oh well. My selling points are a gentle nature and attention to detail. I slip up now and then, but don't mind that.
+PERSON/japan/WAITER/PSD02.PSN:20:0	712722d95105	In my free time I like going for drives and drawing. Nice to meet you!
+PERSON/japan/WAITER/R0WTj01.PSN:10:0	a32316423f19	Masaya Shoda
+PERSON/japan/WAITER/R0WTj01.PSN:19:0	81c4d0ab9977	Hi! I'm Shoda.%nI'm really interested in service jobs. I don't have much experience, but I'm totally confident.%nAnd one look tells you I'm super popular! Oh, hold on, my cell phone's ringing.
+PERSON/japan/WAITER/R0WTj02.PSN:10:0	3a14cff9452f	Yukari Todo
+PERSON/japan/WAITER/R0WTj02.PSN:19:0	e13e3cd9f669	Oh, hello. I'm Todo.%nNo, I don't have much experience. But I often organized campus events and mixers at school, and I've done lots of part-time jobs.%nAnyway, I like a challenging job.
+PERSON/japan/WAITER/R0WTj03.PSN:10:0	eb8a814ef9fe	Sayoko Ichinomiya
+PERSON/japan/WAITER/R0WTj03.PSN:19:0	19bf047d495d	I'm Sayoko Ichinomiya.%nYes, I used to be a flight attendant on domestic routes, so I had very strict training in customer service. Why did I apply? Because I love good food. Nice to meet you.
+PERSON/japan/WAITER/R0WTj04.PSN:10:0	e2672acdfa4a	Chihiro Mitarai
+PERSON/japan/WAITER/R0WTj04.PSN:19:0	8462d21797d3	Hi, my surname is Mitarai. Funny name, right?%nIn high school I worked part-time at a little diner near school, so I have a fair bit of experience. I think of myself as a hard worker. Nice to meet you!
+PERSON/japan/WAITER/R0WTj05.PSN:10:0	41e0485a7f2d	Sakura Yamanoi
+PERSON/japan/WAITER/R0WTj05.PSN:19:0	61adb91ea133	Good afternoon. I'm Yamanoi.%nYes, this is my first time as a waitress, but I'll do my best. Hobbies? I like listening to music.
+PERSON/japan/WAITER/R0WTj06.PSN:10:0	c1ee87e64e10	Satomi Furuyama
+PERSON/japan/WAITER/R0WTj06.PSN:19:0	c777175346a7	Hello, I'm Furuyama.%nWell, um... my mom runs a place, not quite a little restaurant, more like a little bar... and, um, I often help out there. Oh dear, what am I saying?%nAnyway, I'll do my best.
+PERSON/japan/WAITER/R0WTj07.PSN:10:0	cfdfb19aa330	Takejiro Mao
+PERSON/japan/WAITER/R0WTj07.PSN:19:0	598e6f29fa00	Hello, I'm Mao.%nI used to work part-time at a supermarket. But I have a big appetite, so I've always wanted to get into the food business.%nI eat a lot, so I promise no workload is too big for me.
+PERSON/kenia/COOK/R0CKk01.PSN:10:0	74c631cd88a8	Sonia
+PERSON/kenia/COOK/R0CKk01.PSN:19:0	d81f6a796eae	Hello.%nYou think a female cook is strange? That won't do. This is the age of women's rights. Yes, I learned to cook in Africa.
+PERSON/kenia/COOK/R0CKk01.PSN:37:0	d99eedb9dcac	African
+PERSON/kenia/COOK/R0CKk01.PSN:38:0	53ce1bf03653	French
+PERSON/kenia/COOK/R0CKk03.PSN:10:0	c2a1e784878f	Danny Ibrahim
+PERSON/kenia/COOK/R0CKk03.PSN:19:0	dda6fbdb0a83	I'm Danny Ibrahim.%nI started learning to cook as a boy, but I decided to become a chef in the big city at 16. I want to build a foundation by working in various restaurants first. I learn fast, too.
+PERSON/kenia/COOK/R0CKk03.PSN:37:0	d99eedb9dcac	African
+PERSON/kenia/COOK/R0CKk03.PSN:38:0	ab80c6dc45df	Chinese
+PERSON/kenia/COOK/R0CKk04.PSN:10:0	3d291690e3bd	Salim
+PERSON/kenia/COOK/R0CKk04.PSN:19:0	d38f5c213df2	I'm Salim! Hello.%nMy food is really tasty! Everybody says so. Try it! Oh, and I learned a little Japanese. Arigato, konnichiwa, sayonara. Not bad, eh?
+PERSON/kenia/COOK/R0CKk04.PSN:37:0	d99eedb9dcac	African
+PERSON/kenia/COOK/R0CKk04.PSN:38:0	db0b2f81cfcf	Italian
+PERSON/kenia/COOK/R0CKk05.PSN:10:0	a8747e5fbc7d	Abdullah Ali
+PERSON/kenia/COOK/R0CKk05.PSN:19:0	dd81985f0c41	I'm Abdullah. Nice to meet you.%nI'm not good with words, sorry.
+PERSON/kenia/COOK/R0CKk05.PSN:37:0	d99eedb9dcac	African
+PERSON/kenia/COOK/R0CKk05.PSN:38:0	53ce1bf03653	French
+PERSON/kenia/COOK/R5CKk02.PSN:10:0	73a83e273f91	Mohammed
+PERSON/kenia/COOK/R5CKk02.PSN:19:0	f82aba594740	My name is Mohammed.%nMy father is the legendary Iron Chef. He trained me strictly from childhood, sometimes so hard I couldn't keep up with school. Restaurants everywhere compete to hire me now, and I owe it all to my father and God.
+PERSON/kenia/COOK/R5CKk02.PSN:37:0	d99eedb9dcac	African
+PERSON/kenia/COOK/R5CKk02.PSN:38:0	ab80c6dc45df	Chinese
+PERSON/kenia/WAITER/PSD00.PSN:10:0	f885ec3ac739	Takuma Kunisaki
+PERSON/kenia/WAITER/PSD00.PSN:19:0	a51255981065	I've never been a waiter before.%nI used to work at a computer company.%nOh, and don't tell anyone you found me, OK?
+PERSON/kenia/WAITER/PSD01.PSN:10:0	376d63f769f8	Kazuya Yamagishi
+PERSON/kenia/WAITER/PSD01.PSN:19:0	96a57a393924	I'm just a kid, I don't know anything!%nIf you hire me, you can't blame me when something goes wrong!
+PERSON/kenia/WAITER/PSD02.PSN:10:0	d45bc6af3295	Akihiro Okashita
+PERSON/kenia/WAITER/PSD02.PSN:19:0	ddfb5a3b84f5	Who sent in my resume this time? Oh well. My strong point is being thoughtful and caring. I can be too hard on myself sometimes, but don't mind that.
+PERSON/kenia/WAITER/PSD02.PSN:20:0	99afb6320d0e	In my free time I like going for drives and drawing. Nice to meet you!
+PERSON/kenia/WAITER/R0WTk01.PSN:10:0	4746265b594e	Anwar
+PERSON/kenia/WAITER/R0WTk01.PSN:19:0	12849077d28b	Hello!%nThere are no restaurants near my home, so of course I have no experience. But I'll work really hard.
+PERSON/kenia/WAITER/R0WTk02.PSN:10:0	79400e4c7274	Mufida
+PERSON/kenia/WAITER/R0WTk02.PSN:19:0	342e83963c78	Hi! Hello.%nI work at a wildlife reserve now, but it's all odd jobs. It's easy enough, but thinking of my future, I'd have better prospects at your restaurant.
+PERSON/kenia/WAITER/R0WTk03.PSN:10:0	f273b9f34905	Aliya
+PERSON/kenia/WAITER/R0WTk03.PSN:19:0	0f2f20ae474a	Hello.%nA restaurant? I hardly ever saw one back in the countryside, so I'm very interested. Please hire me. I'll work hard.
+PERSON/kenia/WAITER/R0WTk04.PSN:10:0	fafb58325cb1	Galia
+PERSON/kenia/WAITER/R0WTk04.PSN:19:0	2d5f8b3fa92a	Ho ho ho ho. I'm Galia.%nThe working conditions here look quite good. I've always been interested in restaurants, so please hire me.
+PERSON/kenia/WAITER/R0WTk05.PSN:10:0	8691e40123f7	Ismael
+PERSON/kenia/WAITER/R0WTk05.PSN:19:0	8d811230942f	Hello, I'm Ismael.%nAfter graduating from the University of London, I worked at restaurants in Paris. I also have about a year of restaurant work in other parts of the world. Nice to meet you.
+PERSON/kenia/WAITER/R0WTk06.PSN:10:0	c4901e869426	Saliha
+PERSON/kenia/WAITER/R0WTk06.PSN:19:0	b7902a6d5029	Hi! I'm Saliha.%nI work at Nairobi airport right now. I've always wanted to move somewhere with a nicer atmosphere. This place should be good, right?
+PERSON/usa/COOK/R0CKa01.PSN:10:0	33aa8a18e17a	Anthony McFarley
+PERSON/usa/COOK/R0CKa01.PSN:19:0	5b912fa48487	Hello, I'm Anthony.%nI've worked part-time at a burger joint since my school days, so I've got plenty of experience. Oh, and my last job was at a Mexican restaurant.
+PERSON/usa/COOK/R0CKa01.PSN:37:0	9f9c8cca965d	American
+PERSON/usa/COOK/R0CKa01.PSN:38:0	5ce1e2def542	Japanese
+PERSON/usa/COOK/R0CKa02.PSN:10:0	72987a7ac75b	Will Roberts
+PERSON/usa/COOK/R0CKa02.PSN:19:0	e33895f0c3b0	Will Roberts, 30.%nWould you hire me? I'm quick and tidy, and I don't mind hard work. And I don't care about the hourly wage. Well? Hire me!
+PERSON/usa/COOK/R0CKa02.PSN:37:0	9f9c8cca965d	American
+PERSON/usa/COOK/R0CKa02.PSN:38:0	53ce1bf03653	French
+PERSON/usa/COOK/R0CKa03.PSN:10:0	50599b3eb214	Eddie Wilson
+PERSON/usa/COOK/R0CKa03.PSN:19:0	6eb0a855d274	Hello. I'm Eddie.%nUmm...%nUmm...%nI've worked part-time in a restaurant. Anyway, I'll do my best.
+PERSON/usa/COOK/R0CKa03.PSN:37:0	9f9c8cca965d	American
+PERSON/usa/COOK/R0CKa03.PSN:38:0	9bde47c3f21b	Chinese
+PERSON/usa/COOK/R0CKa05.PSN:10:0	b1aa4c2d2a6a	Natalie Hall
+PERSON/usa/COOK/R0CKa05.PSN:19:0	58c03814803b	My name is Natalie Hall.%nI work in an office right now, but I want lots of people to eat my cooking, so I'd like a restaurant job. I look forward to working with you.
+PERSON/usa/COOK/R0CKa05.PSN:37:0	9f9c8cca965d	American
+PERSON/usa/COOK/R0CKa05.PSN:38:0	53ce1bf03653	French
+PERSON/usa/COOK/R5CKa04.PSN:10:0	2bb004a6a489	Dennis Young
+PERSON/usa/COOK/R5CKa04.PSN:19:0	9a9f3a450f2e	I'm Dennis Young. 'Dennis the Lone Wolf', that's me.%nCooking? That goes without saying.%nA few swishes of the knife and a delicious dish is served... Who wouldn't hire me?
+PERSON/usa/COOK/R5CKa04.PSN:37:0	9f9c8cca965d	American
+PERSON/usa/COOK/R5CKa04.PSN:38:0	9bde47c3f21b	Chinese
+PERSON/usa/WAITER/PSD00.PSN:10:0	f885ec3ac739	Takuma Kunisaki
+PERSON/usa/WAITER/PSD00.PSN:19:0	a51255981065	I've never been a waiter before.%nI used to work at a computer company.%nOh, and don't tell anyone you found me, OK?
+PERSON/usa/WAITER/PSD01.PSN:10:0	376d63f769f8	Kazuya Yamagishi
+PERSON/usa/WAITER/PSD01.PSN:19:0	96a57a393924	I'm just a kid, I don't know anything!%nIf you hire me, you can't blame me when something goes wrong!
+PERSON/usa/WAITER/PSD02.PSN:10:0	d45bc6af3295	Akihiro Okashita
+PERSON/usa/WAITER/PSD02.PSN:19:0	ddfb5a3b84f5	Who sent in my resume this time? Oh well. My strong point is being thoughtful and caring. I can be too hard on myself sometimes, but don't mind that.
+PERSON/usa/WAITER/PSD02.PSN:20:0	99afb6320d0e	In my free time I like going for drives and drawing. Nice to meet you!
+PERSON/usa/WAITER/R0WTa01.PSN:10:0	7131c373cbc2	Julia Garcia
+PERSON/usa/WAITER/R0WTa01.PSN:19:0	65aead404dff	Hi! I'm Julia.%nI'm working hard to become a famous actress. I may look like a goody-goody, but I'm actually pretty outgoing, so serving guests is no problem. Oh, and in high school I worked part-time at a restaurant nearby.
+PERSON/usa/WAITER/R0WTa02.PSN:10:0	8f6df5e00d6a	Ellen Spencer
+PERSON/usa/WAITER/R0WTa02.PSN:19:0	0881c9a88b9c	Hello. I'm Ellen.%nAfter high school I worked on social welfare cases at my father's office. So I understand how to get along with people. I look forward to working with you.
+PERSON/usa/WAITER/R0WTa03.PSN:10:0	a6235ac7e5cb	Cathy Douglas
+PERSON/usa/WAITER/R0WTa03.PSN:19:0	a41c01c09d9e	Hello, I'm Cathy.%nI used to work at a design firm, but I quit over a clash of ideas... I'll keep studying design, though.%nI waited tables in college too, so I'm pretty confident!
+PERSON/usa/WAITER/R0WTa04.PSN:10:0	5d6d53e22b84	Woodward Anderson
+PERSON/usa/WAITER/R0WTa04.PSN:19:0	4151d191748e	I'm Anderson. Yeah!%nI work fast. Hire me, you won't regret it! Nice to meet you!
+PERSON/usa/WAITER/R0WTa05.PSN:10:0	d25282e70614	Christy Smith
+PERSON/usa/WAITER/R0WTa05.PSN:19:0	88eacd01f692	Hi there! I'm Christy.%nI love serving customers. I'm studying early childhood education and hope to be a kindergarten teacher someday.
+PERSON/usa/WAITER/R0WTa06.PSN:10:0	59cd1b5cf5c3	Aaron Hughes
+PERSON/usa/WAITER/R0WTa06.PSN:19:0	8c16e4190819	Hello, I'm Aaron.%n'Hughes' doesn't sound nice, so please don't call me that. Aaron is better...%nHm? This? It's because I used to DJ at a dance club nearby. Stylish? Oh no, I'm just a country boy.

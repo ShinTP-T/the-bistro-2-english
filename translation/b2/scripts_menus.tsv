@@ -1,0 +1,287 @@
+id	sha1	en
+menu/china/j10/R0J10-01.MEN:10:0	a65c06fe4589	Hot Coffee
+menu/china/j10/R0J10-02.MEN:10:0	39d6ccbe50a8	Orange Juice
+menu/china/j10/R0J10-05.MEN:10:0	02dcf8307f14	Black Tea
+menu/china/j10/R1J10-03.MEN:10:0	e6cb71af544d	Wild Grape Juice
+menu/china/j10/R1J10-04.MEN:10:0	87ac1d4449ee	Iced Coffee
+menu/china/j10/R4J10-06.MEN:10:0	7d81124140ec	Mixed Juice
+menu/china/j2/r0j2-05.men:10:0	f7650acea0cc	Steamed Grouper
+menu/china/j2/r0j2-05.men:15:0	dce542e3928e	Steamed with just the right amount of butter and herbs. Its aroma will really whet your appetite.
+menu/china/j2/r0j2-08.men:10:0	42d39856fe08	Sweet and Sour Spareribs
+menu/china/j2/r0j2-08.men:15:0	4b968bd1ff6e	A home-style favorite. Pork ribs in a sweet fruit vinegar sauce that is sure to whet your appetite.
+menu/china/j2/r0j2-09.men:10:0	ec7683a0d5e1	Beef-Crab Spring Rolls
+menu/china/j2/r0j2-09.men:15:0	91f4df997cc1	The name says it all. Try it and you will find that crab and beef make a refreshing pair. Even better on an empty stomach.
+menu/china/j2/r0j2-10.men:10:0	ff3c578d0d6b	Mapo Tofu
+menu/china/j2/r0j2-10.men:15:0	ebf82d8023df	No introduction needed. This Sichuan dish is a household name.
+menu/china/j2/r0j2-11.men:10:0	601722aba84e	Kung Pao Shrimp
+menu/china/j2/r0j2-11.men:15:0	d7ed5e4ce566	One of Sichuan's signature dishes. Its unique sweet-and-spicy kick and bold flavor really whet the appetite.
+menu/china/j2/r0j2-12.men:10:0	9eaab426a518	Pepper Beef Stir-Fry
+menu/china/j2/r0j2-12.men:15:0	fd8cd18368dd	Very popular in Japan. Bamboo shoots and strips of beef quickly stir-fried in sauce.
+menu/china/j2/r0j2-13.men:10:0	a124f989e8f2	Braised Pork Knuckle
+menu/china/j2/r0j2-13.men:15:0	426b31240e32	A famous Shanghai dish. Pork knuckle braised until it melts in your mouth. Delicious.
+menu/china/j2/r3j2-02.men:10:0	277d2711a383	Abalone and Sea Cucumber
+menu/china/j2/r3j2-02.men:15:0	5f4e367a014d	Sea cucumber and abalone simmered in our own special sauce, then finished with oyster sauce. It melts in your mouth.
+menu/china/j2/r3j2-06.men:10:0	a847fbd11c3c	Peking Duck
+menu/china/j2/r3j2-06.men:15:0	fb7b9659c85e	Duck coated in spices and sauces, then roasted. It is served sliced. One of the most Chinese of all dishes.
+menu/china/j2/r3j2-07.men:10:0	f7ea55c34d5d	Clay-Baked Chicken
+menu/china/j2/r3j2-07.men:15:0	d158bf2150cf	Chicken stuffed with vegetables, cured meat and spices, wrapped in lotus leaves and clay, then slow-baked. Heavenly.
+menu/china/j2/r3j2-14.men:10:0	496ee1cf35b8	Dongpo Pork
+menu/china/j2/r3j2-14.men:15:0	1a38fccb9ca9	A dish that even Japanese diners know well. It melts in your mouth. Delicious.
+menu/china/j2/r3j2-15.men:10:0	ab952e368d45	Crab and Onion Stir-Fry
+menu/china/j2/r3j2-15.men:15:0	aab22c46ac19	Served in the crab shell. A dish that is sure to whet your appetite.
+menu/china/j2/r3j2-16.men:10:0	02f866889b50	Pomegranate Chicken
+menu/china/j2/r3j2-16.men:15:0	418ebc8ecfba	A Manchu dish. Bamboo shoots and chicken prepared with egg white, gently steamed with bird's nest and crab.
+menu/china/j2/r3j2-17.men:10:0	cbe94996f2d6	Steamed Shanghai Crab
+menu/china/j2/r3j2-17.men:15:0	ccc3090d4a0c	Simple to make, yet it brings out every bit of the Shanghai crab's flavor.
+menu/china/j2/r3j2-19.men:10:0	ae0589d6ec5f	West Lake Vinegar Fish
+menu/china/j2/r3j2-19.men:15:0	a242bbe0752d	Freshwater fish in a sour sauce. The light, delicate fish and the sauce make a perfect match.
+menu/china/j2/r5j2-01.men:10:0	60822f47018c	Abalone in Oyster Sauce
+menu/china/j2/r5j2-01.men:15:0	fbf0a16fa4e6	Abalone is a luxury ingredient in Chinese cuisine. Here oyster sauce adds to its flavor.
+menu/china/j2/r5j2-03.men:10:0	0efd4173ee28	Coconut Bird's Nest
+menu/china/j2/r5j2-03.men:15:0	6e66e857a288	A precious bird's nest delicacy, served in coconut milk.
+menu/china/j2/r5j2-04.men:10:0	f8a409450cd6	Shark Fin Soup
+menu/china/j2/r5j2-04.men:15:0	f5b8cc02965a	A luxurious soup with a wonderful texture, slowly simmered with soy sauce and few other ingredients.
+menu/china/j9/R0J9-01.MEN:10:0	b05ba16a2fbe	Lager Beer
+menu/china/j9/R0J9-02.MEN:10:0	8b7be44f2f6d	Red Wine
+menu/china/j9/R0J9-03.MEN:10:0	af96d0bfdb96	White Wine
+menu/china/menu1.mcl:1:0	ab80c6dc45df	Chinese Cuisine
+menu/china/menu1.mcl:2:0	7798ec7775d8	Alcohol
+menu/china/menu1.mcl:3:0	0d216fe30ef5	Soft Drinks
+menu/france/j10/R0J10-01.MEN:10:0	a65c06fe4589	Hot Coffee
+menu/france/j10/R0J10-02.MEN:10:0	39d6ccbe50a8	Orange Juice
+menu/france/j10/R0J10-05.MEN:10:0	02dcf8307f14	Black Tea
+menu/france/j10/R1J10-03.MEN:10:0	e6cb71af544d	Wild Grape Juice
+menu/france/j10/R1J10-04.MEN:10:0	87ac1d4449ee	Iced Coffee
+menu/france/j10/R4J10-06.MEN:10:0	7d81124140ec	Mixed Juice
+menu/france/j7/r0j7-02.men:10:0	a21fe8492558	French Smoked Chicken
+menu/france/j7/r0j7-02.men:15:0	56a42c26a757	Chicken marinated in garlic, salt and pepper, gently cooked in duck fat, then smoked. Tender, juicy and delicious.
+menu/france/j7/r0j7-03.men:10:0	14e7b20b5de4	Clams in Tomato Sauce
+menu/france/j7/r0j7-03.men:15:0	b0bbbb388033	A classic of Provence. Clams cooked with tomatoes and other vegetables. A truly unique flavor.
+menu/france/j7/r0j7-04.men:10:0	75882cb6ff16	Flounder in Red Wine
+menu/france/j7/r0j7-04.men:15:0	ab81313c5934	Flounder steamed in a pan with red wine and butter. A very French dish.
+menu/france/j7/r0j7-05.men:10:0	e9a046c5c572	Flounder in White Wine
+menu/france/j7/r0j7-05.men:15:0	b12abaa10bae	Flounder and vegetables steamed in a pan with white wine and butter. A very French dish.
+menu/france/j7/r0j7-06.men:10:0	5492b5859880	Sauteed Sea Bass
+menu/france/j7/r0j7-06.men:15:0	56dbd124c2cf	Sea bass cooked skin-on over low heat. Simple, yet a true classic.
+menu/france/j7/r0j7-15.men:10:0	1d04880c7732	Moroccan Omelette
+menu/france/j7/r0j7-15.men:15:0	26962b879d3b	Spinach and cheese beaten into eggs and cooked. Serve with tomato sauce.
+menu/france/j7/r0j7-16.men:10:0	1b587cffb026	Steamed Sole
+menu/france/j7/r0j7-16.men:15:0	130a69268279	A dish that brings out the full flavor of the sole.
+menu/france/j7/r3j7-07.men:10:0	964cb52a4f5b	Shrimp and Potato Stew
+menu/france/j7/r3j7-07.men:15:0	946dde9fe6d5	Boiled potatoes and vegetables are sauteed, then simmered with shell-on shrimp. A dish that takes careful preparation.
+menu/france/j7/r3j7-08.men:10:0	ddce91cc06a1	Salmon in Champagne
+menu/france/j7/r3j7-08.men:15:0	517963930476	Salmon and vegetables steamed in a pan with champagne. A classic that brings out the best in salmon.
+menu/france/j7/r3j7-09.men:10:0	ba970bafd433	Fish Meuniere
+menu/france/j7/r3j7-09.men:15:0	38a353dc9364	Meuniere is a famous French way of cooking fish in butter. Enjoy it with our special fruit sauce.
+menu/france/j7/r3j7-10.men:10:0	6529b68f518e	Mustard Roast Chicken
+menu/france/j7/r3j7-10.men:15:0	f3c00e8b4cd9	Chicken flavored with mustard and herbs, coated in breadcrumbs and roasted. Tender and juicy.
+menu/france/j7/r3j7-11.men:10:0	08d4c24d1189	French Lamb Stew
+menu/france/j7/r3j7-11.men:15:0	beedaaaf5a77	Lamb is lightly roasted, then simmered with plenty of vegetables and herbs, so all its flavor goes into the dish.
+menu/france/j7/r3j7-13.men:10:0	0c8a64f9a5e6	Herbed Swordfish
+menu/france/j7/r3j7-13.men:15:0	87e1f2c64310	Thick swordfish steaks marinated with herbs and onion, then slowly braised. A generous portion to leave you happy and full.
+menu/france/j7/r5j7-12.men:10:0	a5cc885cb70e	Duck in Olive Oil
+menu/france/j7/r5j7-12.men:15:0	fc6b1508dd73	Duck, vegetables and olives slowly simmered in olive oil. A fragrant country dish.
+menu/france/j9/R0J9-01.MEN:10:0	b05ba16a2fbe	Lager Beer
+menu/france/j9/R0J9-02.MEN:10:0	8b7be44f2f6d	Red Wine
+menu/france/j9/R0J9-03.MEN:10:0	af96d0bfdb96	White Wine
+menu/france/menu1.mcl:1:0	899ecc644cc4	French Cuisine
+menu/france/menu1.mcl:2:0	7798ec7775d8	Alcohol
+menu/france/menu1.mcl:3:0	0d216fe30ef5	Soft Drinks
+menu/india/j10/R0J10-01.MEN:10:0	a65c06fe4589	Hot Coffee
+menu/india/j10/R0J10-02.MEN:10:0	39d6ccbe50a8	Orange Juice
+menu/india/j10/R0J10-05.MEN:10:0	02dcf8307f14	Black Tea
+menu/india/j10/R1J10-03.MEN:10:0	e6cb71af544d	Wild Grape Juice
+menu/india/j10/R1J10-04.MEN:10:0	87ac1d4449ee	Iced Coffee
+menu/india/j10/R4J10-06.MEN:10:0	7d81124140ec	Mixed Juice
+menu/india/j3/r0j3-03.men:10:0	fbe1bb1ecf18	Black Dal Curry
+menu/india/j3/r0j3-03.men:15:0	5d2e400ced29	A simple everyday curry with beans and green and yellow vegetables.
+menu/india/j3/r0j3-05.men:10:0	35a1984f80a9	Mutton Curry
+menu/india/j3/r0j3-05.men:15:0	7e0f7addf4d9	A classic mutton curry. Its charm is how the rich flavor of the mutton brings out the curry.
+menu/india/j3/r0j3-06.men:10:0	25b9c62801a4	Chicken Curry
+menu/india/j3/r0j3-06.men:15:0	d61a0fee3257	The sweetness of sauteed onions blends perfectly with the chicken. A famous curry from northern India.
+menu/india/j3/r1j3-02.men:10:0	9ccc701987c4	Clam Curry
+menu/india/j3/r1j3-02.men:15:0	fffc5946debb	A seafood curry from Madras. Coconut milk makes it sweet and tangy and brings out the flavor of the clams.
+menu/india/j3/r1j3-04.men:10:0	22001e06568c	Green Paneer Curry
+menu/india/j3/r1j3-04.men:15:0	112773f335bd	A green curry with vegetables and paneer cheese. The trick is not to let it turn out too bland.
+menu/india/j3/r1j3-07.men:10:0	eb7dca7d766b	Mutton Seekh Kebab
+menu/india/j3/r1j3-07.men:15:0	0e0401c110ab	Mutton seasoned with spices and chili, skewered and grilled in a tandoor. A famous Indian dish.
+menu/india/j3/r3j3-08.men:10:0	6fde1aa202c7	Tandoori Chicken
+menu/india/j3/r3j3-08.men:15:0	5be81d110be5	Chicken marinated in spices and yogurt, then roasted in a tandoor oven. Its unique aroma is sure to whet your appetite.
+menu/india/j3/r5j3-01.men:10:0	ba147d66026e	Seafood Curry
+menu/india/j3/r5j3-01.men:15:0	b1fec3108abf	Made with fresh shrimp and tomatoes, slowly simmered with butter. A truly tempting Indian dish.
+menu/india/j9/R0J9-01.MEN:10:0	b05ba16a2fbe	Lager Beer
+menu/india/j9/R0J9-02.MEN:10:0	8b7be44f2f6d	Red Wine
+menu/india/j9/R0J9-03.MEN:10:0	af96d0bfdb96	White Wine
+menu/india/menu1.mcl:1:0	664d93f4778f	Indian Cuisine
+menu/india/menu1.mcl:2:0	7798ec7775d8	Alcohol
+menu/india/menu1.mcl:3:0	0d216fe30ef5	Soft Drinks
+menu/italy/j10/R0J10-01.MEN:10:0	a65c06fe4589	Hot Coffee
+menu/italy/j10/R0J10-02.MEN:10:0	39d6ccbe50a8	Orange Juice
+menu/italy/j10/R0J10-05.MEN:10:0	02dcf8307f14	Black Tea
+menu/italy/j10/R1J10-03.MEN:10:0	e6cb71af544d	Wild Grape Juice
+menu/italy/j10/R1J10-04.MEN:10:0	87ac1d4449ee	Iced Coffee
+menu/italy/j10/R4J10-06.MEN:10:0	7d81124140ec	Mixed Juice
+menu/italy/j5/r0j5-02.men:10:0	53ff782527ba	Herb-Roasted Sea Bass
+menu/italy/j5/r0j5-02.men:15:0	472bc93a7fb2	This dish keeps all the natural flavor of the sea bass and fills it with the aroma of herbs.
+menu/italy/j5/r0j5-04.men:10:0	18a23cc45432	Cotoletta alla Milanese
+menu/italy/j5/r0j5-04.men:15:0	98e958f5bf45	A Milan specialty. A cutlet fried in breadcrumbs instead of flour.
+menu/italy/j5/r0j5-06.men:10:0	483744c70b34	Bistecca alla Fiorentina
+menu/italy/j5/r0j5-06.men:15:0	e5341e57e267	The steak of Florence. It is simply cooked with just a little salt, yet many people love it.
+menu/italy/j5/r0j5-10.men:10:0	464d4b3174ff	Squid Ink Risotto
+menu/italy/j5/r0j5-10.men:15:0	f1af6418f744	A risotto with cuttlefish and other seafood. A popular dish in Venice.
+menu/italy/j5/r0j5-13.men:10:0	0420f1fe87bf	Penne Arrabbiata
+menu/italy/j5/r0j5-13.men:15:0	5137d0fbd4e0	A spicy pasta now popular in Japan too. The heat of tomato and chili wakes up your appetite. You'll want seconds!
+menu/italy/j5/r0j5-14.men:10:0	ff320e995696	Pizza Margherita
+menu/italy/j5/r0j5-14.men:15:0	4568611d341a	There are many kinds of pizza, but this is the most popular! The toppings are simple: just cheese, basil and tomato sauce.
+menu/italy/j5/r3j5-03.men:10:0	b14e1d77a376	Vitello Tonnato
+menu/italy/j5/r3j5-03.men:15:0	a292cd96e150	Blanched veal, sliced and topped with tuna and mayonnaise. Light and delicious.
+menu/italy/j5/r3j5-05.men:10:0	4d7e4f4a54fe	Osso Buco
+menu/italy/j5/r3j5-05.men:15:0	8691146640ac	A Milan specialty. Veal shank simmered with tomatoes and white wine until meltingly tender.
+menu/italy/j5/r3j5-07.men:10:0	c1e5ab0362e4	Saltimbocca alla Romana
+menu/italy/j5/r3j5-07.men:15:0	9b24821590eb	Thin slices of veal with ham, gently cooked in butter and white wine. Rustic, with a touch of refinement.
+menu/italy/j5/r3j5-08.men:10:0	3a424d0f9c36	Pollo alla Diavola
+menu/italy/j5/r3j5-08.men:15:0	fcf2246f8ae8	A chicken dish whose very name is enticing. Rubbed with chili and lots of spices, then slowly grilled.
+menu/italy/j5/r3j5-09.men:10:0	c1dc19229532	Cheese Risotto
+menu/italy/j5/r3j5-09.men:15:0	438d1c9b23ca	Risotto stirred inside a hollowed-out wheel of hard cheese. Rich and creamy.
+menu/italy/j5/r3j5-15.men:10:0	b2daed0c3ae9	Roast Leg of Lamb
+menu/italy/j5/r3j5-15.men:15:0	fbd5a157d0bb	Leg of lamb roasted in the oven. Searing the outside locks in all the flavor.
+menu/italy/j5/r5j5-01.men:10:0	9a892cc0762e	Grilled Prawn Skewers
+menu/italy/j5/r5j5-01.men:15:0	bb476791a1e1	Skewers of big prawns from Venice. Olive oil brings out their Mediterranean flavor.
+menu/italy/j5/r5j5-11.men:10:0	0d1e98bf277c	Lasagna
+menu/italy/j5/r5j5-11.men:15:0	e75e2e0445b1	Chili and garlic with plenty of olive oil. A pasta our guests always order.
+menu/italy/j9/R0J9-01.MEN:10:0	b05ba16a2fbe	Lager Beer
+menu/italy/j9/R0J9-02.MEN:10:0	8b7be44f2f6d	Red Wine
+menu/italy/j9/R0J9-03.MEN:10:0	af96d0bfdb96	White Wine
+menu/italy/menu1.mcl:1:0	b0351a9197f9	Italian Cuisine
+menu/italy/menu1.mcl:2:0	7798ec7775d8	Alcohol
+menu/italy/menu1.mcl:3:0	0d216fe30ef5	Soft Drinks
+menu/japan/j1/r1j1-02.men:10:0	cdd0542b9751	Mushroom Hamburg Steak
+menu/japan/j1/r1j1-02.men:15:0	4bec0ba35976	A hamburg steak topped with mushroom sauce. Nice and light.
+menu/japan/j1/r1j1-05.men:10:0	12e74a797584	Bottarga Spaghetti
+menu/japan/j1/r1j1-05.men:15:0	dcef11784428	Spaghetti tossed with fish roe and topped with bottarga. These days often with nori, too. A Japanese-style pasta.
+menu/japan/j1/r1j1-06.men:10:0	152d2ef716bb	Natto Spaghetti
+menu/japan/j1/r1j1-06.men:15:0	8840cc97a38f	Lightly sauteed spaghetti topped with natto. It has plenty of fans. A Japanese-style dish.
+menu/japan/j1/r1j1-16.men:10:0	4e22d789fb89	Omelette Rice
+menu/japan/j1/r1j1-16.men:15:0	ece1752616ec	Fried rice with pork, onion and butter, wrapped in a thin omelette and topped with ketchup. A must-have.
+menu/japan/j1/r1j1-17.men:10:0	74e41833c87b	Cabbage Rolls
+menu/japan/j1/r1j1-17.men:15:0	b84b9664e328	Cooked minced meat wrapped in cabbage leaves.
+menu/japan/j1/r1j1-18.men:10:0	c400a628e277	Ginger Pork
+menu/japan/j1/r1j1-18.men:15:0	790f48759fdc	Pork sauteed in a sweet sauce and topped with ginger sauce. A classic. Big portions and a popular taste.
+menu/japan/j1/r1j1-20.men:10:0	b5ba3c136de8	Shrimp Doria
+menu/japan/j1/r1j1-20.men:15:0	c1da4d45fcd9	A doria made with choice fresh shrimp.
+menu/japan/j1/r3j1-03.men:10:0	b1a93ab98e91	Hamburg + Crab Croquette
+menu/japan/j1/r3j1-03.men:15:0	87c414a9f260	Hamburg steak and crab croquette. A combo of two popular dishes.
+menu/japan/j1/r3j1-04.men:10:0	4ea9cec94eb4	Spaghetti Meat Sauce
+menu/japan/j1/r3j1-04.men:15:0	e570d1ff8991	Originally Italian, but in Japan it became a Japanese-style pasta loved by kids and adults alike.
+menu/japan/j1/r3j1-08.men:10:0	3bf2009450df	Pork Loin Cutlet
+menu/japan/j1/r3j1-08.men:15:0	67e154c6914d	A juicy pork cutlet, breaded and deep-fried.
+menu/japan/j1/r3j1-09.men:10:0	4002f7f747dd	Crab Cream Croquettes
+menu/japan/j1/r3j1-09.men:15:0	851cf36a088b	Crab and cream sauce mixed, breaded and fried. Crispy outside, soft inside, and with a rich dipping sauce, simply irresistible.
+menu/japan/j1/r3j1-11.men:10:0	57c9f663d55a	Potato Croquettes
+menu/japan/j1/r3j1-11.men:15:0	5e7dfb594754	There are many kinds of croquettes, but the traditional kind made with meat and potato is still the most popular.
+menu/japan/j1/r3j1-12.men:10:0	f48038c594bd	Pork Cutlet Curry
+menu/japan/j1/r3j1-12.men:15:0	7562ec48b51f	A pork cutlet topped with curry. One of Japan's most popular dishes.
+menu/japan/j1/r3j1-14.men:10:0	206d9d02ef8f	Beef and Vegetable Stew
+menu/japan/j1/r3j1-14.men:15:0	b3631f1c1346	All the goodness of beef and beef bones simmered into this delicious stew.
+menu/japan/j1/r3j1-19.men:10:0	d583cd9d79ff	Macaroni Gratin
+menu/japan/j1/r3j1-19.men:15:0	4a81a426a779	Macaroni, vegetables, seafood and more in a rich cream sauce, baked in the oven.
+menu/japan/j1/r4j1-01.men:10:0	c06bfd18d674	Classic Hamburg Steak
+menu/japan/j1/r4j1-01.men:15:0	d19301edb7bd	The classic hamburg steak. Loved by young and old alike, and a must in Japanese-style Western cooking!
+menu/japan/j1/r4j1-07.men:10:0	a7438ae7558a	Fried Shrimp
+menu/japan/j1/r4j1-07.men:15:0	783df593f4c9	Plump jumbo shrimp, breaded and fried. One of the most popular dishes in Japanese-style Western cooking.
+menu/japan/j1/r4j1-10.men:10:0	ed97c3587530	Fried Oysters
+menu/japan/j1/r4j1-10.men:15:0	d0eb9867fa51	Fresh oysters, breaded and fried. A must among fried dishes. Even better with mayonnaise.
+menu/japan/j1/r4j1-13.men:10:0	25016d950676	Curry Rice
+menu/japan/j1/r4j1-13.men:15:0	86acdc1f7bb2	Classic curry rice. Curry reached Japan from India by way of Britain, and today it is practically Japan's national dish.
+menu/japan/j1/r5j1-15.men:10:0	ba339b0b42ec	Grilled Meat
+menu/japan/j1/r5j1-15.men:15:0	dd8173777f77	As you can see, it is simply a hunk of meat.
+menu/japan/j10/R0J10-01.MEN:10:0	a65c06fe4589	Hot Coffee
+menu/japan/j10/R0J10-02.MEN:10:0	39d6ccbe50a8	Orange Juice
+menu/japan/j10/R0J10-05.MEN:10:0	02dcf8307f14	Black Tea
+menu/japan/j10/R1J10-03.MEN:10:0	e6cb71af544d	Wild Grape Juice
+menu/japan/j10/R1J10-04.MEN:10:0	87ac1d4449ee	Iced Coffee
+menu/japan/j10/R4J10-06.MEN:10:0	7d81124140ec	Mixed Juice
+menu/japan/j9/R0J9-01.MEN:10:0	b05ba16a2fbe	Lager Beer
+menu/japan/j9/R0J9-02.MEN:10:0	8b7be44f2f6d	Red Wine
+menu/japan/j9/R0J9-03.MEN:10:0	af96d0bfdb96	White Wine
+menu/japan/menu1.mcl:1:0	a4307def4a7e	Japanese Cuisine
+menu/japan/menu1.mcl:2:0	7798ec7775d8	Alcohol
+menu/japan/menu1.mcl:3:0	0d216fe30ef5	Soft Drinks
+menu/kenia/j10/R0J10-01.MEN:10:0	a65c06fe4589	Hot Coffee
+menu/kenia/j10/R0J10-02.MEN:10:0	39d6ccbe50a8	Orange Juice
+menu/kenia/j10/R0J10-05.MEN:10:0	02dcf8307f14	Black Tea
+menu/kenia/j10/R1J10-03.MEN:10:0	e6cb71af544d	Wild Grape Juice
+menu/kenia/j10/R1J10-04.MEN:10:0	87ac1d4449ee	Iced Coffee
+menu/kenia/j10/R4J10-06.MEN:10:0	7d81124140ec	Mixed Juice
+menu/kenia/j6/r0j6-01.men:10:0	94ffbdbcb506	Braised Beef
+menu/kenia/j6/r0j6-01.men:15:0	023e300882f6	Beef and onion sauteed, then stewed with star anise and other spices. A delicious dish.
+menu/kenia/j6/r0j6-04.men:10:0	971224bd2b19	Crumbed Beef Balls
+menu/kenia/j6/r0j6-04.men:15:0	bf16de35f18c	Beef coated in onion and breadcrumbs, brushed with butter and baked in the oven. Really tasty!
+menu/kenia/j6/r0j6-06.men:10:0	3d2ca2e63136	African Fried Rice
+menu/kenia/j6/r0j6-06.men:15:0	6a943ecaa4b8	Potatoes, green beans, corn and other grains stir-fried together, then mixed with sauteed onions.
+menu/kenia/j6/r0j6-07.men:10:0	2c53a47ca044	Ugali
+menu/kenia/j6/r0j6-07.men:15:0	f4964ec69030	Cornmeal slowly stirred into boiling water until it sets into a stiff dough. A traditional African dish.
+menu/kenia/j6/r0j6-08.men:10:0	b3004bb3032d	Mandazi
+menu/kenia/j6/r0j6-08.men:15:0	198fc5d83c85	Flour, cinnamon, cream and coconut milk mixed and deep-fried. Light and delicate.
+menu/kenia/j6/r0j6-10.men:10:0	a7e46a468d91	Ethiopian Spinach
+menu/kenia/j6/r0j6-10.men:15:0	1681769e9f64	Spinach and sauteed onions quickly stir-fried again in hot oil. An Ethiopian greens dish.
+menu/kenia/j6/r0j6-12.men:10:0	e0b44271d4b5	Spicy Pea Pilau
+menu/kenia/j6/r0j6-12.men:15:0	50c2b01b34b2	Rice cooked with a little onion, peas and lots of spices. One of the local staple foods.
+menu/kenia/j6/r3j6-02.men:10:0	bcefb97a3435	Stuffed Peppers
+menu/kenia/j6/r3j6-02.men:15:0	182f28876787	Tomatoes, rice and onion sauteed with spices, stuffed into bell peppers, then simmered in chicken broth.
+menu/kenia/j6/r3j6-03.men:10:0	103f73f608ef	Charcoal-Grilled Chicken
+menu/kenia/j6/r3j6-03.men:15:0	287cf7fa3f6b	Chicken stuffed with onion and spices, brushed with butter and grilled whole over charcoal. Juicy and smoky. A classic.
+menu/kenia/j6/r3j6-05.men:10:0	cef495e1f4dc	Hearty Beef Soup
+menu/kenia/j6/r3j6-05.men:15:0	edec54979bbe	An African-style hearty beef soup. A delicious dish that takes a lot of care to make.
+menu/kenia/j6/r3j6-11.men:10:0	43b29417402f	Spicy Meatballs
+menu/kenia/j6/r3j6-11.men:15:0	d119e6f4f960	Ethiopian-style meatballs, coated with plenty of pepper and other spices.
+menu/kenia/j6/r5j6-09.men:10:0	ef6e32215b88	African Chicken Salad
+menu/kenia/j6/r5j6-09.men:15:0	7909ebd3a4d4	Chicken thigh, boiled egg and onion mixed and cooked with lots of spices. A very tasty dish.
+menu/kenia/j6/r5j6-13.men:10:0	f4df4fabd88a	Beef and Onion Stir-Fry
+menu/kenia/j6/r5j6-13.men:15:0	398212399d92	Onions and minced veal stir-fried, then seasoned with spices and red wine. A delicious dish.
+menu/kenia/j9/R0J9-01.MEN:10:0	b05ba16a2fbe	Lager Beer
+menu/kenia/j9/R0J9-02.MEN:10:0	8b7be44f2f6d	Red Wine
+menu/kenia/j9/R0J9-03.MEN:10:0	af96d0bfdb96	White Wine
+menu/kenia/menu1.mcl:1:0	4c8c08ca2a16	Kenyan Cuisine
+menu/kenia/menu1.mcl:2:0	7798ec7775d8	Alcohol
+menu/kenia/menu1.mcl:3:0	0d216fe30ef5	Soft Drinks
+menu/usa/j10/R0J10-01.MEN:10:0	a65c06fe4589	Hot Coffee
+menu/usa/j10/R0J10-02.MEN:10:0	39d6ccbe50a8	Orange Juice
+menu/usa/j10/R0J10-05.MEN:10:0	02dcf8307f14	Black Tea
+menu/usa/j10/R1J10-03.MEN:10:0	e6cb71af544d	Wild Grape Juice
+menu/usa/j10/R1J10-04.MEN:10:0	87ac1d4449ee	Iced Coffee
+menu/usa/j10/R4J10-06.MEN:10:0	7d81124140ec	Mixed Juice
+menu/usa/j4/r0j4-01.men:10:0	32c1397a9cd5	Chili Dog
+menu/usa/j4/r0j4-01.men:15:0	949ab5353abf	No introduction needed. Everyone knows hot dogs are popular in Taiwan, too. One of the most American foods there is.
+menu/usa/j4/r0j4-02.men:10:0	f692c43614ce	Hamburger
+menu/usa/j4/r0j4-02.men:15:0	11f6d5ea2ad9	Say 'American food' and what comes to mind? A hamburger, of course!
+menu/usa/j4/r0j4-03.men:10:0	64edb65f2f5c	Chili con Carne
+menu/usa/j4/r0j4-03.men:15:0	7ab8c9166e1b	A popular dish from Texas. Its chili sauce is loaded with beef. Simply irresistible!
+menu/usa/j4/r0j4-08.men:10:0	a421a2eadf36	California Roll
+menu/usa/j4/r0j4-08.men:15:0	2d60b48545ff	Japanese hand rolls went to America and turned into this. Filled with avocado and crab, and wrapped in several thick layers of nori!
+menu/usa/j4/r0j4-11.men:10:0	1babefb8d74a	Clam Chowder
+menu/usa/j4/r0j4-11.men:15:0	bf88c8fb8a40	Squid, clams and other seafood, plus potatoes and vegetables, slowly simmered with fresh cream. It is sure to warm you up!
+menu/usa/j4/r0j4-12.men:10:0	a3cfa9e34025	Manhattan Clam Chowder
+menu/usa/j4/r0j4-12.men:15:0	6778f0259fe1	A hearty Manhattan-style chowder of tomatoes, clams, potatoes and all kinds of vegetables.
+menu/usa/j4/r0j4-14.men:10:0	43f240756a78	Ham and Cheese Bagel
+menu/usa/j4/r0j4-14.men:15:0	3e4d96570e43	Cheese and ham in a bagel. Bagels are crisp to bite into and low in calories. Very popular.
+menu/usa/j4/r1j4-07.men:10:0	d2d678a48f7f	Fried Chicken
+menu/usa/j4/r1j4-07.men:15:0	d484d917ae61	Coated in a seasoned flour full of spices and deep-fried. The chicken stays juicy. A dish everyone knows.
+menu/usa/j4/r1j4-10.men:10:0	7083ddbc2707	Tacos
+menu/usa/j4/r1j4-10.men:15:0	7ba8e972bb7e	Crispy tortillas filled with fresh vegetables and topped with cheese. Great as a snack or a meal.
+menu/usa/j4/r3j4-04.men:10:0	68378e2c5685	Mexican Combo Plate
+menu/usa/j4/r3j4-04.men:15:0	376ee692ba76	A Mexican combo loved by many guests. Try all our Mexican dishes at once!
+menu/usa/j4/r3j4-05.men:10:0	2d743ce04b78	New Orleans Gumbo
+menu/usa/j4/r3j4-05.men:15:0	f8731c7a5e74	New Orleans' famous seafood stew, with all kinds of seafood and vegetables. You must try it.
+menu/usa/j4/r3j4-06.men:10:0	12a9a1e5d0fe	Barbecue Spareribs
+menu/usa/j4/r3j4-06.men:15:0	93945fcd4549	Pork ribs brushed with sweet and spicy sauce and grilled over charcoal. Full of smoky flavor, an American tradition.
+menu/usa/j4/r3j4-13.men:10:0	4b3b0efca67d	Steak
+menu/usa/j4/r3j4-13.men:15:0	99aaf7506b48	An honest, all-American steak.
+menu/usa/j4/r5j4-09.men:10:0	de2cea393718	Lobster
+menu/usa/j4/r5j4-09.men:15:0	487ec05897e1	There are many ways to eat lobster. We boil a whole Atlantic lobster, so you can taste its natural flavor.
+menu/usa/j9/R0J9-01.MEN:10:0	b05ba16a2fbe	Lager Beer
+menu/usa/j9/R0J9-02.MEN:10:0	8b7be44f2f6d	Red Wine
+menu/usa/j9/R0J9-03.MEN:10:0	af96d0bfdb96	White Wine
+menu/usa/menu1.mcl:1:0	c32396d30501	American Cuisine
+menu/usa/menu1.mcl:2:0	7798ec7775d8	Alcohol
+menu/usa/menu1.mcl:3:0	0d216fe30ef5	Soft Drinks

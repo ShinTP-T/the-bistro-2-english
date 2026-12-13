@@ -1,0 +1,133 @@
+id	sha1	en
+BCountry.lst:10:0	2805adb0a531	Taiwan
+BCountry.lst:4:0	70e3630a9232	Japan
+BCountry.lst:5:0	b2a9f0e4fd69	Kenya
+BCountry.lst:6:0	454b1cc915be	USA
+BCountry.lst:7:0	46b4d3ef2517	India
+BCountry.lst:8:0	1f9ebe34a6bf	Italy
+BCountry.lst:9:0	af3407e8f467	France
+CLEAN/SAMPLE1.CLN:10:0	a8e5e8c0741e	Light Course
+CLEAN/SAMPLE1.CLN:17:0	87f61b4aa301	Cleaning troubles? Leave them to us! Any grime in your restaurant is gone in one sweep, guaranteed!
+CLEAN/SAMPLE2.CLN:10:0	abad77db1767	Heavy Course II
+CLEAN/SAMPLE2.CLN:17:0	032c7ca4ad34	Our popular Heavy Course, upgraded! Chemicals and high-tech machines wipe out every last germ. Your restaurant will sparkle like new.
+SOUNDS/BGM/MUSIC.BCL:10:0	f8495f7b1fad	Afternoon Chanson
+SOUNDS/BGM/MUSIC.BCL:11:0	be618ee9f7f2	Shanghai Shanghai
+SOUNDS/BGM/MUSIC.BCL:12:0	a5eeddee2069	Sunset
+SOUNDS/BGM/MUSIC.BCL:13:0	27a4a8bc898f	Atta Boy
+SOUNDS/BGM/MUSIC.BCL:1:0	7095db201c94	Dream Bistro
+SOUNDS/BGM/MUSIC.BCL:2:0	f04ecbffa916	Soaring the Skies
+SOUNDS/BGM/MUSIC.BCL:3:0	dc478d9de013	Dance Dance Dance
+SOUNDS/BGM/MUSIC.BCL:4:0	151bac49fdd6	Vibrant Youth
+SOUNDS/BGM/MUSIC.BCL:5:0	0884a7d2cb54	Modern Shamisen
+SOUNDS/BGM/MUSIC.BCL:6:0	d5e4ec088336	Southern Island
+SOUNDS/BGM/MUSIC.BCL:7:0	8c45f3a459b8	Waltz
+SOUNDS/BGM/MUSIC.BCL:8:0	dc25f63b3152	World of Jazz
+SOUNDS/BGM/MUSIC.BCL:9:0	9fa92d8e81b0	Indian Hero
+spot/USA.fig:12:0	c3101842801a	USA Shop
+spot/USA.mag:14:0	d6ce18286167	PSD Restaurant USA
+spot/USA.spt:10:0	454b1cc915be	USA
+spot/USA.spt:13:0	f1c6fadffe24	A special shop high up in a skyscraper. America is a melting pot, so guests' tastes are hard to predict. Here you take on American cuisine, much influenced by Mexican and Italian food.
+spot/china.fig:12:0	735932978da4	Taiwan Shop
+spot/china.mag:14:0	83fe73805f59	PSD Restaurant HQ
+spot/china.mag:15:0	9935847579db	Taiping Tavern
+spot/china.mag:16:0	3ad30a549c43	Peach Blossom Garden
+spot/china.mag:17:0	5060acd580ff	Paradise Hall
+spot/china.mag:18:0	701d2f7d4e67	Little Joy House
+spot/china.mag:19:0	4a0af2ebc140	Cherry Garden
+spot/china.mag:20:0	4a098ae56e4f	Osmanthus Restaurant
+spot/china.mag:21:0	61dfa4f502ed	Erhu House
+spot/china.mag:22:0	0798c33dca29	Kowloon Restaurant
+spot/china.mag:23:0	cc9598b702e5	Water Palace Tavern
+spot/china.mag:24:0	5b0d562e7b2c	Huangzhong Hall
+spot/china.mag:25:0	a44a285836e8	Shanshui Garden
+spot/china.mag:26:0	6df7fa267b28	Tianxian
+spot/china.mag:27:0	6699a7bb5aec	Golden Ram Restaurant
+spot/china.mag:28:0	e1511c4a85e7	Yonglin Tavern
+spot/china.mag:29:0	62403c6157de	Wanli Restaurant
+spot/china.mag:30:0	486deec8fcda	Crystal House
+spot/china.mag:31:0	cc7ea4b583cf	Black Tortoise Hall
+spot/china.mag:32:0	52e2a54c5c66	Vermilion Bird House
+spot/china.mag:33:0	c3f15fd4aaa2	Azure Dragon Restaurant
+spot/china.mag:34:0	04bfce101441	White Tiger Hall
+spot/china.mag:35:0	bcbd312af7ad	Shanwang Restaurant
+spot/china.mag:36:0	1b072f2474aa	Zanshunlou Restaurant
+spot/china.mag:37:0	65aad776da7f	Lord Cao's Garden
+spot/china.mag:38:0	2a20dd952eef	Huali Tavern
+spot/china.mag:39:0	4e3063164099	Jiazhi
+spot/china.mag:40:0	b29dc6b23fa6	Wanlai Garden
+spot/china.mag:41:0	79cb574726ff	Jade House
+spot/china.mag:42:0	4363192502d9	Golden Palace
+spot/china.mag:43:0	8aa7895ebb60	Purple Flower Garden
+spot/china.mag:44:0	c57874e00560	Zhongyuan House
+spot/china.mag:45:0	813c74d76acc	Wellspring Hall
+spot/china.mag:46:0	6d327c31d237	New Taiyuan Tavern
+spot/china.mag:47:0	95f74b6c3b65	Tomorrow Restaurant
+spot/china.mag:48:0	4b29f79b165a	Yongle Garden
+spot/china.mag:49:0	19db5f4644ac	Songwu
+spot/china.mag:50:0	9fa5b7efa59a	Yanli Restaurant
+spot/china.mag:51:0	6206a19357ca	Linyuan House
+spot/china.mag:52:0	7e65f637dcb8	Ode to Wine and Grain
+spot/china.mag:53:0	ec8a2afbdf1a	Liu Yuan
+spot/china.mag:6:0	85bd9e58c8de	Trend Monthly
+spot/china.spt:10:0	2805adb0a531	Taiwan
+spot/china.spt:13:0	dc7375116004	At last, a shop in Taiwan! Living in a food paradise, people here are very demanding about what they eat! Here you take on all kinds of Chinese cuisine.
+spot/france.fig:12:0	7227ec4c3e12	France Shop
+spot/france.mag:14:0	2cfbd650f226	PSD Restaurant France
+spot/france.mag:6:0	fc285cfac10a	Parisienne
+spot/france.spt:10:0	af3407e8f467	France
+spot/france.spt:13:0	2af4e1762409	A shop in a fashionable part of town. You'll face guests who are very picky about service. The food is French home cooking.
+spot/india.fig:12:0	dc08e41553a5	India Shop
+spot/india.mag:14:0	46f6155e016d	PSD Restaurant India
+spot/india.mag:6:0	1281f0d3712b	India Gourmet
+spot/india.spt:10:0	46b4d3ef2517	India
+spot/india.spt:13:0	5cd1d276b522	A shop on the banks of the Ganges. It's a fairly easy place to run, but mind your prices. The menu centers on fine Indian cuisine, with plenty of dishes Japanese people love too!
+spot/italy.fig:12:0	d284b44442e6	Italy Shop
+spot/italy.mag:15:0	1a9160ed656c	PSD Restaurant Italy
+spot/italy.mag:6:0	501a6f302e2b	Buona Sera
+spot/italy.spt:10:0	1f9ebe34a6bf	Italy
+spot/italy.spt:13:0	72ee7d1433fe	The shop is on a traditional old street. Italian guests know fashion, and they have refined taste in food too! The cuisine gathers specialties from all over Italy.
+spot/japan.fig:12:0	7fb27281f6ee	Japan Shop
+spot/japan.mag:14:0	f605e3682a9f	hide's Room
+spot/japan.mag:15:0	0378521fe2bf	PSD Restaurant Japan
+spot/japan.mag:16:0	0e641b098167	Western Kaiseki Hanaya
+spot/japan.mag:17:0	16a3e9c84ce8	Imai Romance Dining
+spot/japan.mag:18:0	ed78f14c571f	House of Indian Food
+spot/japan.mag:19:0	aa45001e7a5c	Crab Oiran-damashii
+spot/japan.mag:20:0	a94f9290873d	Happy Chicken Tavern
+spot/japan.mag:21:0	824e5538467c	Russian Food Gorbache
+spot/japan.mag:22:0	64baa74f0511	Mamma Mia
+spot/japan.mag:23:0	6f77a966049b	Shota's Sushi
+spot/japan.mag:24:0	495d06f4a376	Jewish House
+spot/japan.mag:26:0	c75dde4f8787	Little Black Shop
+spot/japan.mag:27:0	f135115aee72	Old Lee's Dim Sum
+spot/japan.mag:28:0	27144661faae	French Kitchen
+spot/japan.mag:29:0	386156f0e931	Gyoza Demon King
+spot/japan.mag:30:0	727c555f4a92	Soba-dokoro Kikkyo
+spot/japan.mag:31:0	1b3146964c75	Shaobing Kid
+spot/japan.mag:32:0	ba8ea017bd70	Kobe-Style Curry
+spot/japan.mag:33:0	5163db8e3172	CANDY English House
+spot/japan.mag:34:0	4407f5180876	Yoshoku Kokurotei
+spot/japan.mag:35:0	f6810673888a	Raibo Hanten
+spot/japan.mag:36:0	1f37547cd4db	Antonio
+spot/japan.mag:37:0	9eb79cac8517	Little Liu's Udon
+spot/japan.mag:38:0	f930cf5653cd	Ah-Jie's Teppanyaki
+spot/japan.mag:39:0	34e394223106	Cuisine Without Borders
+spot/japan.mag:40:0	58903b187b44	Lover Lover
+spot/japan.mag:41:0	af50e441ddff	Come on! Come on! Diner
+spot/japan.mag:42:0	8d9bc720f1f1	Karina
+spot/japan.mag:43:0	0d7fa0a85d38	Fukuda Hanten
+spot/japan.mag:44:0	e9a25171e29f	Vincent's Takoyaki
+spot/japan.mag:45:0	93142dec6534	French Cottage
+spot/japan.mag:46:0	7857773cc7ce	Locomotive Kaiten Sushi
+spot/japan.mag:47:0	adda2e80e966	Dai-Chu-Sho Ramen
+spot/japan.mag:48:0	056704f08cc8	Thai Food Himaru
+spot/japan.mag:51:0	da1d876014b5	Simply the Best
+spot/japan.mag:52:0	bcebd635dbe8	Xiaoqi's Ice Cream
+spot/japan.mag:53:0	099c6616c2bd	Auntie's House
+spot/japan.spt:10:0	70e3630a9232	Japan
+spot/japan.spt:13:0	665111248b34	In a bustling Japanese shopping district. The clientele is varied, so tastes differ from guest to guest. Here, the staff and menus you've earned so far will come in handy.
+spot/kenia.fig:12:0	fac953cb6244	Kenya Shop
+spot/kenia.mag:15:0	e843c7c13d81	PSD Restaurant Africa
+spot/kenia.mag:6:0	34bb49d09d1c	African Land
+spot/kenia.spt:10:0	b2a9f0e4fd69	Kenya
+spot/kenia.spt:13:0	49c3fd4b2b3a	A shop on the grasslands at the edge of town. Lots of foot traffic. Guests care most about price. Besides African food, the menu has Ethiopian and Egyptian dishes.
