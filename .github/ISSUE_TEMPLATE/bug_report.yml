@@ -1,0 +1,61 @@
+name: Bug report
+description: Something in the English edition looks wrong, is untranslated, or doesn't work.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve the English edition. If guests never come or never get served, please check
+        **Getting your first customers** in the README first: the game expects you to seat guests yourself.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of problem?
+      options:
+        - Untranslated, wrong or awkward text
+        - Text cut off or overlapping
+        - Picture or display problem
+        - Setup or uninstall problem
+        - The game crashes or freezes
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Where in the game (menu, dialog, event) and what you saw. A screenshot helps a lot.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version and display scaling
+      placeholder: e.g. Windows 11, 125%
+  - type: dropdown
+    id: copy
+    attributes:
+      label: Which copy did you install from?
+      options:
+        - Disc or disc image
+        - Installed copy
+        - Other
+  - type: input
+    id: version
+    attributes:
+      label: English edition version
+      placeholder: e.g. 1.0.0 (Windows Settings > Apps, or the Setup file name)
+  - type: input
+    id: restaurant
+    attributes:
+      label: Country and restaurant
+      placeholder: e.g. Italy, my own restaurant; or the sample Italian Kitchen
+  - type: textarea
+    id: save
+    attributes:
+      label: Saved game
+      description: If you can, zip your .BIW saved game (in the game folder) and attach it here.
